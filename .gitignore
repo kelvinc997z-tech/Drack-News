@@ -1,0 +1,7 @@
+node_modules/
+__pycache__/
+.cache/
+**/tools/ffmpeg7/
+**/film/out/*.wav
+**/film/out/.video_segs-*/
+**/film/out/*.lock
