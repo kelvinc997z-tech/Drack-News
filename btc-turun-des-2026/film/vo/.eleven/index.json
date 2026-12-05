@@ -1,0 +1,170 @@
+{
+ "v01": {
+  "key": "d8c7c010690e82e7",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Bitcoin jatuh ke level terendah sejak Agustus dua ribu dua puluh empat. Dan pemicunya... kekhawatiran soal komputer kuantum."
+ },
+ "v04": {
+  "key": "8efa1fac4cc72a98",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Rabu, dua Desember. En-es-a, sisa, dan Gedung Putih, meminta sistem keamanan nasional A-S segera beralih ke kriptografi tahan kuantum."
+ },
+ "v05": {
+  "key": "e30dfd16c59de873",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Satu sumber mengaitkannya dengan riset Anthropic. Tapi Anthropic menyebut temuannya tidak berdampak praktis pada sistem saat ini."
+ },
+ "v06": {
+  "key": "ad89c19da66881bc",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "En-es-a pun bilang: tak ada ancaman langsung. Belum ada serangan nyata ke kriptografi Bitcoin. Yang bergerak adalah rasa takut."
+ },
+ "v07": {
+  "key": "a4be6200290b0e25",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Kamis, Bitcoin turun ke sekitar lima puluh ribu tujuh ratus dolar."
+ },
+ "v08": {
+  "key": "4ede2cbe76e9244b",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "E-te-ef Bitcoin spot A-S kehilangan sekitar tujuh ratus lima belas juta dolar dalam sehari, terbesar sejak akhir Mei."
+ },
+ "v09": {
+  "key": "70282f5a1cffbe13",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Jumat, Bitcoin jebol di bawah lima puluh ribu dolar, ditekan juga aksi jual saham A-I."
+ },
+ "v10": {
+  "key": "94860bfeb343c927",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Lalu dilaporkan flash crash: dari empat puluh delapan ribu seratus, ke empat puluh dua ribu dolar, dalam tiga puluh lima menit."
+ },
+ "v11": {
+  "key": "c6b6aeadc4172454",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Kenapa secepat itu? Efek domino: posisi leverage dilikuidasi berantai, sekitar tiga koma delapan miliar dolar dalam dua puluh empat jam."
+ },
+ "v12": {
+  "key": "450bcc3bcd25e155",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Sabtu ini, Bitcoin di kisaran empat puluh satu sampai empat puluh empat ribu dolar."
+ },
+ "v13": {
+  "key": "e0d9700b49603d4e",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Tekanan lain menumpuk. Strategy dilaporkan memakai sekitar tiga miliar dolar untuk membeli kembali saham preferennya, bukan Bitcoin. Yield obligasi a-es naik, dolar menguat, dan Standard Chartered memangkas target akhir dua ribu dua puluh enam ke enam puluh ribu dolar."
+ },
+ "v14": {
+  "key": "17d849691c4e3eb7",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Gambaran besarnya: sejak awal dua ribu dua puluh enam Bitcoin turun lebih dari lima puluh persen, sekitar enam puluh tujuh persen di bawah rekor Oktober dua ribu dua puluh lima, di atas seratus dua puluh enam ribu dolar."
+ },
+ "v16": {
+  "key": "c6791d723df8d265",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Yang perlu dipantau: rapat ef-o-em-si The Fed delapan sampai sembilan Desember, arus e-te-ef, dan kabar lanjutan isu kuantum."
+ },
+ "v17": {
+  "key": "67a433194a3c265d",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Ancamannya belum nyata, tapi kepanikannya nyata sekali. Angka bersifat perkiraan, dan ini bukan saran keuangan."
+ }
+}

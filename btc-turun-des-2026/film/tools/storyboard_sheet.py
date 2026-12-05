@@ -3,29 +3,29 @@
 import shutil
 from PIL import Image, ImageDraw, ImageFont
 F = [  # (shot, still time, framing, time range, duration, caption)
- ('01', '4.5', 'full · push', '0.0–7.0', '7', 'Cold open: $50.700 ke $41.400'),
- ('02', '7.75', 'full · slam', '7.0–8.5', '1.5', 'Sting: plate jadi bug'),
- ('03', '12.1', 'full', '8.5–12.5', '4', 'Rundown: 3 cerita (musik)'),
- ('04', '19.4', 'peta · push+pan', '12.5–22.0', '9.5', 'Washington kirim 3 dokumen'),
- ('05', '27.9', 'medium · push', '22.0–29.0', '7', 'Anthropic: tak berdampak'),
- ('06', '35.4', 'medium · stamp', '29.0–37.0', '8', 'NSA + stempel vonis'),
- ('07', '40.9', 'full', '37.0–41.0', '4', 'Kamis sekitar $50.700'),
- ('08', '46.9', 'full', '41.0–47.0', '6', 'ETF −$715,6 juta'),
- ('09a', '48.36', 'full · shake', '47.0–52.5', '5.5', 'Puncak: garis jebol $50.000'),
- ('09b', '52.0', 'full', '47.0–52.5', '5.5', 'Readout: di bawah $50.000'),
- ('10', '58.9', 'full · hard cut', '52.5–59.0', '6.5', 'Flash crash 35 menit'),
- ('11', '66.5', 'full · chain', '59.0–67.5', '8.5', 'Domino likuidasi $3,8–3,9 M'),
- ('12', '71.6', 'full', '67.5–72.0', '4.5', 'Sabtu $41.400–44.000'),
- ('13', '85.1', 'full · grid', '72.0–86.5', '14.5', 'Tekanan lain (2×2)'),
- ('14', '94.9', 'full', '86.5–96.5', '10', 'Turun >50% / ~67% dari rekor'),
- ('15', '98.4', 'full · ticks', '96.5–98.5', '2', 'Rundown dicentang'),
- ('16', '105.4', 'full', '98.5–105.5', '7', 'Pantau pekan depan'),
- ('17', '110.4', 'full · slant wipe', '105.5–113.0', '7.5', 'End card + disclaimer'),
+ ('01', '7.5', 'full · push', '0–10', '10', 'Cold open: $50.700 ke $41.400'),
+ ('02', '10.75', 'full · slam', '10–11.5', '1.5', 'Sting: plate jadi bug'),
+ ('03', '15.1', 'full', '11.5–15.5', '4', 'Rundown: 3 cerita (musik)'),
+ ('04', '24.4', 'peta · push+pan', '15.5–27', '11.5', 'Washington kirim 3 dokumen'),
+ ('05', '33.9', 'medium · push', '27–35', '8', 'Anthropic: tak berdampak'),
+ ('06', '41.4', 'medium · stamp', '35–43', '8', 'NSA + stempel vonis'),
+ ('07', '47.9', 'full', '43–48', '5', 'Kamis sekitar $50.700'),
+ ('08', '57.4', 'full', '48–57.5', '9.5', 'ETF −$715,6 juta'),
+ ('09a', '58.86', 'full · shake', '57.5–64.5', '7', 'Puncak: garis jebol $50.000'),
+ ('09b', '64', 'full', '57.5–64.5', '7', 'Readout: di bawah $50.000'),
+ ('10', '73.4', 'full · hard cut', '64.5–73.5', '9', 'Flash crash 35 menit'),
+ ('11', '83', 'full · chain', '73.5–84', '10.5', 'Domino likuidasi $3,8–3,9 M'),
+ ('12', '89.1', 'full', '84–89.5', '5.5', 'Sabtu $41.400–44.000'),
+ ('13', '107.1', 'full · grid', '89.5–108.5', '19', 'Tekanan lain (2×2)'),
+ ('14', '121.9', 'full', '108.5–123.5', '15', 'Turun >50% / ~67% dari rekor'),
+ ('15', '125.4', 'full · ticks', '123.5–125.5', '2', 'Rundown dicentang'),
+ ('16', '136.4', 'full', '125.5–136.5', '11', 'Pantau pekan depan'),
+ ('17', '141.4', 'full · slant wipe', '136.5–144', '7.5', 'End card + disclaimer'),
 ]
 files = []
 for sh, t, *_ in F:
     dst = f'storyboard/frames/S{sh}_t{float(t):05.2f}.jpg'; shutil.copy(f'stills/t_{t}.jpg', dst); files.append(dst)
-shutil.copy('stills/t_37.0.jpg', 'storyboard/frames/W_t37.00_wipe.jpg')
+shutil.copy('stills/t_43.0.jpg', 'storyboard/frames/W_t43.00_wipe.jpg')
 fb = ImageFont.truetype('fonts/barlow800.woff2', 30); fs = ImageFont.truetype('fonts/sans700.woff2', 19); fm = ImageFont.truetype('fonts/plexmono500.woff2', 16)
 cols, w = 6, 300; h = w * 1920 // 1080; ch = 92
 rows = (len(files) + cols - 1) // cols

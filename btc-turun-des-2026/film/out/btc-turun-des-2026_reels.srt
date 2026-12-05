@@ -1,144 +1,144 @@
 1
-00:00:00,100 --> 00:00:03,680
+00:00:00,100 --> 00:00:03,660
 Bitcoin jatuh ke level
 terendah sejak Agustus 2024.
 
 2
-00:00:03,700 --> 00:00:05,000
+00:00:03,680 --> 00:00:05,580
 Dan pemicunya…
 
 3
-00:00:05,020 --> 00:00:06,845
+00:00:05,600 --> 00:00:09,479
 kekhawatiran soal komputer kuantum.
 
 4
-00:00:12,600 --> 00:00:14,860
+00:00:15,600 --> 00:00:18,020
 Rabu, 2 Desember.
 
 5
-00:00:14,880 --> 00:00:18,720
+00:00:18,040 --> 00:00:22,380
 NSA, CISA, dan Gedung Putih
 meminta sistem keamanan
 
 6
-00:00:18,740 --> 00:00:21,517
+00:00:22,400 --> 00:00:26,839
 nasional AS segera beralih ke
 kriptografi tahan kuantum.
 
 7
-00:00:22,100 --> 00:00:24,960
+00:00:27,100 --> 00:00:30,040
 Satu sumber mengaitkannya
 dengan riset Anthropic.
 
 8
-00:00:24,980 --> 00:00:28,630
+00:00:30,060 --> 00:00:34,631
 Tapi Anthropic menyebut temuannya tidak
 berdampak praktis pada sistem saat ini.
 
 9
-00:00:29,100 --> 00:00:31,920
+00:00:35,100 --> 00:00:37,980
 NSA pun bilang: tak ada ancaman langsung.
 
 10
-00:00:31,940 --> 00:00:34,820
+00:00:38,000 --> 00:00:40,800
 Belum ada serangan nyata
 ke kriptografi Bitcoin.
 
 11
-00:00:34,840 --> 00:00:36,791
+00:00:40,820 --> 00:00:42,881
 Yang bergerak adalah rasa takut.
 
 12
-00:00:37,100 --> 00:00:40,580
+00:00:43,100 --> 00:00:47,707
 Kamis, Bitcoin turun ke
 sekitar 50.700 dolar.
 
 13
-00:00:41,100 --> 00:00:45,300
+00:00:48,100 --> 00:00:54,820
 ETF Bitcoin spot AS kehilangan
 sekitar 715 juta dolar dalam sehari,
 
 14
-00:00:45,320 --> 00:00:46,872
+00:00:54,840 --> 00:00:57,233
 terbesar sejak akhir Mei.
 
 15
-00:00:47,100 --> 00:00:51,938
+00:00:57,600 --> 00:01:04,112
 Jumat, Bitcoin jebol di bawah 50 ribu
 dolar, ditekan juga aksi jual saham AI.
 
 16
-00:00:52,600 --> 00:00:58,511
+00:01:04,600 --> 00:01:13,255
 Lalu dilaporkan flash crash: dari
 48.100 ke 42.000 dolar dalam 35 menit.
 
 17
-00:00:59,100 --> 00:01:00,660
+00:01:13,600 --> 00:01:14,900
 Kenapa secepat itu?
 
 18
-00:01:00,680 --> 00:01:03,960
+00:01:14,920 --> 00:01:18,500
 Efek domino: posisi leverage
 dilikuidasi berantai,
 
 19
-00:01:03,980 --> 00:01:07,117
+00:01:18,520 --> 00:01:23,713
 sekitar 3,8 miliar dolar dalam 24 jam.
 
 20
-00:01:07,600 --> 00:01:11,750
+00:01:24,100 --> 00:01:29,271
 Sabtu ini, Bitcoin di kisaran
 41 sampai 44 ribu dolar.
 
 21
-00:01:12,100 --> 00:01:13,880
+00:01:29,600 --> 00:01:31,180
 Tekanan lain menumpuk.
 
 22
-00:01:13,900 --> 00:01:16,440
+00:01:31,200 --> 00:01:34,340
 Strategy dilaporkan memakai
 sekitar 3 miliar dolar
 
 23
-00:01:16,460 --> 00:01:19,680
+00:01:34,360 --> 00:01:38,460
 untuk membeli kembali saham
 preferennya, bukan Bitcoin.
 
 24
-00:01:19,700 --> 00:01:22,560
+00:01:38,480 --> 00:01:41,960
 Yield obligasi AS naik, dolar menguat,
 
 25
-00:01:22,580 --> 00:01:26,383
+00:01:41,980 --> 00:01:47,912
 dan Standard Chartered memangkas
 target akhir 2026 ke 60 ribu dolar.
 
 26
-00:01:26,600 --> 00:01:30,940
+00:01:48,600 --> 00:01:54,880
 Gambaran besarnya: sejak awal 2026
 Bitcoin turun lebih dari 50 persen,
 
 27
-00:01:30,960 --> 00:01:36,132
+00:01:54,900 --> 00:02:03,386
 sekitar 67 persen di bawah rekor
 Oktober 2025 di atas 126 ribu dolar.
 
 28
-00:01:38,600 --> 00:01:41,640
+00:02:05,600 --> 00:02:11,080
 Yang perlu dipantau: rapat
 FOMC The Fed 8–9 Desember,
 
 29
-00:01:41,660 --> 00:01:45,250
+00:02:11,100 --> 00:02:15,997
 arus ETF, dan kabar lanjutan isu kuantum.
 
 30
-00:01:45,600 --> 00:01:49,260
+00:02:16,600 --> 00:02:20,280
 Ancamannya belum nyata, tapi
 kepanikannya nyata sekali.
 
 31
-00:01:49,280 --> 00:01:52,683
+00:02:20,300 --> 00:02:23,855
 Angka bersifat perkiraan, dan
 ini bukan saran keuangan.
 

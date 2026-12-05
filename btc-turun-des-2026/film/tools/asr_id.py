@@ -19,7 +19,9 @@ def words(n):
     if n < 10 ** 9: return words(n // 10 ** 6) + ['juta'] + (words(n % 10 ** 6) if n % 10 ** 6 else [])
     return words(n // 10 ** 9) + ['miliar'] + (words(n % 10 ** 9) if n % 10 ** 9 else [])
 def norm(s):
-    s = s.lower().replace('–', ' sampai ').replace('%', ' persen').replace('$', '')
+    s = s.lower().replace('–', ' sampai ').replace('%', ' persen')
+    s = re.sub(r'\$\s*([\d.,]+)', r'\1 dolar', s).replace('$', ' dolar ')   # Whisper writes "$50.700" or "42.000 $"
+    s = re.sub(r'(\d),(\d{3})\b', r'\1\2', s)                 # English thousands "44,000" (no Indonesian decimal here has 3 digits)
     s = re.sub(r'(\d),(\d)', r'\1 koma \2', s)                 # 3,8 → 3 koma 8
     s = re.sub(r'(\d)\.(\d{3})', r'\1\2', s)                    # 50.700 → 50700
     s = re.sub(r'\b(\d+)\b', lambda m: ' '.join(words(int(m.group(1)))), s)
@@ -27,7 +29,8 @@ def norm(s):
     s = re.sub(r'\b([a-z])-(?=[a-z]\b)', r'\1', s)             # e-te-ef style kept as tokens below
     s = s.replace('-', ' ')
     for a, b in {'en es a': 'nsa', 'n s a': 'nsa', 'e te ef': 'etf', 'e t f': 'etf', 'ef o em si': 'fomc', 'f o m c': 'fomc',
-                 'a s': 'as', 'a i': 'ai', 'sisa': 'cisa'}.items(): s = re.sub(rf'\b{a}\b', b, s)
+                 'a s': 'as', 'a i': 'ai', 'sisa': 'cisa',
+                 'anthropik': 'anthropic', 'antropik': 'anthropic', 'entropik': 'anthropic'}.items(): s = re.sub(rf'\b{a}\b', b, s)   # Whisper's spellings of the English pronunciation
     return s.split()
 NUMW = set(S) | {'belas', 'puluh', 'ratus', 'ribu', 'juta', 'miliar', 'seratus', 'seribu', 'koma'}
 
@@ -40,7 +43,7 @@ for L in lines:
     pad = np.zeros(int(.6 * sr), np.float32); x = np.concatenate([pad, x, pad])
     if sr != 16000:
         from scipy.signal import resample_poly; x = resample_poly(x, 16000, sr).astype(np.float32)
-    segs, _ = m.transcribe(x, language='id', beam_size=5, word_timestamps=True, initial_prompt='Berita pasar: Bitcoin, NSA, CISA, ETF, FOMC, The Fed, Anthropic, Strategy, Standard Chartered.')
+    segs, _ = m.transcribe(x, language='id', beam_size=5, word_timestamps=True, initial_prompt='Berita pasar dan riset: Bitcoin, NSA, CISA, ETF, FOMC, The Fed, Anthropic, Strategy, Standard Chartered.')
     segs = list(segs); got = ' '.join(s.text.strip() for s in segs)
     W[L['id']] = [dict(w=w.word, t0=round(w.start - .6, 3), t1=round(w.end - .6, 3)) for s in segs for w in s.words]
     want_w, got_w = norm(L.get('asr', L['text'])), norm(got)

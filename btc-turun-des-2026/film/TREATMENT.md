@@ -4,7 +4,7 @@
 **Topic and script:** `naskah/naskah-btc-turun-des-2026.md` (revised version). The facts, numbers and narration stay the same; changes are listed in the conflicts section.
 **Language:** Bahasa Indonesia, one language. Every bilingual label in STYLE.md becomes a single Indonesian line, in the upper line's place and size (DIRECTOR.md §1).
 **Voice:** edge-tts `id-ID-ArdiNeural` (male anchor), with `id-ID-GadisNeural` as the alternative. Planned only; no audio generated yet.
-**Length:** planned about 92 s; produced at 113 s, because the measured voice is longer (see §13).
+**Length:** planned about 92 s; first produced at 113 s (edge-tts), now 144 s with the ElevenLabs voice at natural speed (see §13–14).
 **Channel (fictional):** **DRACK News** (renamed from SIARAN SANDI at the user's request). Plate and bug text: `DRACK`; full wordmark `DRACK News` in Barlow Condensed 800. It is not modelled on any real broadcaster.
 
 ---
@@ -196,3 +196,32 @@ The voice sits about 10 dB above the music, which is ducked about 7 dB under spe
 - **Music:** an original score in D minor at 120 BPM (`mix.py`), sampled from VSCO 2 CE and VCSL (both CC0), plus a synthesised saw pulse. The foley is synthesised (`core/audio/sfx.py`). There is one beat of silence before the $50.000 break.
 - **ffmpeg:** a 7.0.2 static build (johnvansickle.com, GPLv3) sits in `tools/ffmpeg7/bin/`, put first on PATH only for this film's commands. The system ffmpeg 6.x is untouched.
 - **Channel:** renamed to DRACK News.
+
+## 14. Second production pass: ElevenLabs voice and a richer sound layer
+
+- **Voice:** ElevenLabs premade voice **Liam** (`TX3LPaxmHKxFdv7VOQHJ`, young male) with `eleven_multilingual_v2`. Settings: stability 0.50, similarity_boost 0.75, style 0.10, speaker boost on, seed 20261205, **no speed change**. Each line is sent with `previous_text`/`next_text` (the neighbouring lines' spoken text) so the intonation carries across the cuts. The user's first choice, the library voice "Senandika", is refused on the current plan (402), so only premade voices were used.
+- **Audition:** three premade male voices read the hook line (v01): Charlie, Liam and Eric. All passed the speech check. Whisper's language ID on the dry take: Liam id 0.992, Eric 0.987, Charlie 0.894 (with ms/en leakage, an accent tell). Liam is the young, confident, clear voice the user asked for, with a lively pitch range (≈ 9.5 semitones) and natural pauses at the ellipsis. Eric sounded older; Charlie's Indonesian was less clean.
+- **Wrapper:** `tools/tts_elevenlabs.py` sends only the placeholder header `xi-api-key: proxy-injected`; the session proxy injects the real key, and no key is stored. The mp3 takes are cached in `vo/.eleven/` (keyed by voice, model, settings and spoken text; `index.json` maps lines to takes). `build.sh` rebuilds the wavs from the cache with `--offline`, so it needs neither network nor ElevenLabs. `VOICE_FETCH=1 sh build.sh` re-records only the lines whose text changed.
+- **Speech check:** all 14 lines pass `tools/asr_id.py`. Fixes:
+  - v13 "Yield obligasi A-S" was read with English letter names ("IS"). The spoken text is now `a-es` (Indonesian letter names); this one retake was the only regenerated line.
+  - v05's "riset" was heard as "reset" only when Whisper was primed with names. Without the prompt it reads "riset". The domain prompt now includes "riset", and the checker accepts Whisper's spellings of the English pronunciation of Anthropic (anthropik/antropik/entropik). The voice says "Anthropic" the English way, which is correct for the name.
+  - The checker's normaliser now reads "$50.700", "42.000 $" and English-format "44,000".
+- **Pronunciation of the names:** Anthropic (English), CISA ("sisa"), ETF ("e-te-ef"), FOMC ("ef-o-em-si") and Standard Chartered all came through. "Strategy" is transcribed as "strategi" (Indonesian-leaning vowel), which is still understood as the company name.
+- **API use:** 3 audition samples + 14 lines + 1 retake = 18 text-to-speech requests. No sound-generation requests.
+- **Length:** the voice is 128.6 s at natural speed. Shots are ceil-to-0.5 s of (voice + 0.35 s), so the film is **144 s**, and every VO ends 0.26–0.74 s before its cut. The cuts stay on the beat grid.
+- **Retiming:** the old anchors were rebuilt by decoding the cached edge-tts takes (no network), transcribing them, and moving each anchor to the same word boundary in the new take. Shot 13 got extra anchors so the first card's number and lines arrive on "3 miliar", "membeli kembali" and "bukan Bitcoin".
+- **Sound (STYLE.md §8 foley, extended), all synthesised in `mix.py` from filtered noise, sines and clicks:**
+  - air-sweep whooshes on every band wipe and the slant wipe
+  - a swoosh into the sting slam and a swish as the plate flies to the bug
+  - a teletype/keyboard chatter bed on the 16th grid (with carriage returns) under the rundown, and briefly under the ticked rundown
+  - split-flap clatter runs (12 flicks slowing to a settle)
+  - irregular paper flutter on the documents
+  - pen-tick plus glockenspiel on every checkbox and rundown tick
+  - a rubber-stamp thud (pitch-dropping body, slap, paper crack)
+  - descending tones on falling charts
+  - a tick-tock clock on the beat under the 35-minute board until the cut
+  - wooden domino clacks, with the cascade running on after the five counted cards
+  - a 2 s soft riser cut dead into the beat of silence, then a low sub impact (55 to 28 Hz) on the $50.000 break, kept below ~200 Hz so it doesn't mask "jebol"
+  - market ticks under the market story
+- **Ducking:** music −7 dB with the 1.2–5 kHz band thinned under speech; continuous textures (teletype, clock, ticks) about −5 dB; one-shots about −2 dB.
+

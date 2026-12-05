@@ -1,7 +1,9 @@
 #!/bin/sh
 # DRACK News · "Bitcoin anjlok 3 hari" — one-command build (Reels 1080×1920, 30 fps).
-# fonts → voice (edge-tts id-ID, + Indonesian speech check) → events → picture → mix → master → .srt
-# Needs: setup.sh deps voice music; network for edge-tts; ffmpeg 7 (a static build in tools/ffmpeg7/bin is put first on PATH).
+# fonts → voice (ElevenLabs takes from the cache, + Indonesian speech check) → events → picture → mix → master → .srt
+# Needs: setup.sh deps voice music; ffmpeg 7 (a static build in tools/ffmpeg7/bin is put first on PATH).
+# Voice: ElevenLabs "Liam" (premade, eleven_multilingual_v2). The takes are cached in vo/.eleven/, so the build needs no network and no
+# ElevenLabs access. To re-record a changed line (needs the API): VOICE_FETCH=1 sh build.sh  (fetches only lines whose text changed).
 set -e
 HERE=$(cd "$(dirname "$0")" && pwd)
 LIB=${LIB:-$(cd "$HERE/../.." && pwd)}; export LIB
@@ -11,7 +13,11 @@ PY="$LIB/.venv/bin/python"
 export SSL_CERT_FILE=${SSL_CERT_FILE:-/root/.ccr/ca-bundle.crt}
 sh "$HERE/tools/fonts.sh"
 cd "$LIB"
-"$PY" "$HERE/tools/tts_id.py" "$HERE/vo/lines.json" "$HERE/vo" --voice id-ID-ArdiNeural --rate +10%
+if [ -n "$VOICE_FETCH" ]; then
+  (cd "$HERE" && "$PY" tools/tts_elevenlabs.py vo/lines.json vo --voice TX3LPaxmHKxFdv7VOQHJ --stability .5 --similarity .75 --style .1)
+else
+  (cd "$HERE" && "$PY" tools/tts_elevenlabs.py vo/lines.json vo --offline)
+fi
 (cd "$HERE" && "$PY" tools/asr_id.py vo/lines.json vo)
 "$PY" core/audio/sampler.py --need "$HERE/mix.py"
 node core/render/events.mjs "$HERE" --size 1080x1920

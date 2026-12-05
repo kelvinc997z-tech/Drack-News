@@ -1,9 +1,13 @@
 DRACK News · "Bitcoin anjlok 3 hari" (fictional channel; no real broadcaster's name, logo or ident)
 
-Voice      Microsoft edge-tts neural voice id-ID-ArdiNeural (online service; check Microsoft's terms before commercial use)
+Voice      ElevenLabs premade voice "Liam" (TX3LPaxmHKxFdv7VOQHJ), model eleven_multilingual_v2, generated via the ElevenLabs API
+           on the user's account; use is governed by ElevenLabs' terms for that plan (commercial use depends on the plan)
 Music      original score (mix.py), sampled from VS Chamber Orchestra: Community Edition and Versilian Community Sample Library
            (Versilian Studios, CC0), plus a synthesised pulse
-Foley      synthesised in code (core/audio/sfx.py)
+Foley/SFX  all synthesised in code, no recordings: mix.py (whooshes, teletype bed, split-flap clatter, paper flutter, pen ticks,
+           stamp thud, falling tones, clock tick-tock, domino clacks, riser, sub impact, market ticks) built on core/audio/sfx.py
+           primitives (noise, clicks, clacks, thumps, pops); glockenspiel/timpani accents from VSCO 2 CE (CC0)
+           No ElevenLabs sound-generation and no third-party SFX libraries were used
 Map        Natural Earth 1:50m via world-atlas (public domain)
 Fonts      Noto Sans, Barlow Condensed, IBM Plex Mono (SIL Open Font License), subset from Google Fonts
 ffmpeg     7.0.2 static build by John Van Sickle (GPLv3), used as a tool only (tools/ffmpeg7/bin)
