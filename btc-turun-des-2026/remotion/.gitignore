@@ -1,0 +1,6 @@
+node_modules/
+out/*
+!out/btc-turun-des-2026_remotion.mp4
+!out/btc-turun-des-2026_remotion.srt
+.remotion/
+*.log
