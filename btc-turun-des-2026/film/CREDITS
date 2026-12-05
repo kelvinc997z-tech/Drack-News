@@ -1,0 +1,10 @@
+DRACK News · "Bitcoin anjlok 3 hari" (fictional channel; no real broadcaster's name, logo or ident)
+
+Voice      Microsoft edge-tts neural voice id-ID-ArdiNeural (online service; check Microsoft's terms before commercial use)
+Music      original score (mix.py), sampled from VS Chamber Orchestra: Community Edition and Versilian Community Sample Library
+           (Versilian Studios, CC0), plus a synthesised pulse
+Foley      synthesised in code (core/audio/sfx.py)
+Map        Natural Earth 1:50m via world-atlas (public domain)
+Fonts      Noto Sans, Barlow Condensed, IBM Plex Mono (SIL Open Font License), subset from Google Fonts
+ffmpeg     7.0.2 static build by John Van Sickle (GPLv3), used as a tool only (tools/ffmpeg7/bin)
+Facts      the user's brief (5 Dec 2026), see FACTS.md; figures approximate; not financial advice

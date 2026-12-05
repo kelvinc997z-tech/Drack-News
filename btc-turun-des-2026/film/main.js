@@ -494,8 +494,10 @@ function sPress(t) {
     card(x, y, w, h);
     const ez = fit(eb, F.mono, 20, w - 60, 14); text(eb, x + 30, y + 60, F.mono(ez), C.gold, 'left', 2);
     let bx = x + 30; if (up) { tri(x + 58, y + 172, 26, true, C.acc); bx = x + 100; }
-    const bz = fit(big, F.b8, 104, x + w - 30 - bx, 50); text(big, bx, y + 205, F.b8(bz), C.acc, 'left', 1);
-    text(l1, x + 30, y + 290, F.s7(30), C.white); if (l2) text(l2, x + 30, y + 334, F.s7(30), C.white);
+    // card 1 is on screen alone while the voice explains it: its number and lines arrive on the words (≈ 3 miliar / beli kembali / bukan Bitcoin)
+    const kb = i === 0 ? seg(t, 65.15, 65.4) : 1, k1 = i === 0 ? seg(t, 65.5, 65.75) : 1, k2 = i === 0 ? seg(t, 66.0, 66.25) : 1;
+    const bz = fit(big, F.b8, 104, x + w - 30 - bx, 50); push(big, bx, y + 205, F.b8(bz), C.acc, kb, 110, 'left', 1);
+    push(l1, x + 30, y + 290, F.s7(30), C.white, k1, 38); if (l2) push(l2, x + 30, y + 334, F.s7(30), C.white, k2, 38);
     ctx.restore();
   });
 }
@@ -656,7 +658,7 @@ const EVO = [   // [shot, storyboard time, type]
   ['10', 47.3, 'flap'], ['10', 49.0, 'flap'], ['10', 49.0, 'clock'],
   ['11', 55.2, 'clack'], ['11', 55.45, 'clack'], ['11', 55.7, 'clack'], ['11', 55.95, 'clack'], ['11', 56.2, 'clack'], ['11', 57.0, 'slide'],
   ['12', 60.8, 'flap'], ['12', 61.7, 'flap'],
-  ['13', 63.85, 'card'], ['13', 66.5, 'card'], ['13', 68.5, 'card'], ['13', 70.0, 'card'],
+  ['13', 63.85, 'card'], ['13', 65.15, 'pop'], ['13', 65.5, 'slide'], ['13', 66.0, 'slide'], ['13', 66.5, 'card'], ['13', 68.5, 'card'], ['13', 70.0, 'card'],
   ['14', 73.6, 'down'], ['14', 75.8, 'down'],
   ['15', 80.5, 'check'], ['15', 81.0, 'check'], ['15', 81.5, 'check'],
   ['16', 82.6, 'row'], ['16', 83.5, 'row'], ['16', 84.4, 'row'],
