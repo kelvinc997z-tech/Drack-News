@@ -1,0 +1,15 @@
+DRACK News · "Bitcoin, kuantum, dan rasa takut" (fictional channel; no real broadcaster's name, logo or ident)
+
+Voice      ElevenLabs premade voice "Liam" (TX3LPaxmHKxFdv7VOQHJ), model eleven_multilingual_v2, generated via the ElevenLabs API
+           on the user's account; use is governed by ElevenLabs' terms for that plan (commercial use depends on the plan).
+           Lines L14 and L15 reuse takes generated for the first DRACK News episode (same voice and settings).
+Music      original ambient pad (D – Bm – G – A), synthesised in code: tools/mix.py. No samples, no third-party music.
+SFX        all synthesised in code (tools/mix.py): whooshes, ticks, split-flap tiles, domino clacks, thumps, padlock click,
+           ring shimmer, chimes, low hum. No recordings, no SFX libraries, no ElevenLabs sound generation.
+3D         three.js (MIT) via @react-three/fiber (MIT) and @remotion/three; every object built from primitives in
+           src/three/kit.tsx; reflections from three's RoomEnvironment (procedural, no HDR file). Glyph "B" extruded with
+           three's bundled helvetiker_bold typeface (MIT-licensed three.js example asset).
+Fonts      Noto Sans, Barlow Condensed, IBM Plex Mono, Playfair Display Italic (all SIL Open Font License), local woff2.
+Footage    none. No real people, no stock or third-party footage or images.
+Render     Remotion 4.0.548 (see README for licence terms); ffmpeg 7 static build (GPLv3) used as a tool only.
+Facts      see FACTS.md (sources per claim); figures approximate and marked as reported where applicable; not financial advice.

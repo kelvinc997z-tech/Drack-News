@@ -1,0 +1,194 @@
+{
+ "L14": {
+  "key": "c6791d723df8d265",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Yang perlu dipantau: rapat ef-o-em-si The Fed delapan sampai sembilan Desember, arus e-te-ef, dan kabar lanjutan isu kuantum."
+ },
+ "L15": {
+  "key": "67a433194a3c265d",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Ancamannya belum nyata, tapi kepanikannya nyata sekali. Angka bersifat perkiraan, dan ini bukan saran keuangan."
+ },
+ "L01": {
+  "key": "55790c0c21820919",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Tiga hari. Bitcoin jatuh ke level terendah sejak Agustus dua ribu dua puluh empat."
+ },
+ "L02": {
+  "key": "29c48d766b7a1508",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Dari sekitar lima puluh ribu tujuh ratus dolar, ke sekitar empat puluh satu ribu empat ratus dolar."
+ },
+ "L03": {
+  "key": "8589c631daf0bc8d",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Pemicunya bukan peretasan. Tapi satu kata: kuantum."
+ },
+ "L04": {
+  "key": "d11a3091c6f03ced",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Rabu, dua Desember. En-es-a, sisa, dan Gedung Putih, meminta sistem keamanan nasional a-es beralih ke kriptografi tahan kuantum."
+ },
+ "L05": {
+  "key": "c27a0bcf5ca8a929",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Bayangkan dompet Bitcoin sebagai gembok: gemboknya terlihat semua orang, kuncinya hanya dipegang pemilik."
+ },
+ "L06": {
+  "key": "75eeee4ff2db5a96",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Komputer kuantum yang cukup besar, secara teori, bisa menebak kunci dari gemboknya."
+ },
+ "L07": {
+  "key": "8e7ffd9df145393d",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Tapi mesin seperti itu belum ada. Anthropic menyebut temuannya tak berdampak praktis, dan En-es-a bilang: tak ada ancaman langsung."
+ },
+ "L08": {
+  "key": "f2f6ce19c13b3edb",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Yang bergerak adalah rasa takut: likuidasi sekitar tiga koma delapan miliar dolar, dan arus keluar e-te-ef sekitar tujuh ratus lima belas juta dolar dalam sehari."
+ },
+ "L09": {
+  "key": "b86f1d3ed56cfc37",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Tapi kita pernah melihat ini."
+ },
+ "L10": {
+  "key": "1b45fc9766e47be9",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Bitcoin pernah mengganti cara tanda tangannya. Juni dua ribu dua puluh satu, sinyal penambang tembus sembilan puluh persen. November dua ribu dua puluh satu, Taproot aktif."
+ },
+ "L11": {
+  "key": "65026f2731dfe7e4",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Dan resepnya sudah ada: Agustus dua ribu dua puluh empat, Nist menerbitkan standar kriptografi pasca-kuantum pertama."
+ },
+ "L12": {
+  "key": "8d2607dbe6e395bf",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Jadi... ini dua ribu dua puluh satu lagi."
+ },
+ "L13": {
+  "key": "a0a3d09a0f2628ad",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Pertanyaannya bukan apakah Bitcoin bisa berubah, tapi siapa yang perlu bermigrasi, dan kapan."
+ },
+ "L16": {
+  "key": "f5ea5dc1757e2dba",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Follow, Drak News."
+ }
+}

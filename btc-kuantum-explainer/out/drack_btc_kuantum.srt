@@ -1,0 +1,136 @@
+1
+00:00:00,350 --> 00:00:01,398
+Tiga hari.
+
+2
+00:00:01,418 --> 00:00:05,940
+Bitcoin jatuh ke level
+terendah sejak Agustus 2024.
+
+3
+00:00:07,150 --> 00:00:13,030
+Dari sekitar 50.700 dolar,
+ke sekitar 41.400 dolar.
+
+4
+00:00:13,683 --> 00:00:15,313
+Pemicunya bukan peretasan.
+
+5
+00:00:15,363 --> 00:00:17,633
+Tapi satu kata: kuantum.
+
+6
+00:00:18,483 --> 00:00:20,056
+Rabu, 2 Desember.
+
+7
+00:00:20,076 --> 00:00:21,117
+NSA, CISA,
+
+8
+00:00:21,137 --> 00:00:28,193
+dan Gedung Putih meminta sistem keamanan nasional
+AS beralih ke kriptografi tahan kuantum.
+
+9
+00:00:29,017 --> 00:00:33,455
+Bayangkan dompet Bitcoin sebagai
+gembok: gemboknya terlihat semua orang,
+
+10
+00:00:33,475 --> 00:00:35,707
+kuncinya hanya dipegang pemilik.
+
+11
+00:00:36,583 --> 00:00:41,793
+Komputer kuantum yang cukup besar, secara
+teori, bisa menebak kunci dari gemboknya.
+
+12
+00:00:42,617 --> 00:00:45,211
+Tapi mesin seperti itu belum ada.
+
+13
+00:00:45,231 --> 00:00:47,826
+Anthropic menyebut temuannya
+tak berdampak praktis,
+
+14
+00:00:47,846 --> 00:00:51,147
+dan NSA bilang: tak ada ancaman langsung.
+
+15
+00:00:51,983 --> 00:00:57,535
+Yang bergerak adalah rasa takut:
+likuidasi sekitar 3,8 miliar dolar,
+
+16
+00:00:57,555 --> 00:01:02,933
+dan arus keluar ETF sekitar
+715 juta dolar dalam sehari.
+
+17
+00:01:03,783 --> 00:01:05,133
+Tapi kita pernah melihat ini.
+
+18
+00:01:05,983 --> 00:01:09,893
+Bitcoin pernah mengganti
+cara tanda tangannya.
+
+19
+00:01:09,913 --> 00:01:13,823
+Juni 2021, sinyal penambang
+tembus 90 persen.
+
+20
+00:01:13,843 --> 00:01:17,853
+November 2021, Taproot aktif.
+
+21
+00:01:19,317 --> 00:01:22,981
+Dan resepnya sudah ada: Agustus 2024,
+
+22
+00:01:23,001 --> 00:01:26,807
+NIST menerbitkan standar
+kriptografi pasca-kuantum pertama.
+
+23
+00:01:28,783 --> 00:01:31,813
+Jadi, ini 2021 lagi.
+
+24
+00:01:32,683 --> 00:01:35,045
+Pertanyaannya bukan apakah
+Bitcoin bisa berubah,
+
+25
+00:01:35,065 --> 00:01:38,093
+tapi siapa yang perlu
+bermigrasi, dan kapan.
+
+26
+00:01:38,983 --> 00:01:45,041
+Yang perlu dipantau: rapat
+FOMC The Fed 8–9 Desember,
+
+27
+00:01:45,061 --> 00:01:49,353
+arus ETF, dan kabar lanjutan isu kuantum.
+
+28
+00:01:50,150 --> 00:01:53,275
+Ancamannya belum nyata, tapi
+kepanikannya nyata sekali.
+
+29
+00:01:53,295 --> 00:01:57,140
+Angka bersifat perkiraan, dan
+ini bukan saran keuangan.
+
+30
+00:01:58,017 --> 00:01:59,567
+Follow DRACK News.
+
