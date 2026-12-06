@@ -57,7 +57,7 @@ reference does ("Nvidia", "New York"). Phrases reveal word by word as they are s
 
 ## Motion
 
-- One visual idea every 2 to 4 s. The reference's median cut is 3.6 s; ours is 3.5 s (mean 3.4 s) over 32 shots (shortest 1.4 s, longest 6.0 s) in 109.2 s.
+- One visual idea every 2 to 4 s. The reference's median cut is 3.6 s; ours is 3.4 s over 33 shots (shortest 1.4 s, longest 6.0 s) in 110.6 s.
 - Hard cuts on the spoken word, alternating light and dark studios, as in the reference (one-frame luma jumps of 160 to 190 levels).
   A cut is a single change, not a flash. Opposite cuts are never closer than 1.0 s (the reference's minimum is 1.26 s), so there are no flashes.
 - The camera pushes in slowly (about 6% over a shot) or orbits; objects assemble or move in on their word (pins slide in, slabs rise,

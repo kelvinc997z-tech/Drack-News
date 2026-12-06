@@ -4,7 +4,7 @@ Direction  look, type, pacing and grammar studied from a reference video the use
            used in the film: no footage, photo, wording, icons, compositions or audio.
 Voice      ElevenLabs premade voice "Liam" (TX3LPaxmHKxFdv7VOQHJ), model eleven_multilingual_v2, generated via the ElevenLabs API
            on the user's account; use follows ElevenLabs' terms for that plan (commercial use depends on the plan).
-           Eleven lines reuse takes from version 1 and episode 1 (same voice and settings); five lines are new takes.
+           Eleven lines reuse takes from version 1 and episode 1 (same voice and settings); six lines are new takes.
 Music      a quiet synthesised pad (D, Bm, G, A), made in code: tools/mix.py. No samples, no third-party music.
 SFX        synthesised in code (tools/mix.py): whooshes, ticks, split-flap tiles, domino clacks, thumps, a padlock click, a ring
            shimmer, chimes, a low hum. No recordings, no SFX libraries, no ElevenLabs sound generation.

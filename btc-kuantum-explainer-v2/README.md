@@ -1,6 +1,6 @@
 # DRACK News explainer #2, version 2: "Bitcoin, kuantum, dan rasa takut"
 
-An Indonesian vertical explainer (1080×1920, 30 fps, 109.2 s, 32 shots) about the early-December Bitcoin drop and the quantum
+An Indonesian vertical explainer (1080×1920, 30 fps, 110.6 s, 33 shots) about the early-December Bitcoin drop and the quantum
 scare. It is built in [Remotion](https://www.remotion.dev/) to match the look, pacing and grammar of a reference video:
 grey and near-black studios with hard cuts, chrome 3D objects (`@remotion/three`), one green accent, and a small keyword at the
 top that follows the voice word by word. Version 1 is untouched in `../btc-kuantum-explainer/`.
@@ -39,9 +39,9 @@ placeholder header `xi-api-key: proxy-injected`, and no key is stored. Then run 
 ## Structure
 
 ```
-vo/lines.json          final script (16 lines)          vo/.eleven/     cached ElevenLabs takes (index.json maps line to take)
+vo/lines.json          final script (17 lines)          vo/.eleven/     cached ElevenLabs takes (index.json maps line to take)
 src/Root.tsx           composition and local fonts      src/Film.tsx    hard cuts, studio backgrounds, keyword, DRACK mark
-src/Shots.tsx          the 32 shots and their cut words  src/ui.tsx      type, phrases, pills, flip counter, ring, mark, timing
+src/Shots.tsx          the 33 shots and their cut words  src/ui.tsx      type, phrases, pills, flip counter, ring, mark, timing
 src/three/kit.tsx      3D: studio lighting, chrome and gloss materials, coin, padlock, key, chip, domino, slab, block
 tools/                 tts_elevenlabs.py, asr_id.py, timeline.py, mix.py, master_audio.sh
 public/fonts, public/audio
@@ -53,8 +53,7 @@ What is 3D and what is SVG:
   padlock (S10, S13, S23), key (S11, S13), dominoes (S17), cubes (S18, S22, S26, S29). Lighting is three's procedural
   `RoomEnvironment` through PMREM, with ACES tone mapping and a soft contact shadow.
 - SVG: the keyword and all text, word-by-word phrases, green pills, flip counters (S03, S06, S25, S28), the progress ring (S21),
-  the timeline (S22) and the DRACK mark. S01, S09, S19, S25, S27, S31 and S32 are type only.
-Shot ids skip S04: that beat ("Biar kami jelaskan.") was dropped at the owner's request, and the other ids were kept.
+  the timeline (S22) and the DRACK mark. S01, S04, S09, S19, S25, S27, S31 and S32 are type only.
 
 ## Licences
 

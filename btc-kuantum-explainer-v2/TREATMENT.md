@@ -1,6 +1,6 @@
 # TREATMENT: DRACK News explainer #2, version 2 ("Bitcoin, kuantum, dan rasa takut")
 
-Instagram Reels, 1080×1920, 30 fps, Bahasa Indonesia, 109.2 s, 32 shots. Look, type, motion and sound follow DESIGN.md;
+Instagram Reels, 1080×1920, 30 fps, Bahasa Indonesia, 110.6 s, 33 shots. Look, type, motion and sound follow DESIGN.md;
 facts and sources are in FACTS.md. Voice: ElevenLabs Liam.
 
 ## Story beats mapped onto the reference's structure
@@ -9,6 +9,7 @@ facts and sources are in FACTS.md. Voice: ElevenLabs Liam.
 |---|---|---|
 | Cold fact | L01 | S01 "3 hari" fact card (dark), S02 coin drops, "Terendah sejak Agustus 2024" (light) |
 | Big number | L02 | S03 flip counter $50.700 to $41.400 (dark) |
+| "Biar kami jelaskan." | L02b | S04 type only (light) |
 | What happened | L03, L04 | S05 chip assembles, core lights on "kuantum"; S06 RABU pill and DES 2 flip tile; S07 three documents rise (NSA, CISA, Gedung Putih); S08 one document turns, "Sistem keamanan nasional AS"; S09 "Kriptografi tahan kuantum" |
 | Simple metaphor | L05, L06 | S10 padlock, "Gembok: terlihat semua orang"; S11 key, "Kunci: hanya pemilik"; S12 chip grows, "Secara teori"; S13 a lit key builds itself beside the lock |
 | Reality check | L07, L08 | S14 the chip goes dark, "Belum ada."; S15 Anthropic and S16 NSA statements (summaries, reported); S17 dominoes, ~$3,8 miliar; S18 cubes leave, -$715 juta |
@@ -27,8 +28,7 @@ Changed so the copy passes antislop-copywriting (new ElevenLabs takes for these 
 - L08 "Yang bergerak adalah rasa takut: ..." became "Lalu terjadi aksi jual: ..." (an abstraction given a human verb, deferred subject).
 - L13 "Pertanyaannya bukan apakah Bitcoin bisa berubah, tapi ..." became "Yang belum terjawab: siapa yang perlu bermigrasi, dan kapan." ("the real question is" plus negative parallelism).
 - L15 "Ancamannya belum nyata, tapi kepanikannya nyata sekali. ..." became "Komputer kuantum yang mampu menebak kunci Bitcoin belum ada. Angka di video ini perkiraan, dan ini bukan saran keuangan." (aphorism formula).
-- "Biar kami jelaskan." (L02b, shot S04) was added for the brief, then dropped at the owner's request: it says nothing the next
-  line does not show. Its take was generated once and is not used. The cut now goes from the flip counter (S03) straight to
-  the chip (S05) on the first word of L03.
+- L02b "Biar kami jelaskan." is new; the brief asked for this beat. It is a signposting phrase that antislop-copywriting bans.
+  The owner was asked, briefly dropped it, then kept it on 2026-12-06 (owner override, recorded in the antislop report).
 
 Unchanged lines reuse their cached takes.

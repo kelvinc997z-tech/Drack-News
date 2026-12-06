@@ -153,6 +153,7 @@ for c in cut_times()[1:]: add(whoosh(.45), c - .22, .05, pan=rng.uniform(-.3, .3
 add(thump(), W('L01', 'bitcoin') + .8, .16)                                   # the coin lands
 f1 = W('L02', '41.400')
 for i in range(7): add(flip_tile(), f1 + i * .07 + .15, .10, pan=-.4 + i * .13)
+add(tick(2200), W('L02b', 'biar'), .05)
 add(hum(2.6, 110), W('L03', 'kuantum') - .1, .045)
 add(tick(2400), W('L04', 'rabu'), .07); add(flip_tile(), W('L04', '2') + .15, .12)
 for j, w in enumerate(['nsa', 'cisa', 'gedung']): add(thump(), W('L04', w) + .2, .10, pan=(j - 1) * .5)

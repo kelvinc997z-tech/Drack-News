@@ -13,116 +13,120 @@ Dari sekitar 50.700 dolar,
 ke sekitar 41.400 dolar.
 
 4
-00:00:12,300 --> 00:00:15,050
+00:00:12,300 --> 00:00:13,490
+Biar kami jelaskan.
+
+5
+00:00:13,700 --> 00:00:16,450
 Pemicunya kekhawatiran
 soal komputer kuantum.
 
-5
-00:00:15,833 --> 00:00:17,463
+6
+00:00:17,233 --> 00:00:18,863
 Rabu, 2 Desember.
 
-6
-00:00:17,793 --> 00:00:19,343
+7
+00:00:19,193 --> 00:00:20,743
 NSA, CISA,
 
-7
-00:00:19,393 --> 00:00:25,543
+8
+00:00:20,793 --> 00:00:26,943
 dan Gedung Putih meminta sistem keamanan nasional
 AS beralih ke kriptografi tahan kuantum.
 
-8
-00:00:25,767 --> 00:00:29,377
+9
+00:00:27,167 --> 00:00:30,777
 Dompet Bitcoin mirip gembok:
 gemboknya terlihat semua orang,
 
-9
-00:00:29,447 --> 00:00:31,257
+10
+00:00:30,847 --> 00:00:32,657
 kuncinya hanya dipegang pemilik.
 
-10
-00:00:31,433 --> 00:00:36,643
+11
+00:00:32,833 --> 00:00:38,043
 Komputer kuantum yang cukup besar, secara
 teori, bisa menebak kunci dari gemboknya.
 
-11
-00:00:36,900 --> 00:00:38,690
+12
+00:00:38,300 --> 00:00:40,090
 Tapi mesin seperti itu belum ada.
 
-12
-00:00:39,280 --> 00:00:42,060
+13
+00:00:40,680 --> 00:00:43,460
 Anthropic menyebut temuannya
 tak berdampak praktis,
 
-13
-00:00:42,080 --> 00:00:45,430
+14
+00:00:43,480 --> 00:00:46,830
 dan NSA bilang: tak ada ancaman langsung.
 
-14
-00:00:45,700 --> 00:00:50,710
+15
+00:00:47,100 --> 00:00:52,110
 Lalu terjadi aksi jual: likuidasi
 sekitar 3,8 miliar dolar,
 
-15
-00:00:50,740 --> 00:00:56,070
+16
+00:00:52,140 --> 00:00:57,470
 dan arus keluar ETF sekitar
 715 juta dolar dalam sehari.
 
-16
-00:00:56,300 --> 00:00:57,650
+17
+00:00:57,700 --> 00:00:59,050
 Tapi kita pernah melihat ini.
 
-17
-00:00:57,933 --> 00:01:00,523
+18
+00:00:59,333 --> 00:01:01,923
 Bitcoin pernah mengganti
 cara tanda tangannya.
 
-18
-00:01:00,653 --> 00:01:05,773
+19
+00:01:02,053 --> 00:01:07,173
 Juni 2021, sinyal penambang
 tembus 90 persen.
 
-19
-00:01:05,793 --> 00:01:09,803
+20
+00:01:07,193 --> 00:01:11,203
 November 2021, Taproot aktif.
 
-20
-00:01:10,700 --> 00:01:14,150
+21
+00:01:12,100 --> 00:01:15,550
 Dan resepnya sudah ada: Agustus 2024,
 
-21
-00:01:14,640 --> 00:01:18,190
+22
+00:01:16,040 --> 00:01:19,590
 NIST menerbitkan standar
 kriptografi pasca-kuantum pertama.
 
-22
-00:01:19,567 --> 00:01:22,597
+23
+00:01:20,967 --> 00:01:23,997
 Jadi, ini 2021 lagi.
 
-23
-00:01:22,900 --> 00:01:27,030
+24
+00:01:24,300 --> 00:01:28,430
 Yang belum terjawab: siapa yang
 perlu bermigrasi, dan kapan.
 
-24
-00:01:27,333 --> 00:01:33,863
+25
+00:01:28,733 --> 00:01:35,263
 Yang perlu dipantau: rapat
 FOMC The Fed 8–9 Desember,
 
-25
-00:01:34,013 --> 00:01:37,703
+26
+00:01:35,413 --> 00:01:39,103
 arus ETF, dan kabar lanjutan isu kuantum.
 
-26
-00:01:37,933 --> 00:01:41,063
+27
+00:01:39,333 --> 00:01:42,463
 Komputer kuantum yang mampu
 menebak kunci Bitcoin belum ada.
 
-27
-00:01:41,313 --> 00:01:44,743
+28
+00:01:42,713 --> 00:01:46,143
 Angka di video ini perkiraan,
 dan ini bukan saran keuangan.
 
-28
-00:01:45,267 --> 00:01:46,817
+29
+00:01:46,667 --> 00:01:48,217
 Follow DRACK News.
 

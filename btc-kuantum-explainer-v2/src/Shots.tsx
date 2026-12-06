@@ -41,6 +41,11 @@ const S03: React.FC<P> = ({ T }) => {
   </Svg>;
 };
 
+// 04 light: type-only beat
+const S04: React.FC<P> = ({ T }) => <Svg>
+  <Say T={T} words={['Biar', 'kami', 'jelaskan.']} at={ws('L02b', ['biar', 'kami', 'jelaskan'])} y={980} size={72} fill={INK} />
+</Svg>;
+
 // 05 dark: the quantum chip assembles, its core lights on "kuantum"
 const S05: React.FC<P> = ({ T, t, d }) => {
   const q = W('L03', 'kuantum');
@@ -377,6 +382,7 @@ export const SHOTS: Shot[] = [
   { id: 'S01', at: cut('L01'), dark: true, C: S01 },
   { id: 'S02', at: cut('L01', 'Bitcoin'), dark: false, C: S02 },
   { id: 'S03', at: cut('L02'), dark: true, C: S03 },
+  { id: 'S04', at: cut('L02b'), dark: false, C: S04 },
   { id: 'S05', at: cut('L03'), dark: true, C: S05 },
   { id: 'S06', at: cut('L04'), dark: false, C: S06 },
   { id: 'S07', at: cut('L04', 'NSA'), dark: true, C: S07 },
