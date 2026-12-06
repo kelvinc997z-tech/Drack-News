@@ -2,15 +2,25 @@
 // word, light and dark studios alternating. Each shot gets T (film seconds), t (seconds since its own cut) and d (shot
 // length). Beats use W(line, word). The metaphor: a bell on a shop counter is OTC; a price tag is a quote.
 import React from 'react';
-import { Stage as Studio, Shadow, push, ChatBubble, DeskBell, ShopCounter, Funnel, PriceTag, BillStack, Token, Monitor, Receipt, ChainLinks, BalanceScale, EmptyBox, IdBadge, Clipboard, Institution, Globe, Binoculars, LogoTile } from '../src/three';
+import { Stage as Studio, Shadow, push, ChatBubble, DeskBell, ShopCounter, Funnel, PriceTag, BillStack, Token, Receipt, ChainLinks, BalanceScale, EmptyBox, IdBadge, Clipboard, Institution, Globe, Binoculars, LogoTile, CryptoCoin, CandleScreen, HardwareWallet } from '../src/three';
 import { INK, PAPER, SUB_LIGHT, SUB_DARK, F, Txt, Say, Pill, Svg, seg, lerp, eo, eio, W, ws, cut, type Shot, type ShotProps as P } from '../src/kit';
 
-// 01 dark: cold open, the city and the market
-const S01: React.FC<P> = ({ T }) => <Svg>
-  <Pill y={760} label="JAKARTA" k={seg(T, W('L01', 'jakarta'), W('L01', 'jakarta') + .3)} size={36} />
-  <Say T={T} words={['OTC', 'crypto']} at={ws('L01', ['otc', 'crypto'])} y={960} size={110} fill={PAPER} />
-  <Say T={T} words={['trading']} at={[W('L01', 'trading')]} y={1080} size={110} fill={PAPER} />
-</Svg>;
+// 01 dark: cold open: three crypto coins (Bitcoin, Ethereum, a dollar stablecoin) turn in, then the city and the market
+const S01: React.FC<P> = ({ T, t, d }) => {
+  const o = W('L01', 'otc');
+  const coins: ['btc' | 'eth' | 'usd', number, number][] = [['btc', -.68, .15], ['usd', 0, 0], ['eth', .68, .3]];
+  return <>
+    <Studio dark cam={push(t, d)} target={[0, .55, 0]}>
+      {coins.map(([v, x, ph], i) => <group key={v} position={[x, 1.0 + .04 * Math.sin(t * 2 + i), -Math.abs(x) * .3]} scale={eo(seg(T, o - .3 + i * .12, o + i * .12 + .2)) + .001}>
+        <CryptoCoin size={.26} variant={v} progress={-.1 + x * -.08 + Math.sin(t * .8 + ph) * .04} /></group>)}
+    </Studio>
+    <Svg>
+      <Pill y={1120} label="JAKARTA" k={seg(T, W('L01', 'jakarta'), W('L01', 'jakarta') + .3)} size={36} />
+      <Say T={T} words={['OTC', 'crypto']} at={ws('L01', ['otc', 'crypto'])} y={1270} size={100} fill={PAPER} />
+      <Say T={T} words={['trading']} at={[W('L01', 'trading')]} y={1380} size={100} fill={PAPER} />
+    </Svg>
+  </>;
+};
 
 // 02 light: three chat bubbles, typing; they shrink away after "chats"
 const S02: React.FC<P> = ({ T, t, d }) => {
@@ -74,12 +84,15 @@ const S07: React.FC<P> = ({ T, t, d }) => {
   const h = W('L04', 'hand');
   return <>
     <Studio dark cam={push(t, d)} target={[0, .6, 0]}>
-      <group position={[0, .72, 0]} rotation={[0, .25 - t * .06, 0]}><ChatBubble size={.42} progress={(t * 1.1) % 1.3} /></group>
+      <group position={[0, .95, 0]} rotation={[0, .25 - t * .06, 0]}><ChatBubble size={.36} progress={(t * 1.1) % 1.3} /></group>
+      <group position={[-.74, .5, .2]} scale={eo(seg(T, W('L04', 'crypto-to-fiat') - .1, W('L04', 'crypto-to-fiat') + .3)) + .001}><CryptoCoin size={.2} variant="btc" progress={.06 + t * .03} /></group>
+      <group position={[.6, .2, .2]} rotation={[0, -.4, 0]} scale={eo(seg(T, W('L04', 'crypto-to-fiat') + .2, W('L04', 'crypto-to-fiat') + .6)) + .001}><BillStack size={.26} /></group>
+      <Shadow y={-.02} w={2.4} d={1.0} opacity={.45} />
     </Studio>
     <Svg>
-      <Txt y={1230} f={F.sans(30, 500)} fill={SUB_DARK} o={eo(seg(T, W('L04', 'desks'), W('L04', 'desks') + .3))}>crypto-to-fiat desks, as the company describes them</Txt>
-      <Say T={T} words={['still', 'deal', 'by', 'hand']} at={ws('L04', ['still', 'deal', 'by', 'hand'])} y={1330} size={72} fill={PAPER} />
-      <Txt y={1400} f={F.sans(28, 500)} fill={SUB_DARK} o={eo(seg(T, h + .1, h + .4))}>over chat</Txt>
+      <Say T={T} words={['still', 'deal', 'by', 'hand']} at={ws('L04', ['still', 'deal', 'by', 'hand'])} y={1300} size={72} fill={PAPER} />
+      <Txt y={1370} f={F.sans(30, 500)} fill={SUB_DARK} o={eo(seg(T, W('L04', 'desks'), W('L04', 'desks') + .3))}>crypto-to-fiat desks, over chat</Txt>
+      <Txt y={1420} f={F.sans(28, 500)} fill={SUB_DARK} o={eo(seg(T, h + .1, h + .4))}>as the company describes them</Txt>
     </Svg>
   </>;
 };
@@ -133,13 +146,14 @@ const S11: React.FC<P> = ({ T, t, d }) => {
   </>;
 };
 
-// 12 light: a stablecoin token rises and turns, its rim lit on "releases"
+// 12 light: a dollar stablecoin rises out of the desk's hardware wallet on "releases", its rim lit
 const S12: React.FC<P> = ({ T, t, d }) => {
   const r = W('L08', 'releases');
   return <>
-    <Studio cam={push(t, d)} target={[0, .6, 0]}>
-      <group position={[0, lerp(.35, .72, eo(seg(T, r, r + .6))), 0]}><Token size={.44} glow={1} progress={t * .12} /></group>
-      <Shadow y={-.1} w={1.2} d={1.0} opacity={.35} />
+    <Studio cam={push(t, d, 9, 8.5, 2.6)} target={[0, .5, 0]}>
+      <group position={[0, lerp(.25, .95, eo(seg(T, r, r + .7))), 0]} scale={eo(seg(T, r - .1, r + .3)) + .001}><CryptoCoin size={.34} variant="usd" glow={1} progress={.1 + t * .1} /></group>
+      <group position={[0, .05, .1]} rotation={[0, .35, 0]}><HardwareWallet size={.38} glow={T >= r ? 1 : 0} /></group>
+      <Shadow y={-.01} w={1.6} d={1.0} opacity={.45} />
     </Studio>
     <Svg>
       <Say T={T} words={['Stablecoins']} at={[W('L08', 'stablecoins')]} y={1300} size={72} fill={INK} />
@@ -153,7 +167,7 @@ const S13: React.FC<P> = ({ T, t, d }) => {
   const i = W('L09', 'intellitrade');
   return <>
     <Studio dark cam={push(t, d)} target={[0, .55, 0]}>
-      <group position={[0, -.05, 0]} rotation={[0, .3 - t * .07, 0]}><Monitor size={.45} progress={eio(seg(T, W('L09', 'screen'), W('L09', 'screen') + .8))} /></group>
+      <group position={[0, -.05, 0]} rotation={[0, .3 - t * .07, 0]}><CandleScreen size={.45} progress={eio(seg(T, W('L09', 'trading') - .2, W('L09', 'screen') + .8))} glow={T >= W('L09', 'brokers') ? 1 : 0} /></group>
       <Shadow y={-.04} w={1.4} d={1.0} opacity={.5} />
     </Studio>
     <Svg>
@@ -191,7 +205,8 @@ const S16: React.FC<P> = ({ T, t, d }) => {
   const u = W('L11', 'uploads'), a = W('L11', 'asset');
   return <>
     <Studio cam={push(t, d)} target={[0, .6, 0]}>
-      <group position={[0, -.05, 0]} rotation={[0, .3 - t * .06, 0]}><Receipt size={.48} progress={eo(seg(T, u, W('L11', 'receipt') + .4))} glow={T >= a ? 1 : 0} /></group>
+      <group position={[-.3, -.05, 0]} rotation={[0, .3 - t * .06, 0]}><Receipt size={.44} progress={eo(seg(T, u, W('L11', 'receipt') + .4))} glow={T >= a ? 1 : 0} /></group>
+      <group position={[.62, .02, .35]} rotation={[0, -.5, 0]} scale={eo(seg(T, W('L11', 'gets') - .1, W('L11', 'gets') + .3)) + .001}><HardwareWallet size={.2} glow={T >= a ? 1 : 0} /></group>
       <Shadow y={-.04} w={1.2} d={.9} opacity={.4} />
     </Studio>
     <Svg>

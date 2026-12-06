@@ -9,13 +9,16 @@ Voice      ElevenLabs premade voice "Liam" (TX3LPaxmHKxFdv7VOQHJ), model eleven_
            "Let us explain." and "Follow DRACK News." reuse earlier cached takes. All takes are cached in episode/vo/cache/.
 Music      a quiet synthesised pad, made in code (tools/mix.py). No samples, no third-party music.
 SFX        synthesised in code (tools/mix.py). No recordings, no SFX libraries.
-3D         18 new models made for this episode from three.js primitives, in src/three/models/ep5/: ChatBubble, DeskBell,
+3D         21 new models made for this episode from three.js primitives, in src/three/models/ep5/: ChatBubble, DeskBell,
            ShopCounter, Funnel, PriceTag, BillStack, Token, Monitor, Receipt, ChainLinks, BalanceScale, EmptyBox, IdBadge,
-           Clipboard, Institution, Globe, Binoculars, LogoTile. None of the template's or earlier episodes' models appear in the film.
+           Clipboard, Institution, Globe, Binoculars, LogoTile,
+           CryptoCoin, CandleScreen, HardwareWallet. None of the template's or earlier episodes' models appear in the film.
            three.js (MIT) via @react-three/fiber (MIT) and @remotion/three; reflections from three's procedural
            RoomEnvironment.
 Logo       Black IntelliSense favicon ("B."), unchanged, from blackintellisense.com/assets/brand/favicon.png; shown in S03
            and on the cover at the owner's request to identify the company profiled. Trademark of its owner.
+Crypto     CryptoCoin carries the Bitcoin logo (public domain) and the Ethereum logo (Ethereum Foundation, CC BY 3.0,
+           ethereum.org/assets), redrawn in 3D, plus a generic "$" stablecoin with no issuer's logo. Added at the owner's request.
 Fonts      Montserrat and Playfair Display Italic (SIL Open Font License), local woff2 files.
 Footage    none. No real people, no stock or third-party footage or images.
 Render     Remotion 4.0.548; ffmpeg 7 static build (GPLv3) used as a tool only.

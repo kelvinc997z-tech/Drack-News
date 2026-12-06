@@ -17,3 +17,6 @@ export { Institution } from './Institution';
 export { Globe } from './Globe';
 export { Binoculars } from './Binoculars';
 export { LogoTile } from './LogoTile';
+export { CryptoCoin } from './CryptoCoin';
+export { CandleScreen } from './CandleScreen';
+export { HardwareWallet } from './HardwareWallet';
