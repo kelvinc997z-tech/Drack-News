@@ -16,3 +16,4 @@ export { Clipboard } from './Clipboard';
 export { Institution } from './Institution';
 export { Globe } from './Globe';
 export { Binoculars } from './Binoculars';
+export { LogoTile } from './LogoTile';

@@ -3,7 +3,7 @@
 // npx remotion render ModelGallery out/model_gallery.mp4   (or open it in `npx remotion studio`)
 import React from 'react';
 import { AbsoluteFill, Sequence, useCurrentFrame, useVideoConfig } from 'remotion';
-import { Stage, Shadow, ChatBubble, DeskBell, ShopCounter, Funnel, PriceTag, BillStack, Token, Monitor, Receipt, ChainLinks, BalanceScale, EmptyBox, IdBadge, Clipboard, Institution, Globe, Binoculars } from './index';
+import { Stage, Shadow, ChatBubble, DeskBell, ShopCounter, Funnel, PriceTag, BillStack, Token, Monitor, Receipt, ChainLinks, BalanceScale, EmptyBox, IdBadge, Clipboard, Institution, Globe, Binoculars, LogoTile } from './index';
 import { BG_LIGHT, BG_DARK, F, INK, PAPER, SUB_LIGHT, SUB_DARK } from '../kit/tokens';
 import { seg, eio, lerp } from '../kit/timing';
 
@@ -45,6 +45,8 @@ export const GALLERY: G[] = [
     render: (p, g, t) => <group position={[0, .72, 0]}><Globe size={.5} glow={g} progress={p} spin={t * .4} /></group> },
   { name: 'Binoculars', props: 'size, material, glow (lens rings)', target: [0, .5, 0],
     render: (p, g, t) => <group position={[0, .55, 0]} rotation={[.1, .5 - t * .15, 0]}><Binoculars size={.45} glow={g} /></group> },
+  { name: 'LogoTile', props: 'size, material, glow (edge), src (favicon in public/)', target: [0, .6, 0],
+    render: (p, g, t) => <group position={[0, .7, 0]} rotation={[0, .4 - t * .15, 0]}><LogoTile size={.45} glow={g} /></group> },
 ];
 export const GALLERY_SECONDS = 4;   // per model: 2 s light, 2 s dark
 

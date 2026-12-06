@@ -2,7 +2,7 @@
 // word, light and dark studios alternating. Each shot gets T (film seconds), t (seconds since its own cut) and d (shot
 // length). Beats use W(line, word). The metaphor: a bell on a shop counter is OTC; a price tag is a quote.
 import React from 'react';
-import { Stage as Studio, Shadow, push, ChatBubble, DeskBell, ShopCounter, Funnel, PriceTag, BillStack, Token, Monitor, Receipt, ChainLinks, BalanceScale, EmptyBox, IdBadge, Clipboard, Institution, Globe, Binoculars } from '../src/three';
+import { Stage as Studio, Shadow, push, ChatBubble, DeskBell, ShopCounter, Funnel, PriceTag, BillStack, Token, Monitor, Receipt, ChainLinks, BalanceScale, EmptyBox, IdBadge, Clipboard, Institution, Globe, Binoculars, LogoTile } from '../src/three';
 import { INK, PAPER, SUB_LIGHT, SUB_DARK, F, Txt, Say, Pill, Svg, seg, lerp, eo, eio, W, ws, cut, type Shot, type ShotProps as P } from '../src/kit';
 
 // 01 dark: cold open, the city and the market
@@ -26,12 +26,20 @@ const S02: React.FC<P> = ({ T, t, d }) => {
   </>;
 };
 
-// 03 dark: the name and the start date
-const S03: React.FC<P> = ({ T }) => <Svg>
-  <Say T={T} words={['Black']} at={[W('L02', 'black')]} y={920} size={120} fill={PAPER} />
-  <Say T={T} words={['IntelliSense']} at={[W('L02', 'intellisense')]} y={1050} size={120} fill={PAPER} />
-  <Pill y={1200} label="SINCE MARCH 2026" k={seg(T, W('L02', 'march'), W('L02', 'march') + .3)} size={36} />
-</Svg>;
+// 03 dark: the company's own favicon on a tile turns in, then the name and the start date
+const S03: React.FC<P> = ({ T, t, d }) => {
+  const b = W('L02', 'black');
+  return <>
+    <Studio dark cam={push(t, d)} target={[0, .55, 0]}>
+      <group position={[0, .95, 0]} rotation={[0, lerp(-.9, -.15, eo(seg(t, 0, 1.0))) + t * .03, 0]} scale={eo(seg(T, b - .1, b + .35)) + .001}><LogoTile size={.36} /></group>
+    </Studio>
+    <Svg>
+      <Say T={T} words={['Black']} at={[b]} y={1200} size={110} fill={PAPER} />
+      <Say T={T} words={['IntelliSense']} at={[W('L02', 'intellisense')]} y={1320} size={110} fill={PAPER} />
+      <Pill y={1440} label="SINCE MARCH 2026" k={seg(T, W('L02', 'march'), W('L02', 'march') + .3)} size={36} />
+    </Svg>
+  </>;
+};
 
 // 04 light: type-only beat
 const S04: React.FC<P> = ({ T }) => <Svg>
