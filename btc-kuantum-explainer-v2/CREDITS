@@ -1,0 +1,18 @@
+DRACK News explainer #2, version 2: "Bitcoin, kuantum, dan rasa takut" (fictional channel; no real broadcaster's name, logo or ident)
+
+Direction  look, type, pacing and grammar studied from a reference video the user supplied (see DESIGN.md). Nothing from it is
+           used in the film: no footage, photo, wording, icons, compositions or audio.
+Voice      ElevenLabs premade voice "Liam" (TX3LPaxmHKxFdv7VOQHJ), model eleven_multilingual_v2, generated via the ElevenLabs API
+           on the user's account; use follows ElevenLabs' terms for that plan (commercial use depends on the plan).
+           Eleven lines reuse takes from version 1 and episode 1 (same voice and settings); five lines are new takes.
+Music      a quiet synthesised pad (D, Bm, G, A), made in code: tools/mix.py. No samples, no third-party music.
+SFX        synthesised in code (tools/mix.py): whooshes, ticks, split-flap tiles, domino clacks, thumps, a padlock click, a ring
+           shimmer, chimes, a low hum. No recordings, no SFX libraries, no ElevenLabs sound generation.
+3D         three.js (MIT) through @react-three/fiber (MIT) and @remotion/three. Every object is built from primitives in
+           src/three/kit.tsx; reflections come from three's procedural RoomEnvironment (no HDR file). The coin's "B" is
+           extruded from three's bundled helvetiker_bold typeface (an MIT-licensed three.js example asset).
+Fonts      Montserrat (SIL Open Font License, public/fonts/OFL-Montserrat.txt, from @fontsource/montserrat 5.3.0) and
+           Playfair Display Italic (SIL Open Font License), local woff2 files.
+Footage    none. No real people, no stock or third-party footage or images.
+Render     Remotion 4.0.548 (licence terms in README); ffmpeg 7 static build (GPLv3) used as a tool only.
+Facts      FACTS.md lists the source of every claim. Figures are approximate and marked as reported where they are; not financial advice.
