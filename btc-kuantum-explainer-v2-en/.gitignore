@@ -1,0 +1,7 @@
+node_modules/
+out/*
+!out/drack_btc_quantum_v2_en.mp4
+!out/drack_btc_quantum_v2_en.srt
+.remotion/
+*.log
+__pycache__/

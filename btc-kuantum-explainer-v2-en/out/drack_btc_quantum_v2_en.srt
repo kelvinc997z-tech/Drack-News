@@ -1,0 +1,137 @@
+1
+00:00:00,100 --> 00:00:00,830
+Three days.
+
+2
+00:00:01,280 --> 00:00:04,550
+Bitcoin fell to its lowest
+level since August 2024.
+
+3
+00:00:04,967 --> 00:00:10,637
+From about $50,700 on Thursday
+to about $41,400 on Saturday.
+
+4
+00:00:11,000 --> 00:00:11,930
+Let us explain.
+
+5
+00:00:12,300 --> 00:00:14,410
+The trigger was fear of quantum computers.
+
+6
+00:00:14,833 --> 00:00:17,423
+On Wednesday, December 2, the NSA,
+
+7
+00:00:17,653 --> 00:00:19,873
+CISA and the White House asked US
+
+8
+00:00:19,893 --> 00:00:23,563
+national security systems to move
+to quantum-resistant cryptography.
+
+9
+00:00:23,867 --> 00:00:27,767
+A Bitcoin wallet works like a
+padlock: everyone can see the lock,
+
+10
+00:00:27,787 --> 00:00:29,697
+but only the owner holds the key.
+
+11
+00:00:29,967 --> 00:00:33,957
+In theory, a big enough quantum computer
+could work out the key from the lock.
+
+12
+00:00:34,267 --> 00:00:35,997
+That machine doesn't exist yet.
+
+13
+00:00:36,687 --> 00:00:39,737
+Anthropic says its findings
+have no practical impact,
+
+14
+00:00:39,907 --> 00:00:42,577
+and the NSA says there
+is no immediate threat.
+
+15
+00:00:44,000 --> 00:00:48,060
+Selling followed: about $3.8
+billion in liquidations,
+
+16
+00:00:48,080 --> 00:00:55,570
+and about $715 million in outflows from
+US spot Bitcoin ETFs in a single day.
+
+17
+00:00:55,867 --> 00:00:56,997
+But we've seen this before.
+
+18
+00:00:57,367 --> 00:00:59,907
+Bitcoin has already changed
+how it signs transactions,
+
+19
+00:00:59,927 --> 00:01:02,157
+with an upgrade called Taproot.
+
+20
+00:01:02,707 --> 00:01:06,447
+In June 2021, miner
+signalling passed 90 percent.
+
+21
+00:01:06,467 --> 00:01:10,077
+In November 2021, Taproot went live.
+
+22
+00:01:10,433 --> 00:01:12,323
+The new cryptography already exists.
+
+23
+00:01:12,733 --> 00:01:17,223
+In August 2024, NIST published
+the first post-quantum standards.
+
+24
+00:01:17,867 --> 00:01:20,637
+So, this is 2021 again.
+
+25
+00:01:20,967 --> 00:01:24,177
+Two questions are still open:
+who needs to migrate, and when.
+
+26
+00:01:24,500 --> 00:01:29,030
+What to watch: the Fed's FOMC
+meeting on December 8 and 9,
+
+27
+00:01:29,180 --> 00:01:32,710
+ETF flows, and further news
+on the quantum question.
+
+28
+00:01:33,033 --> 00:01:36,923
+A quantum computer that can work
+out Bitcoin keys doesn't exist yet.
+
+29
+00:01:37,513 --> 00:01:41,903
+The figures in this video are estimates,
+and this is not financial advice.
+
+30
+00:01:43,000 --> 00:01:44,050
+Follow DRACK News.
+

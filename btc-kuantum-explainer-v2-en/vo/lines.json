@@ -1,0 +1,80 @@
+[
+ {
+  "id": "L01",
+  "text": "Three days. Bitcoin fell to its lowest level since August 2024.",
+  "say": "Three days. Bitcoin fell to its lowest level since August twenty twenty-four."
+ },
+ {
+  "id": "L02",
+  "text": "From about $50,700 on Thursday to about $41,400 on Saturday.",
+  "say": "From about fifty thousand seven hundred dollars on Thursday, to about forty-one thousand four hundred dollars on Saturday."
+ },
+ {
+  "id": "L02b",
+  "text": "Let us explain."
+ },
+ {
+  "id": "L03",
+  "text": "The trigger was fear of quantum computers."
+ },
+ {
+  "id": "L04",
+  "text": "On Wednesday, December 2, the NSA, CISA and the White House asked US national security systems to move to quantum-resistant cryptography.",
+  "say": "On Wednesday, December second, the N.S.A., CISA, and the White House asked U.S. national security systems to move to quantum-resistant cryptography."
+ },
+ {
+  "id": "L05",
+  "text": "A Bitcoin wallet works like a padlock: everyone can see the lock, but only the owner holds the key."
+ },
+ {
+  "id": "L06",
+  "text": "In theory, a big enough quantum computer could work out the key from the lock."
+ },
+ {
+  "id": "L07",
+  "text": "That machine doesn't exist yet. Anthropic says its findings have no practical impact, and the NSA says there is no immediate threat.",
+  "say": "That machine doesn't exist yet. Anthropic says its findings have no practical impact, and the N.S.A. says there is no immediate threat."
+ },
+ {
+  "id": "L08",
+  "text": "Selling followed: about $3.8 billion in liquidations, and about $715 million in outflows from US spot Bitcoin ETFs in a single day.",
+  "say": "Selling followed: about three point eight billion dollars in liquidations, and about seven hundred fifteen million dollars in outflows from U.S. spot Bitcoin E.T.F.s, in a single day."
+ },
+ {
+  "id": "L09",
+  "text": "But we've seen this before."
+ },
+ {
+  "id": "L10",
+  "text": "Bitcoin has already changed how it signs transactions, with an upgrade called Taproot. In June 2021, miner signalling passed 90 percent. In November 2021, Taproot went live.",
+  "say": "Bitcoin has already changed how it signs transactions, with an upgrade called Taproot. In June twenty twenty-one, miner signalling passed ninety percent. In November twenty twenty-one, Taproot went live."
+ },
+ {
+  "id": "L11",
+  "text": "The new cryptography already exists. In August 2024, NIST published the first post-quantum standards.",
+  "say": "The new cryptography already exists. In August twenty twenty-four, NIST published the first post-quantum standards."
+ },
+ {
+  "id": "L12",
+  "text": "So, this is 2021 again.",
+  "say": "So... this is twenty twenty-one again."
+ },
+ {
+  "id": "L13",
+  "text": "Two questions are still open: who needs to migrate, and when."
+ },
+ {
+  "id": "L14",
+  "text": "What to watch: the Fed's FOMC meeting on December 8 and 9, ETF flows, and further news on the quantum question.",
+  "say": "What to watch: the Fed's F.O.M.C. meeting on December eighth and ninth, E.T.F. flows, and further news on the quantum question."
+ },
+ {
+  "id": "L15",
+  "text": "A quantum computer that can work out Bitcoin keys doesn't exist yet. The figures in this video are estimates, and this is not financial advice."
+ },
+ {
+  "id": "L16",
+  "text": "Follow DRACK News.",
+  "say": "Follow Drack News."
+ }
+]
