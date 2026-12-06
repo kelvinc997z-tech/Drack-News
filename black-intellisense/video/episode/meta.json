@@ -1,0 +1,60 @@
+{
+ "title": "What Black IntelliSense does",
+ "series": "DRACK News explainer #5, English",
+ "language": "en",
+ "composition": "DrackExplainer",
+ "fps": 30,
+ "output": {
+  "video": "out/drack_black_intellisense_en.mp4",
+  "srt": "out/drack_black_intellisense_en.srt",
+  "audio": "audio/episode_mix.flac",
+  "cover": "out/cover.png"
+ },
+ "cta": "Follow DRACK News.",
+ "disclaimer": "Based on the company's website. Not financial advice.",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.2,
+  "endHold": 1.6
+ },
+ "keywordProperNames": [
+  "Black",
+  "IntelliSense",
+  "Jakarta",
+  "Sense50",
+  "IntelliTrade",
+  "OTC",
+  "ISO",
+  "SOC",
+  "March",
+  "DRACK"
+ ],
+ "voice": {
+  "provider": "elevenlabs",
+  "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+  "voiceName": "Liam",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "seed": 20261205,
+  "cache": "episode/vo/cache"
+ },
+ "asr": {
+  "model": "small",
+  "prompt": "Company profile: Black IntelliSense, Jakarta, OTC, over the counter, Sense50, IntelliTrade, stablecoins, fiat, ISO 27001, SOC 2, DRACK News."
+ },
+ "cover": {
+  "kicker": "DRACK NEWS · EXPLAINER",
+  "headline": [
+   "What Black IntelliSense",
+   "*actually* does"
+  ],
+  "headlineSize": 84,
+  "pill": "OTC software · Jakarta",
+  "model": "bell"
+ }
+}

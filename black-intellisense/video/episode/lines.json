@@ -1,0 +1,99 @@
+[
+ {
+  "id": "L01",
+  "text": "A Jakarta software company wants to move OTC crypto trading out of group chats.",
+  "say": "A Jakarta software company wants to move O-T-C crypto trading out of group chats."
+ },
+ {
+  "id": "L02",
+  "text": "Black IntelliSense has been building it since March 2026.",
+  "say": "Black IntelliSense has been building it since March twenty twenty-six."
+ },
+ {
+  "id": "L02b",
+  "text": "Let us explain."
+ },
+ {
+  "id": "L03",
+  "text": "OTC means over the counter: a large trade agreed directly between two firms.",
+  "say": "O-T-C means over the counter: a large trade agreed directly between two firms."
+ },
+ {
+  "id": "L04",
+  "text": "The company says many crypto-to-fiat desks still deal by hand."
+ },
+ {
+  "id": "L06",
+  "text": "Its first product, Sense50, turns prices from several feeds into one reference price.",
+  "say": "Its first product, Sense Fifty, turns prices from several feeds into one reference price."
+ },
+ {
+  "id": "L07",
+  "text": "Then it adds the desk's margin to make a firm quote."
+ },
+ {
+  "id": "L08",
+  "text": "When fiat arrives, it matches the payment and releases stablecoins from the desk's wallet."
+ },
+ {
+  "id": "L09",
+  "text": "The second, IntelliTrade, is a trading screen for desks and brokers.",
+  "say": "The second, Intelli-Trade, is a trading screen for desks and brokers."
+ },
+ {
+  "id": "L10",
+  "text": "Every provider on the panel quotes the same ticket side by side."
+ },
+ {
+  "id": "L11",
+  "text": "The buyer pays the provider directly, uploads the receipt, and gets the asset."
+ },
+ {
+  "id": "L12",
+  "text": "Every step is timestamped and logged.",
+  "asr": "every step is time-stamped and logged"
+ },
+ {
+  "id": "L13",
+  "text": "The listed price is 79 cents per 10,000 dollars traded.",
+  "say": "The listed price is seventy-nine cents per ten thousand dollars traded.",
+  "asr": "the listed price is $0.79 per $10,000 traded"
+ },
+ {
+  "id": "L14",
+  "text": "It says it never holds client funds and is not a party to trades."
+ },
+ {
+  "id": "L15",
+  "text": "It has no financial services licence; licensed liquidity providers handle regulated activity.",
+  "say": "It has no financial services license. Licensed liquidity providers handle regulated activity."
+ },
+ {
+  "id": "L16",
+  "text": "Its ISO 27001 and SOC 2 audits are still in progress.",
+  "say": "Its I-S-O twenty-seven thousand one and sock two audits are still in progress.",
+  "asr": "its iso 27001 and soc 2 audits are still in progress"
+ },
+ {
+  "id": "L17",
+  "text": "And it works only with institutional and professional clients."
+ },
+ {
+  "id": "L18",
+  "text": "It says it serves 15 markets, but its site names no providers or clients.",
+  "say": "It says it serves fifteen markets, but its site names no providers or clients."
+ },
+ {
+  "id": "L19",
+  "text": "Watch for named partners and finished audit reports."
+ },
+ {
+  "id": "L20",
+  "text": "This profile is based on the company's website, and is not financial advice."
+ },
+ {
+  "id": "L21",
+  "text": "Follow DRACK News.",
+  "say": "Follow Drack News."
+ }
+]

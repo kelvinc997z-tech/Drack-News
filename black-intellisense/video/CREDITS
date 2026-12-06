@@ -1,0 +1,20 @@
+DRACK News explainer #5, English: "What Black IntelliSense does" (company profile)
+
+Template   built from templates/drack-explainer via episode 4 (look, 2D kit, studio, materials and tools unchanged); new
+           episode/ (script, facts, shots, SFX) and all-new 3D assets (below).
+Script     written in-session under antislop DURING mode from the company's own website, read on 2026-12-06 (sources in
+           episode/facts.md). Black IntelliSense, Sense50 and IntelliTrade are named in type only; no logo, screenshot or
+           product image of the company is shown. Bank names seen in the site's mockups are not used.
+Voice      ElevenLabs premade voice "Liam" (TX3LPaxmHKxFdv7VOQHJ), model eleven_multilingual_v2, via the ElevenLabs API on the
+           user's account; use follows ElevenLabs' terms for that plan. 19 requests, 1,345 characters, no retakes.
+           "Let us explain." and "Follow DRACK News." reuse earlier cached takes. All takes are cached in episode/vo/cache/.
+Music      a quiet synthesised pad, made in code (tools/mix.py). No samples, no third-party music.
+SFX        synthesised in code (tools/mix.py). No recordings, no SFX libraries.
+3D         17 new models made for this episode from three.js primitives, in src/three/models/ep5/: ChatBubble, DeskBell,
+           ShopCounter, Funnel, PriceTag, BillStack, Token, Monitor, Receipt, ChainLinks, BalanceScale, EmptyBox, IdBadge,
+           Clipboard, Institution, Globe, Binoculars. None of the template's or earlier episodes' models appear in the film.
+           three.js (MIT) via @react-three/fiber (MIT) and @remotion/three; reflections from three's procedural
+           RoomEnvironment.
+Fonts      Montserrat and Playfair Display Italic (SIL Open Font License), local woff2 files.
+Footage    none. No real people, no stock or third-party footage or images.
+Render     Remotion 4.0.548; ffmpeg 7 static build (GPLv3) used as a tool only.
