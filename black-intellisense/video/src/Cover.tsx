@@ -3,14 +3,14 @@
 // node tools/cover.js   (or: npx remotion still Cover out/cover.png)
 import React from 'react';
 import { AbsoluteFill, Img, staticFile } from 'remotion';
-import { Stage, DeskBell, ShopCounter } from './three';
+import { Stage, DeskBell } from './three';
 import { F, INK, SUB_LIGHT, PILL } from './kit';
 import META from '../episode/meta.json';
 
 const BG = 'radial-gradient(ellipse 70% 55% at 50% 48%, #EFEFEF 0%, #E6E6E4 55%, #D0D0CD 100%)';
 // one hero object per cover; add a case when a new model should be available as a cover
 const HERO: Record<string, React.ReactNode> = {
-  bell: <group position={[0, -.2, 0]} rotation={[0, -.25, 0]}><ShopCounter size={.42} glow={1} /><group position={[.15, .6, .1]}><DeskBell size={.32} glow={1} /></group></group>,
+  bell: <group position={[0, .1, 0]} rotation={[.15, -.25, 0]}><DeskBell size={.52} glow={1} /></group>,
 };
 // "quantum *scare*" -> quantum + italic scare
 const rich = (s: string) => s.split(/(\*[^*]+\*)/).map((p, i) => p.startsWith('*')

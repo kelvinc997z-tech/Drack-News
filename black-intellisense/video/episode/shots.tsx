@@ -43,9 +43,9 @@ const S05: React.FC<P> = ({ T, t, d }) => {
   const o = W('L03', 'otc'), c = W('L03', 'counter'), ring = Math.sin(Math.PI * seg(T, c - .1, c + .3));
   return <>
     <Studio dark cam={push(t, d, 9.4, 8.8, 2.6)} target={[0, .7, 0]}>
-      <group rotation={[0, -.25, 0]}><ShopCounter size={.42} glow={T >= c ? 1 : 0} />
-        <group position={[.1, .58, .1]}><DeskBell size={.3} progress={ring} /></group></group>
-      <Shadow y={-.02} w={2.4} d={1.2} opacity={.5} />
+      <group position={[0, .5, 0]} rotation={[0, -.25, 0]}><ShopCounter size={.38} glow={T >= c ? 1 : 0} />
+        <group position={[.1, .53, .1]}><DeskBell size={.27} progress={ring} /></group></group>
+      <Shadow y={.48} w={2.2} d={1.1} opacity={.5} />
     </Studio>
     <Svg>
       <Txt y={1310} f={F.sans(110, 700)} fill={PAPER} o={eo(seg(T, o - .1, o + .2))}>OTC</Txt>
@@ -161,8 +161,8 @@ const S14: React.FC<P> = ({ T, t, d }) => {
   const q = W('L10', 'quotes'), s = W('L10', 'side');
   return <>
     <Studio cam={push(t, d, 9.6, 9.1)} target={[0, .6, 0]}>
-      {[0, 1, 2, 3].map(i => <group key={i} position={[(i - 1.5) * .62, .72, 0]} scale={eo(seg(T, q + i * .12, q + i * .12 + .35)) + .001}>
-        <group rotation={[0, 0, -Math.PI / 2]}><PriceTag size={.26} glow={T >= s && i === 2 ? 1 : 0} progress={Math.sin(t * 2 + i) * .2} /></group></group>)}
+      {[0, 1, 2, 3].map(i => <group key={i} position={[(i - 1.5) * .56, .72, 0]} scale={eo(seg(T, q + i * .12, q + i * .12 + .35)) + .001}>
+        <group rotation={[0, 0, -Math.PI / 2]}><PriceTag size={.29} glow={T >= s && i === 2 ? 1 : 0} progress={Math.sin(t * 2 + i) * .2} /></group></group>)}
     </Studio>
     <Svg>
       <Txt y={1230} f={F.sans(30, 500)} fill={SUB_LIGHT} o={eo(seg(T, W('L10', 'provider'), W('L10', 'provider') + .3))}>every provider, the same ticket</Txt>
@@ -212,8 +212,8 @@ const S18: React.FC<P> = ({ T, t, d }) => {
   const c = W('L13', '79'), k = W('L13', '10,000');
   return <>
     <Studio cam={push(t, d, 9.4, 8.9, 2.0)} target={[0, .6, 0]}>
-      <group position={[0, -.1, 0]} rotation={[0, t * .05, 0]}><BalanceScale size={.42} glow={T >= c ? 1 : 0} progress={eio(seg(T, k, k + .8))} /></group>
-      <Shadow y={-.08} w={1.4} d={1.0} opacity={.4} />
+      <group position={[0, .25, 0]} rotation={[0, t * .05, 0]}><BalanceScale size={.38} glow={T >= c ? 1 : 0} progress={eio(seg(T, k, k + .8))} /></group>
+      <Shadow y={.27} w={1.3} d={.9} opacity={.4} />
     </Studio>
     <Svg>
       <Pill y={560} label="LISTED PRICE" k={seg(T, W('L13', 'listed'), W('L13', 'listed') + .3)} size={36} />
@@ -265,8 +265,8 @@ const S22: React.FC<P> = ({ T, t, d }) => {
   const l = W('L15', 'licensed');
   return <>
     <Studio cam={push(t, d, 9.6, 9.1)} target={[0, .6, 0]}>
-      {[-1, 0, 1].map(i => <group key={i} position={[i * .62, .7, -Math.abs(i) * .15]} rotation={[0, -i * .25, 0]} scale={eo(seg(T, l + (i + 1) * .12, l + (i + 1) * .12 + .35)) + .001}>
-        <IdBadge size={.3} glow={T >= W('L15', 'providers') ? 1 : 0} /></group>)}
+      {[-1, 0, 1].map(i => <group key={i} position={[i * .7, .72, -Math.abs(i) * .15]} rotation={[0, -i * .25, 0]} scale={eo(seg(T, l + (i + 1) * .12, l + (i + 1) * .12 + .35)) + .001}>
+        <IdBadge size={.37} glow={T >= W('L15', 'providers') ? 1 : 0} /></group>)}
     </Studio>
     <Svg>
       <Say T={T} words={['Licensed', 'liquidity', 'providers']} at={ws('L15', ['licensed', 'liquidity', 'providers'])} y={1300} size={60} fill={INK} />
@@ -352,8 +352,8 @@ const S29: React.FC<P> = ({ T, t }) => {
   const f = W('L21', 'follow'), ring = Math.sin(Math.PI * seg(T, f - .1, f + .3));
   return <>
     <Studio dark cam={[0, 2.2, lerp(9.4, 9.0, eio(seg(t, 0, 4)))]} target={[0, .7, 0]}>
-      <group position={[0, .25, 0]} rotation={[0, -.2, 0]}><ShopCounter size={.36} glow={1} />
-        <group position={[0, .5, .1]}><DeskBell size={.26} progress={ring} glow={1} /></group></group>
+      <group position={[0, .62, 0]} rotation={[0, -.2, 0]}><ShopCounter size={.32} glow={1} />
+        <group position={[0, .45, .1]}><DeskBell size={.23} progress={ring} glow={1} /></group></group>
     </Studio>
     <Svg>
       <Txt y={1200} f={F.sans(72, 700)} fill={PAPER} o={eo(seg(T, f - .1, f + .25))}>DRACK News</Txt>
