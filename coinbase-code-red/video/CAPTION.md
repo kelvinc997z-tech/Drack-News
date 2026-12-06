@@ -30,6 +30,11 @@ Follow @drack.news untuk penjelasan pasar berikutnya.
 
 Number format: English uses $40,800 and 1.7 million; Indonesian uses $40.800 and 1,7 juta.
 
+## Thumbnail
+
+- `out/cover.png` (1080×1920): upload as the Reel cover.
+- `out/cover_grid_3x4.png` (1080×1440): how the cover looks in the profile grid, which shows the middle 3:4 of the cover. Title, coin and pill all sit inside it.
+
 ## Notes
 
 - Replace `@drack.news` with the real account handle.

@@ -3,7 +3,7 @@
 // node tools/cover.js   (or: npx remotion still Cover out/cover.png)
 import React from 'react';
 import { AbsoluteFill, Img, staticFile } from 'remotion';
-import { Stage, Coin, Padlock, Key, Chip, Block, Beacon, Medallion, Safe } from './three';
+import { Stage, Coin, Padlock, Key, Chip, Block, Beacon, Medallion, Safe, BitcoinCoin } from './three';
 import { F, INK, SUB_LIGHT, PILL } from './kit';
 import META from '../episode/meta.json';
 
@@ -17,6 +17,7 @@ const HERO: Record<string, React.ReactNode> = {
   block: <group position={[0, .62, 0]} rotation={[.3, .6, 0]}><Block size={.7} glow={1} /></group>,
   beacon: <group position={[0, .5, 0]} rotation={[0, .3, 0]}><Beacon size={.6} glow={.9} spin={.6} /></group>,
   medallion: <group position={[0, .62, 0]}><Medallion size={.42} rot={.5} tilt={.15} glow={1} /></group>,
+  bitcoin: <group position={[0, .62, 0]}><BitcoinCoin size={.32} rot={.45} tilt={.12} /></group>,
   safe: <group position={[0, .55, 0]} rotation={[0, .3, 0]}><Safe size={.42} progress={.8} /></group>,
 };
 // "quantum *scare*" -> quantum + italic scare
