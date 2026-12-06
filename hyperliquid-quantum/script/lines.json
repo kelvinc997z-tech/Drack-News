@@ -1,0 +1,98 @@
+[
+ {
+  "id": "L01",
+  "text": "On December 4, Hyperliquid made post-quantum signatures a top priority.",
+  "say": "On December fourth, Hyperliquid made post-quantum signatures a top priority."
+ },
+ {
+  "id": "L02",
+  "text": "It plans a technical proposal in the first quarter of 2027.",
+  "say": "It plans a technical proposal in the first quarter of twenty twenty-seven."
+ },
+ {
+  "id": "L02b",
+  "text": "Let us explain."
+ },
+ {
+  "id": "L03",
+  "text": "Hyperliquid posted the plan on its official X account."
+ },
+ {
+  "id": "L04",
+  "text": "Two days earlier, US security agencies asked for a faster move to quantum-resistant cryptography.",
+  "say": "Two days earlier, U.S. security agencies asked for a faster move to quantum-resistant cryptography."
+ },
+ {
+  "id": "L05",
+  "text": "Today, Hyperliquid signs with ECDSA on the secp256k1 curve.",
+  "say": "Today, Hyperliquid signs with E-C-D-S-A on the S-E-C-P two five six K one curve."
+ },
+ {
+  "id": "L06",
+  "text": "It is the same scheme Ethereum wallets use."
+ },
+ {
+  "id": "L07",
+  "text": "That one scheme signs user transactions and validator messages."
+ },
+ {
+  "id": "L08",
+  "text": "Its consensus, HyperBFT, doesn't merge signatures, so there is less to replace.",
+  "say": "Its consensus, Hyper B-F-T, doesn't merge signatures, so there is less to replace."
+ },
+ {
+  "id": "L09",
+  "text": "The new signatures would go to testnet first, then to mainnet."
+ },
+ {
+  "id": "L10",
+  "text": "Hyperliquid wants to follow the standards Ethereum adopts, so EVM wallets keep working.",
+  "say": "Hyperliquid wants to follow the standards Ethereum adopts, so E-V-M wallets keep working."
+ },
+ {
+  "id": "L11",
+  "text": "For holders and traders, Hyperliquid says no action is needed now."
+ },
+ {
+  "id": "L12",
+  "text": "It says funds are safe against currently known attacks."
+ },
+ {
+  "id": "L13",
+  "text": "Any steps will come through its official channels and docs."
+ },
+ {
+  "id": "L14",
+  "text": "It warns about messages asking you to move funds or share a seed phrase."
+ },
+ {
+  "id": "L15",
+  "text": "Outlets reported only a brief move in HYPE after the post.",
+  "say": "Outlets reported only a brief move in H-Y-P-E after the post."
+ },
+ {
+  "id": "L16",
+  "text": "Hyperliquid has not named the new signature scheme yet."
+ },
+ {
+  "id": "L17",
+  "text": "It has given no date for testnet or mainnet either."
+ },
+ {
+  "id": "L18",
+  "text": "Watch for the proposal early next year,"
+ },
+ {
+  "id": "L19",
+  "text": "and for the standard Ethereum picks, since Hyperliquid plans to follow it."
+ },
+ {
+  "id": "L20",
+  "text": "The figures in this video are estimates, and this is not financial advice."
+ },
+ {
+  "id": "L21",
+  "text": "Follow DRACK News.",
+  "say": "Follow Drack News."
+ }
+]

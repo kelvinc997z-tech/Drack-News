@@ -1,0 +1,115 @@
+1
+00:00:00,100 --> 00:00:04,850
+On December 4, Hyperliquid made
+post-quantum signatures a top priority.
+
+2
+00:00:05,200 --> 00:00:08,670
+It plans a technical proposal
+in the first quarter of 2027.
+
+3
+00:00:09,000 --> 00:00:09,930
+Let us explain.
+
+4
+00:00:10,267 --> 00:00:13,357
+Hyperliquid posted the plan
+on its official X account.
+
+5
+00:00:13,633 --> 00:00:14,583
+Two days earlier,
+
+6
+00:00:14,693 --> 00:00:19,483
+US security agencies asked for a faster
+move to quantum-resistant cryptography.
+
+7
+00:00:19,767 --> 00:00:26,377
+Today, Hyperliquid signs with
+ECDSA on the secp256k1 curve.
+
+8
+00:00:26,733 --> 00:00:29,143
+It is the same scheme
+Ethereum wallets use.
+
+9
+00:00:29,467 --> 00:00:33,017
+That one scheme signs user
+transactions and validator messages.
+
+10
+00:00:33,467 --> 00:00:38,637
+Its consensus, HyperBFT, doesn't merge
+signatures, so there is less to replace.
+
+11
+00:00:39,033 --> 00:00:42,503
+The new signatures would go to
+testnet first, then to mainnet.
+
+12
+00:00:42,733 --> 00:00:45,963
+Hyperliquid wants to follow
+the standards Ethereum adopts,
+
+13
+00:00:46,093 --> 00:00:48,403
+so EVM wallets keep working.
+
+14
+00:00:48,733 --> 00:00:52,663
+For holders and traders, Hyperliquid
+says no action is needed now.
+
+15
+00:00:52,900 --> 00:00:55,910
+It says funds are safe against
+currently known attacks.
+
+16
+00:00:56,300 --> 00:00:58,970
+Any steps will come through its
+official channels and docs.
+
+17
+00:00:59,333 --> 00:01:03,243
+It warns about messages asking you to
+move funds or share a seed phrase.
+
+18
+00:01:03,600 --> 00:01:07,570
+Outlets reported only a brief
+move in HYPE after the post.
+
+19
+00:01:08,000 --> 00:01:10,970
+Hyperliquid has not named the
+new signature scheme yet.
+
+20
+00:01:11,233 --> 00:01:14,063
+It has given no date for
+testnet or mainnet either.
+
+21
+00:01:14,333 --> 00:01:16,703
+Watch for the proposal early next year,
+
+22
+00:01:17,233 --> 00:01:21,183
+and for the standard Ethereum picks,
+since Hyperliquid plans to follow it.
+
+23
+00:01:21,367 --> 00:01:25,397
+The figures in this video are estimates,
+and this is not financial advice.
+
+24
+00:01:25,733 --> 00:01:26,783
+Follow DRACK News.
+

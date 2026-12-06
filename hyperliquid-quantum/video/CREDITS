@@ -1,0 +1,20 @@
+DRACK News explainer #4, English: "Hyperliquid plans post-quantum signatures" (fictional channel; no real broadcaster's name,
+logo or ident)
+
+Template   built from templates/drack-explainer via episode 3 (look, 2D kit, studio, materials and tools unchanged); new
+           episode/ (script, facts, shots, SFX) and all-new 3D assets (below).
+Script     written by the storyteller agent (agency-agents "Visual Storyteller" persona) under antislop DURING mode; sources in
+           episode/facts.md. Hyperliquid, Ethereum and the agencies are named as news subjects in type only; no logos are shown.
+Voice      ElevenLabs premade voice "Liam" (TX3LPaxmHKxFdv7VOQHJ), model eleven_multilingual_v2, via the ElevenLabs API on the
+           user's account; use follows ElevenLabs' terms for that plan. 19 requests, 1,254 characters, no retakes.
+           "Let us explain.", the disclaimer and "Follow DRACK News." reuse earlier cached takes. All takes are cached in
+           episode/vo/cache/.
+Music      a quiet synthesised pad, made in code (tools/mix.py). No samples, no third-party music.
+SFX        synthesised in code (tools/mix.py). No recordings, no SFX libraries.
+3D         12 new models made for this episode from three.js primitives, in src/three/models/ep4/: SealStamp, SealDisc,
+           QuarterDial, Smartphone, Megaphone, NodeTower, Staircase, PlugSocket, Wallet, FishHook, Gauge, Telescope. None of
+           the template's or episode 3's models appear in the film. three.js (MIT) via @react-three/fiber (MIT) and
+           @remotion/three; reflections from three's procedural RoomEnvironment.
+Fonts      Montserrat and Playfair Display Italic (SIL Open Font License), local woff2 files.
+Footage    none. No real people, no stock or third-party footage or images.
+Render     Remotion 4.0.548; ffmpeg 7 static build (GPLv3) used as a tool only.
