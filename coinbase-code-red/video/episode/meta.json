@@ -1,0 +1,58 @@
+{
+ "title": "Coinbase's Code Red",
+ "series": "DRACK News explainer #3, English 90 s cut",
+ "language": "en",
+ "composition": "DrackExplainer",
+ "fps": 30,
+ "output": {
+  "video": "out/drack_coinbase_code_red_en.mp4",
+  "srt": "out/drack_coinbase_code_red_en.srt",
+  "audio": "audio/episode_mix.flac",
+  "cover": "out/cover.png"
+ },
+ "cta": "Follow DRACK News.",
+ "disclaimer": "Figures are estimates. Not financial advice.",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.2,
+  "endHold": 1.6
+ },
+ "keywordProperNames": [
+  "Coinbase",
+  "Binance",
+  "Armstrong",
+  "Glassnode",
+  "Bitcoin",
+  "January",
+  "December",
+  "BIP-360"
+ ],
+ "voice": {
+  "provider": "elevenlabs",
+  "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+  "voiceName": "Liam",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "seed": 20261205,
+  "cache": "episode/vo/cache"
+ },
+ "asr": {
+  "model": "small",
+  "prompt": "Crypto news: Bitcoin, Binance, Coinbase, CEO Brian Armstrong, Code Red, post-quantum, BIP-360, Glassnode, DRACK News."
+ },
+ "cover": {
+  "kicker": "DRACK NEWS · EXPLAINER",
+  "headline": [
+   "Coinbase's",
+   "*Code Red*"
+  ],
+  "headlineSize": 110,
+  "pill": "Drafts due end of January",
+  "model": "safe"
+ }
+}

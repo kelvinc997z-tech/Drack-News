@@ -1,0 +1,112 @@
+1
+00:00:00,100 --> 00:00:04,230
+On Saturday, Bitcoin hit
+about $40,800 on Binance.
+
+2
+00:00:04,500 --> 00:00:07,670
+This morning it was near $43,900.
+
+3
+00:00:08,333 --> 00:00:09,263
+Let us explain.
+
+4
+00:00:09,600 --> 00:00:10,860
+On December 3,
+
+5
+00:00:10,880 --> 00:00:16,210
+Coinbase CEO Brian Armstrong called
+a Code Red on post-quantum security.
+
+6
+00:00:16,533 --> 00:00:20,103
+He called it a short sprint and wrote
+that there is no immediate threat.
+
+7
+00:00:21,100 --> 00:00:22,580
+Binance says there is no public
+
+8
+00:00:22,600 --> 00:00:25,410
+evidence that Bitcoin's
+cryptography has been broken.
+
+9
+00:00:25,733 --> 00:00:27,943
+It says customers don't need to act now.
+
+10
+00:00:28,200 --> 00:00:29,090
+The same day,
+
+11
+00:00:29,240 --> 00:00:33,190
+nine Bitcoin developers made post-quantum
+signatures their top priority.
+
+12
+00:00:33,500 --> 00:00:36,010
+They plan draft proposals
+by the end of January.
+
+13
+00:00:36,400 --> 00:00:41,370
+One proposal, BIP-360, already
+describes a new type of address.
+
+14
+00:00:41,767 --> 00:00:45,697
+For a holder, migrating means moving
+coins to an address like that.
+
+15
+00:00:45,933 --> 00:00:49,983
+In our padlock picture, most bitcoin
+keeps its lock hidden until spent.
+
+16
+00:00:50,300 --> 00:00:54,610
+About 1.7 million bitcoin in the
+oldest format already show it.
+
+17
+00:00:55,200 --> 00:00:58,290
+Coins on an address that has already
+been spent from show it too.
+
+18
+00:00:58,667 --> 00:01:01,577
+Glassnode puts the total at
+roughly a third of all bitcoin.
+
+19
+00:01:02,033 --> 00:01:05,743
+Nobody knows yet which signature
+scheme Bitcoin will pick, or when.
+
+20
+00:01:06,000 --> 00:01:08,850
+Or what happens to old coins
+whose owners never move them.
+
+21
+00:01:09,133 --> 00:01:11,303
+Watch for the developers'
+drafts in January,
+
+22
+00:01:11,767 --> 00:01:14,077
+and for exchanges to set migration dates.
+
+23
+00:01:14,400 --> 00:01:18,430
+The figures in this video are estimates,
+and this is not financial advice.
+
+24
+00:01:18,767 --> 00:01:19,817
+Follow DRACK News.
+

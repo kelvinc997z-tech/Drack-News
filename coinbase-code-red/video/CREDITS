@@ -1,0 +1,20 @@
+DRACK News explainer #3, English: "Coinbase's Code Red" (fictional channel; no real broadcaster's name, logo or ident)
+
+Template   built from templates/drack-explainer (look, 2D kit, studio, materials and tools unchanged); new episode/ (script,
+           facts, shots, SFX) and all-new 3D assets (below).
+Script     written by the storyteller agent (agency-agents "Visual Storyteller" persona) under antislop DURING mode; sources in
+           episode/facts.md and ../script/facts.md. Coinbase and Binance are named as news subjects only; no logos are shown.
+Voice      ElevenLabs premade voice "Liam" (TX3LPaxmHKxFdv7VOQHJ), model eleven_multilingual_v2, via the ElevenLabs API on the
+           user's account; use follows ElevenLabs' terms for that plan. 20 requests, 1,323 characters in total: 19 new lines
+           (1,258 characters) plus a 65-character rewrite of L13 for clarity (Whisper heard the first take as a question). "Let us explain." and "Follow DRACK News." reuse
+           episode 2's cached takes. All takes are cached in episode/vo/cache/.
+Music      a quiet synthesised pad, made in code (tools/mix.py). No samples, no third-party music.
+SFX        synthesised in code (tools/mix.py). No recordings, no SFX libraries.
+3D         11 new models made for this episode from three.js primitives, in src/three/models/ep3/: Medallion, Beacon,
+           Stopwatch, Shield, Keycap, Pen, DeskCalendar, Mailbox, Safe, PieChart, CoinStack. None of the template's models
+           (Coin, Padlock, Key, Chip, Domino, Slab, Block, CubeGrid) appear in the film. three.js (MIT) via
+           @react-three/fiber (MIT) and @remotion/three; reflections from three's procedural RoomEnvironment.
+Fonts      Montserrat and Playfair Display Italic (SIL Open Font License), local woff2 files.
+Footage    none. No real people, no stock or third-party footage or images.
+Render     Remotion 4.0.548; ffmpeg 7 static build (GPLv3) used as a tool only.
+Data       BTC/USDT prices from Binance spot via the OpenMarket API (user's connection), pulled 6 Dec 2026.
