@@ -1,0 +1,206 @@
+{
+ "L01": {
+  "key": "ae8dc428b3c2e6a3",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Three days. Bitcoin fell to its lowest level since August twenty twenty-four."
+ },
+ "L02": {
+  "key": "c40e7b6186899ddd",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "From about fifty thousand seven hundred dollars, to about forty-one thousand four hundred dollars."
+ },
+ "L02b": {
+  "key": "373f7cf8b3392b4c",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Let us explain."
+ },
+ "L03": {
+  "key": "3d52513336f63c32",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "The trigger was fear of quantum computers."
+ },
+ "L04": {
+  "key": "2ccd63bed731ace3",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "On Wednesday, December second, the N.S.A., CISA, and the White House asked U.S. national security systems to move to quantum-resistant cryptography."
+ },
+ "L05": {
+  "key": "981bca73ebd6333a",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "A Bitcoin wallet works like a padlock: everyone can see the lock, but only the owner holds the key."
+ },
+ "L06": {
+  "key": "8d52ad86c243f909",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "In theory, a big enough quantum computer could work out the key from the lock."
+ },
+ "L07": {
+  "key": "839873ca125908d8",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "That machine doesn't exist yet. Anthropic says its findings have no practical impact, and the N.S.A. says there is no immediate threat."
+ },
+ "L08": {
+  "key": "d761971eec3f02e8",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Selling followed: about three point eight billion dollars in liquidations, and about seven hundred fifteen million dollars in outflows from U.S. spot Bitcoin E.T.F.s, in a single day."
+ },
+ "L09": {
+  "key": "ec37a1d26a0c8efd",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "But we've seen this before."
+ },
+ "L10": {
+  "key": "166b7087df4db1e2",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Bitcoin has already changed how it signs transactions. In June twenty twenty-one, miner signalling passed ninety percent. In November twenty twenty-one, Taproot went live."
+ },
+ "L11": {
+  "key": "cd4cacc13849c1ef",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "The new cryptography already exists. In August twenty twenty-four, NIST published the first post-quantum standards."
+ },
+ "L12": {
+  "key": "13790534badfa43a",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "So... this is twenty twenty-one again."
+ },
+ "L13": {
+  "key": "6e734bdbe9d31f49",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Two questions are still open: who needs to migrate, and when."
+ },
+ "L14": {
+  "key": "191b44b0f735ff6c",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "What to watch: the Fed's F.O.M.C. meeting on December eighth and ninth, E.T.F. flows, and further news on the quantum question."
+ },
+ "L15": {
+  "key": "2a2bc533e0544f1a",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "A quantum computer that can work out Bitcoin keys doesn't exist yet. The figures in this video are estimates, and this is not financial advice."
+ },
+ "L16": {
+  "key": "b27afdd2359b3d2a",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Follow Drack News."
+ }
+}

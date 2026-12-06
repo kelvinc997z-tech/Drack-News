@@ -1,0 +1,117 @@
+1
+00:00:00,100 --> 00:00:00,830
+Three days.
+
+2
+00:00:01,280 --> 00:00:04,550
+Bitcoin fell to its lowest
+level since August 2024.
+
+3
+00:00:04,967 --> 00:00:09,277
+From about $50,700 to about $41,400.
+
+4
+00:00:09,967 --> 00:00:10,897
+Let us explain.
+
+5
+00:00:11,233 --> 00:00:13,343
+The trigger was fear of quantum computers.
+
+6
+00:00:13,733 --> 00:00:16,323
+On Wednesday, December 2, the NSA,
+
+7
+00:00:16,553 --> 00:00:18,773
+CISA and the White House asked US
+
+8
+00:00:18,793 --> 00:00:22,463
+national security systems to move
+to quantum-resistant cryptography.
+
+9
+00:00:22,733 --> 00:00:26,633
+A Bitcoin wallet works like a
+padlock: everyone can see the lock,
+
+10
+00:00:26,653 --> 00:00:28,563
+but only the owner holds the key.
+
+11
+00:00:28,800 --> 00:00:32,790
+In theory, a big enough quantum computer
+could work out the key from the lock.
+
+12
+00:00:33,100 --> 00:00:34,830
+That machine doesn't exist yet.
+
+13
+00:00:35,520 --> 00:00:38,570
+Anthropic says its findings
+have no practical impact,
+
+14
+00:00:38,740 --> 00:00:41,410
+and the NSA says there
+is no immediate threat.
+
+15
+00:00:42,800 --> 00:00:46,860
+Selling followed: about $3.8
+billion in liquidations,
+
+16
+00:00:46,880 --> 00:00:54,370
+and about $715 million in outflows from
+US spot Bitcoin ETFs in a single day.
+
+17
+00:00:54,633 --> 00:00:55,763
+But we've seen this before.
+
+18
+00:00:56,100 --> 00:00:58,930
+Bitcoin has already changed
+how it signs transactions.
+
+19
+00:00:59,500 --> 00:01:03,560
+In June 2021, miner
+signalling passed 90 percent.
+
+20
+00:01:03,580 --> 00:01:07,370
+In November 2021, Taproot went live.
+
+21
+00:01:07,667 --> 00:01:09,557
+The new cryptography already exists.
+
+22
+00:01:09,967 --> 00:01:14,457
+In August 2024, NIST published
+the first post-quantum standards.
+
+23
+00:01:15,100 --> 00:01:17,870
+So, this is 2021 again.
+
+24
+00:01:18,167 --> 00:01:21,377
+Two questions are still open:
+who needs to migrate, and when.
+
+25
+00:01:21,667 --> 00:01:25,817
+The figures in this video are estimates,
+and this is not financial advice.
+
+26
+00:01:26,867 --> 00:01:27,917
+Follow DRACK News.
+
