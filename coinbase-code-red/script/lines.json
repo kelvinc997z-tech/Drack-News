@@ -1,0 +1,96 @@
+[
+ {
+  "id": "L01",
+  "text": "On Saturday, Bitcoin hit about $40,800 on Binance.",
+  "say": "On Saturday, Bitcoin hit about forty thousand eight hundred dollars on Binance."
+ },
+ {
+  "id": "L02",
+  "text": "This morning it was near $43,900.",
+  "say": "This morning, it was near forty-three thousand nine hundred dollars."
+ },
+ {
+  "id": "L02b",
+  "text": "Let us explain."
+ },
+ {
+  "id": "L03",
+  "text": "On December 3, Coinbase CEO Brian Armstrong called a Code Red on post-quantum security.",
+  "say": "On December third, Coinbase C.E.O. Brian Armstrong called a Code Red on post-quantum security."
+ },
+ {
+  "id": "L04",
+  "text": "He called it a short sprint and wrote that there is no immediate threat."
+ },
+ {
+  "id": "L05",
+  "text": "Binance says there is no public evidence that Bitcoin's cryptography has been broken."
+ },
+ {
+  "id": "L06",
+  "text": "It says customers don't need to act now."
+ },
+ {
+  "id": "L07",
+  "text": "The same day, nine Bitcoin developers made post-quantum signatures their top priority."
+ },
+ {
+  "id": "L08",
+  "text": "They plan draft proposals by the end of January."
+ },
+ {
+  "id": "L09",
+  "text": "One proposal, BIP-360, already describes a new type of address.",
+  "say": "One proposal, BIP three-sixty, already describes a new type of address."
+ },
+ {
+  "id": "L10",
+  "text": "For a holder, migrating means moving coins to an address like that."
+ },
+ {
+  "id": "L11",
+  "text": "In our padlock picture, most bitcoin keeps its lock hidden until spent."
+ },
+ {
+  "id": "L12",
+  "text": "About 1.7 million bitcoin in the oldest format already show it.",
+  "say": "About one point seven million bitcoin in the oldest format already show it."
+ },
+ {
+  "id": "L13",
+  "text": "So do coins on an address that has already been spent from."
+ },
+ {
+  "id": "L14",
+  "text": "Glassnode puts the total at roughly a third of all bitcoin."
+ },
+ {
+  "id": "L15",
+  "text": "Armstrong says most bitcoin held by Coinbase still has its lock hidden."
+ },
+ {
+  "id": "L16",
+  "text": "Nobody knows yet which signature scheme Bitcoin will pick, or when."
+ },
+ {
+  "id": "L17",
+  "text": "Or what happens to old coins whose owners never move them."
+ },
+ {
+  "id": "L18",
+  "text": "Watch for the developers' drafts in January,"
+ },
+ {
+  "id": "L19",
+  "text": "and for exchanges to set migration dates."
+ },
+ {
+  "id": "L20",
+  "text": "The figures in this video are estimates, and this is not financial advice."
+ },
+ {
+  "id": "L21",
+  "text": "Follow DRACK News.",
+  "say": "Follow Drack News."
+ }
+]
