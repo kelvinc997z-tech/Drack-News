@@ -1,0 +1,37 @@
+{
+ "title": "Bitcoin's quantum scare",
+ "series": "DRACK News explainer #2, English 90 s cut",
+ "language": "en",
+ "composition": "DrackExplainer",
+ "fps": 30,
+ "output": {
+  "video": "out/drack_btc_quantum_en_90s.mp4",
+  "srt": "out/drack_btc_quantum_en_90s.srt",
+  "audio": "audio/episode_mix.flac",
+  "cover": "out/cover.png"
+ },
+ "cta": "Follow DRACK News.",
+ "disclaimer": "Figures are estimates. Not financial advice.",
+ "timing": { "lead": 0.10, "tail": 0.20, "endHold": 1.6 },
+ "keywordProperNames": ["Anthropic"],
+ "voice": {
+  "provider": "elevenlabs",
+  "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+  "voiceName": "Liam",
+  "model": "eleven_multilingual_v2",
+  "settings": { "stability": 0.5, "similarity_boost": 0.75, "style": 0.1, "use_speaker_boost": true },
+  "seed": 20261205,
+  "cache": "episode/vo/cache"
+ },
+ "asr": {
+  "model": "small",
+  "prompt": "Market news: Bitcoin, NSA, CISA, ETF, FOMC, the Fed, Anthropic, NIST, Taproot, quantum, DRACK News."
+ },
+ "cover": {
+  "kicker": "DRACK NEWS · EXPLAINER",
+  "headline": ["Bitcoin's", "quantum *scare*"],
+  "headlineSize": 104,
+  "pill": "$50,700 → $41,400 in 3 days",
+  "model": "padlock"
+ }
+}
