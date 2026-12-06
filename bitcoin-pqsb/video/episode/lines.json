@@ -1,0 +1,92 @@
+[
+ {
+  "id": "L01",
+  "text": "Researchers have shown a way to shield bitcoin from quantum computers without changing Bitcoin's rules."
+ },
+ {
+  "id": "L02",
+  "text": "On December 4, Espresso Systems published the method, called PQSB.",
+  "say": "On December fourth, Espresso Systems published the method, called P-Q-S-B."
+ },
+ {
+  "id": "L02b",
+  "text": "Let us explain."
+ },
+ {
+  "id": "L03",
+  "text": "A researcher known as gets proposed it.",
+  "say": "A researcher known as \"gets\" proposed it."
+ },
+ {
+  "id": "L03b",
+  "text": "Yale's Ben Fisch and NYU's Benedikt Bünz helped develop it.",
+  "say": "Yale's Ben Fisch and N-Y-U's Benedikt Bünz helped develop it.",
+  "asr": "yale's ben fisch and nyu's benedikt bunz helped develop it"
+ },
+ {
+  "id": "L04",
+  "text": "Today, bitcoin is spent with an elliptic-curve signature."
+ },
+ {
+  "id": "L05",
+  "text": "A powerful quantum computer could work out the private key from a public key, and spend the coins."
+ },
+ {
+  "id": "L06",
+  "text": "PQSB swaps that signature for one-time secrets that Bitcoin checks with hashes.",
+  "say": "P-Q-S-B swaps that signature for one-time secrets that Bitcoin checks with hashes."
+ },
+ {
+  "id": "L07",
+  "text": "Each payment also carries a puzzle tied to its recipient."
+ },
+ {
+  "id": "L08",
+  "text": "On an Apple M3 laptop, the faster version took about 17 seconds to sign.",
+  "say": "On an Apple M-three laptop, the faster version took about seventeen seconds to sign."
+ },
+ {
+  "id": "L09",
+  "text": "Those transactions are nonstandard, so they go straight to a mining pool."
+ },
+ {
+  "id": "L10",
+  "text": "A SegWit version relays normally, but starts with weaker forgery protection.",
+  "say": "A Seg-Wit version relays normally, but starts with weaker forgery protection."
+ },
+ {
+  "id": "L11",
+  "text": "Seven test spends were mined on mainnet, by six pools."
+ },
+ {
+  "id": "L13",
+  "text": "It is opt-in: holders must move coins to a new PQSB address.",
+  "say": "It is opt-in: holders must move coins to a new P-Q-S-B address."
+ },
+ {
+  "id": "L14",
+  "text": "Each spend needs fresh secrets, and the code has not been audited."
+ },
+ {
+  "id": "L16",
+  "text": "No post-quantum address type is active on Bitcoin yet."
+ },
+ {
+  "id": "L17",
+  "text": "Nine developers plan to draft proposals by the end of January 2027.",
+  "say": "Nine developers plan to draft proposals by the end of January twenty twenty-seven."
+ },
+ {
+  "id": "L18",
+  "text": "Watch for an independent audit and those proposals."
+ },
+ {
+  "id": "L19",
+  "text": "The figures in this video are estimates, and this is not financial advice."
+ },
+ {
+  "id": "L20",
+  "text": "Follow DRACK News.",
+  "say": "Follow Drack News."
+ }
+]

@@ -1,0 +1,105 @@
+1
+00:00:00,100 --> 00:00:01,820
+Researchers have shown a way to shield
+
+2
+00:00:01,840 --> 00:00:05,610
+bitcoin from quantum computers
+without changing Bitcoin's rules.
+
+3
+00:00:05,967 --> 00:00:11,257
+On December 4, Espresso Systems
+published the method, called PQSB.
+
+4
+00:00:11,467 --> 00:00:12,397
+Let us explain.
+
+5
+00:00:12,733 --> 00:00:15,643
+A researcher known as gets proposed it.
+
+6
+00:00:15,867 --> 00:00:20,857
+Yale's Ben Fisch and NYU's
+Benedikt Bünz helped develop it.
+
+7
+00:00:21,067 --> 00:00:24,397
+Today, bitcoin is spent with
+an elliptic-curve signature.
+
+8
+00:00:24,700 --> 00:00:28,440
+A powerful quantum computer could work
+out the private key from a public key,
+
+9
+00:00:28,460 --> 00:00:29,950
+and spend the coins.
+
+10
+00:00:30,460 --> 00:00:35,570
+PQSB swaps that signature for one-time
+secrets that Bitcoin checks with hashes.
+
+11
+00:00:35,900 --> 00:00:39,010
+Each payment also carries a
+puzzle tied to its recipient.
+
+12
+00:00:39,333 --> 00:00:44,383
+On an Apple M3 laptop, the faster
+version took about 17 seconds to sign.
+
+13
+00:00:44,700 --> 00:00:48,190
+Those transactions are nonstandard,
+so they go straight to a mining pool.
+
+14
+00:00:48,433 --> 00:00:52,943
+A SegWit version relays normally, but
+starts with weaker forgery protection.
+
+15
+00:00:54,133 --> 00:00:57,483
+Seven test spends were mined
+on mainnet, by six pools.
+
+16
+00:00:57,833 --> 00:01:02,903
+It is opt-in: holders must move
+coins to a new PQSB address.
+
+17
+00:01:04,000 --> 00:01:07,710
+Each spend needs fresh secrets,
+and the code has not been audited.
+
+18
+00:01:07,967 --> 00:01:10,997
+No post-quantum address type
+is active on Bitcoin yet.
+
+19
+00:01:11,667 --> 00:01:15,817
+Nine developers plan to draft
+proposals by the end of January 2027.
+
+20
+00:01:16,167 --> 00:01:18,617
+Watch for an independent
+audit and those proposals.
+
+21
+00:01:18,967 --> 00:01:22,997
+The figures in this video are estimates,
+and this is not financial advice.
+
+22
+00:01:23,333 --> 00:01:24,383
+Follow DRACK News.
+

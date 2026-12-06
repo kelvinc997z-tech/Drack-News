@@ -1,0 +1,66 @@
+{
+ "title": "A quantum-safe way to spend bitcoin, no fork needed",
+ "series": "DRACK News explainer #6, English",
+ "language": "en",
+ "composition": "DrackExplainer",
+ "fps": 30,
+ "output": {
+  "video": "out/drack_bitcoin_pqsb_en.mp4",
+  "srt": "out/drack_bitcoin_pqsb_en.srt",
+  "audio": "audio/episode_mix.flac",
+  "cover": "out/cover.png"
+ },
+ "cta": "Follow DRACK News.",
+ "disclaimer": "Figures are estimates. Not financial advice.",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.2,
+  "endHold": 1.6
+ },
+ "keywordProperNames": [
+  "Bitcoin",
+  "Espresso",
+  "Systems",
+  "PQSB",
+  "Yale",
+  "NYU",
+  "Ben",
+  "Fisch",
+  "Benedikt",
+  "Bünz",
+  "Apple",
+  "M3",
+  "SegWit",
+  "December",
+  "January",
+  "DRACK"
+ ],
+ "voice": {
+  "provider": "elevenlabs",
+  "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+  "voiceName": "Liam",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "seed": 20261205,
+  "cache": "episode/vo/cache"
+ },
+ "asr": {
+  "model": "small",
+  "prompt": "Crypto news: Bitcoin, Espresso Systems, PQSB, Practical Quantum Safe Bitcoin, Yale, Ben Fisch, NYU, Benedikt Bünz, gets, Apple M3, SegWit, mainnet, elliptic-curve, post-quantum, DRACK News."
+ },
+ "cover": {
+  "kicker": "DRACK NEWS · EXPLAINER",
+  "headline": [
+   "Quantum-safe bitcoin,",
+   "*no fork* needed"
+  ],
+  "headlineSize": 88,
+  "pill": "Tested on mainnet · Dec 2026",
+  "model": "vault"
+ }
+}

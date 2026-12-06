@@ -1,0 +1,266 @@
+{
+ "L01": {
+  "key": "94384947cd6dcdf4",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Researchers have shown a way to shield bitcoin from quantum computers without changing Bitcoin's rules."
+ },
+ "L02": {
+  "key": "b929115ab208c405",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "On December fourth, Espresso Systems published the method, called P-Q-S-B."
+ },
+ "L02b": {
+  "key": "373f7cf8b3392b4c",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Let us explain."
+ },
+ "L03": {
+  "key": "60885b5c536c1ab4",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "A researcher known as \"gets\" proposed it."
+ },
+ "L03b": {
+  "key": "6604cb8d35a69c43",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Yale's Ben Fisch and N-Y-U's Benedikt Bünz helped develop it."
+ },
+ "L04": {
+  "key": "a76ff619aa5416bb",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Today, bitcoin is spent with an elliptic-curve signature."
+ },
+ "L05": {
+  "key": "0902cf62cfdc30ea",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "A powerful quantum computer could work out the private key from a public key, and spend the coins."
+ },
+ "L06": {
+  "key": "208368fa9c5ebba9",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "P-Q-S-B swaps that signature for one-time secrets that Bitcoin checks with hashes."
+ },
+ "L07": {
+  "key": "beefb6d994ab59d6",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Each payment also carries a puzzle tied to its recipient."
+ },
+ "L08": {
+  "key": "c4ec1da62e326574",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "On an Apple M-three laptop, the faster version took about seventeen seconds to sign."
+ },
+ "L09": {
+  "key": "fb1f69c252ca9e24",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Those transactions are nonstandard, so they go straight to a mining pool."
+ },
+ "L10": {
+  "key": "062a1b322ca60969",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "A Seg-Wit version relays normally, but starts with weaker forgery protection."
+ },
+ "L11": {
+  "key": "620e3746c9f51cd2",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Seven test spends were mined on mainnet, by six pools."
+ },
+ "L12": {
+  "key": "929171f003685384",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Fees were a few dollars, and each test held under zero point zero zero one bitcoin."
+ },
+ "L13": {
+  "key": "6d6d696b11ec067f",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "It is opt-in: holders must move coins to a new P-Q-S-B address."
+ },
+ "L14": {
+  "key": "05d7eb84165afeb7",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Each spend needs fresh secrets, and the code has not been audited."
+ },
+ "L15": {
+  "key": "82810fa2e577edea",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "One developer asked whether it protects payments before confirmation."
+ },
+ "L16": {
+  "key": "1d7bd134a5ff64d0",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "No post-quantum address type is active on Bitcoin yet."
+ },
+ "L17": {
+  "key": "4c389bf529617f5a",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Nine developers plan to draft proposals by the end of January twenty twenty-seven."
+ },
+ "L18": {
+  "key": "67782108a4de2d8d",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Watch for an independent audit and those proposals."
+ },
+ "L19": {
+  "key": "9d97e6b3b8ba353a",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "The figures in this video are estimates, and this is not financial advice."
+ },
+ "L20": {
+  "key": "b27afdd2359b3d2a",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Follow Drack News."
+ }
+}

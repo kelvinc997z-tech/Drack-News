@@ -1,0 +1,25 @@
+DRACK News explainer #6, English: "A quantum-safe way to spend bitcoin, no fork needed" (PQSB)
+
+Template   built from templates/drack-explainer via episode 5 (look, 2D kit, studio, materials and tools unchanged); new
+           episode/ (script, facts, shots, SFX) and all-new 3D assets (below).
+Script     written in-session under antislop DURING mode from news reports read on 2026-12-06: Phemex News (2026-12-04),
+           Blockonomi (2026-12-06), Crypto Briefing via TradingView, and a search snippet of The Block (sources and claim
+           table in episode/facts.md). Espresso Systems' paper and blog were not read from this session.
+Voice      ElevenLabs premade voice "Liam" (TX3LPaxmHKxFdv7VOQHJ), model eleven_multilingual_v2, via the ElevenLabs API on the
+           user's account; use follows ElevenLabs' terms for that plan. 19 new requests, 1,329 characters.
+           "Let us explain.", the disclaimer and "Follow DRACK News." reuse earlier cached takes. All takes are cached in
+           episode/vo/cache/.
+Music      a quiet synthesised pad, made in code (tools/mix.py). No samples, no third-party music.
+SFX        synthesised in code (tools/mix.py). No recordings, no SFX libraries.
+3D         11 new models made for this episode from three.js primitives, in src/three/models/ep6/: QuantumChandelier,
+           KeyCard, SkeletonKey, TearPad, PuzzlePiece, Laptop, ServerRack, BitcoinChip, ShieldVault, Magnifier, Envelope.
+           None of the template's or earlier episodes' models appear in the film.
+           three.js (MIT) via @react-three/fiber (MIT) and @remotion/three; reflections from three's procedural
+           RoomEnvironment.
+Logo       BitcoinChip carries the Bitcoin logo (public domain), redrawn in 3D.
+Photo      Benedikt Bünz, public/people/benedikt-bunz-cc0.png: Wikimedia Commons "File:Benedikt Bünz.png", CC0 1.0
+           (public domain dedication), a frame from a Scaling Bitcoin 2018 talk. Credited on screen in S07.
+           No freely licensed photo of Ben Fisch was found; he appears as a name card. "gets" is a pseudonym; no image.
+Fonts      Montserrat and Playfair Display Italic (SIL Open Font License), local woff2 files.
+Footage    none. No stock or third-party footage.
+Render     Remotion 4.0.548; ffmpeg 7 static build (GPLv3) used as a tool only.
