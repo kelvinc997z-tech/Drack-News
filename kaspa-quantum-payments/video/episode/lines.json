@@ -1,0 +1,99 @@
+[
+ {
+  "id": "L01",
+  "text": "A Kaspa core developer has built a vault to protect KAS from future quantum computers."
+ },
+ {
+  "id": "L02",
+  "text": "This week, Michael Sutton published the code, called KOC.",
+  "say": "This week, Michael Sutton published the code, called K-O-C.",
+  "asr": "this week michael sutton published the code called koc"
+ },
+ {
+  "id": "L02b",
+  "text": "Let us explain."
+ },
+ {
+  "id": "L03",
+  "text": "Today, a standard Kaspa address contains its public key."
+ },
+ {
+  "id": "L04",
+  "text": "A powerful quantum computer could work out the private key and move the coins."
+ },
+ {
+  "id": "L05",
+  "text": "KOC signs each payment with one-time hash chains instead.",
+  "say": "K-O-C signs each payment with one-time hash chains instead.",
+  "asr": "koc signs each payment with one-time hash chains instead"
+ },
+ {
+  "id": "L06",
+  "text": "Each key signs once, and then the vault moves on to the next key."
+ },
+ {
+  "id": "L07",
+  "text": "The code says forging a payment would require breaking BLAKE3, the hash function it uses.",
+  "say": "The code says forging a payment would require breaking BLAKE-three, the hash function it uses.",
+  "asr": "the code says forging a payment would require breaking blake3 the hash function it uses"
+ },
+ {
+  "id": "L08",
+  "text": "The cost is size: each signature is 2,080 bytes.",
+  "say": "The cost is size: each signature is two thousand and eighty bytes."
+ },
+ {
+  "id": "L09",
+  "text": "The full input is still about a quarter the size of an older Lamport design."
+ },
+ {
+  "id": "L10",
+  "text": "Kaspa is built for fast payments, so size decides how many fit in a block."
+ },
+ {
+  "id": "L11",
+  "text": "In an otherwise empty block, Sutton measured room for 26 payments out of these vaults.",
+  "say": "In an otherwise empty block, Sutton measured room for twenty-six payments out of these vaults."
+ },
+ {
+  "id": "L12",
+  "text": "The vault runs on covenants, which let a coin set rules for how it is spent next."
+ },
+ {
+  "id": "L13",
+  "text": "Kaspa added them this year in a hard fork called Toccata."
+ },
+ {
+  "id": "L14",
+  "text": "Payments are moving too. KasperoPay now accepts kUSDT, a bridged dollar token, in beta.",
+  "say": "Payments are moving too. Kaspero-Pay now accepts K-U-S-D-T, a bridged dollar token, in beta.",
+  "asr": "payments are moving too kasperopay now accepts kusdt a bridged dollar token in beta"
+ },
+ {
+  "id": "L15",
+  "text": "Shoppers can pay from four wallets."
+ },
+ {
+  "id": "L16",
+  "text": "KOC is experimental, opt-in, and has only run locally.",
+  "say": "K-O-C is experimental, opt-in, and has only run locally.",
+  "asr": "koc is experimental opt-in and has only run locally"
+ },
+ {
+  "id": "L17",
+  "text": "It still needs an independent audit."
+ },
+ {
+  "id": "L18",
+  "text": "Watch for that audit, and for wallets that support the vault."
+ },
+ {
+  "id": "L19",
+  "text": "The figures in this video are estimates, and this is not financial advice."
+ },
+ {
+  "id": "L20",
+  "text": "Follow DRACK News.",
+  "say": "Follow Drack News."
+ }
+]
