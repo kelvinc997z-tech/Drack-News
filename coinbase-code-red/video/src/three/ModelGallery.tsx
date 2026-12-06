@@ -3,7 +3,7 @@
 // npx remotion render ModelGallery out/model_gallery.mp4   (or open it in `npx remotion studio`)
 import React from 'react';
 import { AbsoluteFill, Sequence, useCurrentFrame, useVideoConfig } from 'remotion';
-import { Stage, Shadow, Medallion, Beacon, Stopwatch, Shield, Keycap, Pen, DeskCalendar, Mailbox, Safe, PieChart, CoinStack } from './index';
+import { Stage, Shadow, BitcoinCoin, Medallion, Beacon, Stopwatch, Shield, Keycap, Pen, DeskCalendar, Mailbox, Safe, PieChart, CoinStack } from './index';
 import { BG_LIGHT, BG_DARK, F, INK, PAPER, SUB_LIGHT, SUB_DARK } from '../kit/tokens';
 import { seg, eio, lerp } from '../kit/timing';
 
@@ -11,6 +11,8 @@ type G = { name: string; props: string; cam?: [number, number, number]; target?:
   render: (p: number, glow: number, t: number) => React.ReactNode };
 // p: progress 0..1 over the first half of each half, glow: off in the light half, on in the dark half
 export const GALLERY: G[] = [
+  { name: 'BitcoinCoin', props: 'size, glow (rim), rot, tilt', target: [0, .55, 0], shadow: [-.12, 1.5, .6],
+    render: (p, g, t) => <group position={[0, .62, 0]}><BitcoinCoin size={.36} rot={t * .7} tilt={.15} glow={0} /></group> },
   { name: 'Medallion', props: 'size, material, glow (rim), rot, tilt', target: [0, .55, 0], shadow: [-.12, 1.5, .6],
     render: (p, g, t) => <group position={[0, .62, 0]}><Medallion size={.36} rot={t * .7} tilt={.15} glow={g} /></group> },
   { name: 'Beacon', props: 'size, material, glow (lamp), spin', target: [0, .45, 0], shadow: [-.12, 1.6, .9],

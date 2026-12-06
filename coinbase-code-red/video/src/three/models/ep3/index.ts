@@ -10,3 +10,4 @@ export { Mailbox } from './Mailbox';
 export { Safe } from './Safe';
 export { PieChart } from './PieChart';
 export { CoinStack } from './CoinStack';
+export { BitcoinCoin, BITCOIN_ORANGE } from './BitcoinCoin';

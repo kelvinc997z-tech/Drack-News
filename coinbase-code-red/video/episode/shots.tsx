@@ -2,7 +2,7 @@
 // Each shot gets T (film seconds), t (seconds since its own cut) and d (shot length). Beats use W(line, word), the voice's
 // word times. 2D pieces come from ../src/kit, 3D models from ../src/three. The SHOTS list at the bottom drives the film.
 import React from 'react';
-import { Stage as Studio, Shadow, push, Medallion, Beacon, Stopwatch, Shield, Keycap, Pen, DeskCalendar, Mailbox, Safe, PieChart, CoinStack } from '../src/three';
+import { Stage as Studio, Shadow, push, BitcoinCoin, Beacon, Stopwatch, Shield, Keycap, Pen, DeskCalendar, Mailbox, Safe, PieChart } from '../src/three';
 import { INK, PAPER, SUB_LIGHT, SUB_DARK, F, Txt, Say, Pill, Flip, Svg, seg, lerp, eo, eio, W, ws, cut, type Shot, type ShotProps as P } from '../src/kit';
 
 // 01 dark: cold open, the day and the subject
@@ -11,13 +11,13 @@ const S01: React.FC<P> = ({ T }) => <Svg>
   <Say T={T} words={['Bitcoin']} at={[W('L01', 'bitcoin')]} y={1010} size={150} fill={PAPER} />
 </Svg>;
 
-// 02 light: the medallion drops onto the studio floor; the low appears with its source
+// 02 light: the Bitcoin coin drops onto the studio floor; the low appears with its source
 const S02: React.FC<P> = ({ T, t, d }) => {
   const k = seg(t, 0, .9), y = 1.6 - 1.25 * k * k + .06 * Math.sin(Math.PI * seg(t, .9, 1.2));
   const b = W('L01', 'binance');
   return <>
     <Studio cam={push(t, d)} target={[0, .45, 0]}>
-      <group position={[0, y, 0]}><Medallion rot={.6 + t * .35} tilt={.2} size={.36} /></group>
+      <group position={[0, y, 0]}><BitcoinCoin rot={.6 + t * .35} tilt={.2} size={.36} /></group>
       <Shadow y={-.12} w={1.5 * (0.5 + .5 * k)} d={.7} opacity={.35 + .4 * k} />
     </Studio>
     <Svg>
@@ -187,12 +187,12 @@ const S17: React.FC<P> = ({ T, t, d }) => {
   </>;
 };
 
-// 18 light: migrating: the medallion travels across into the post box
+// 18 light: migrating: the Bitcoin coin travels across into the post box
 const S18: React.FC<P> = ({ T, t, d }) => {
   const m = W('L10', 'moving'), k = eio(seg(T, m, W('L10', 'address') + .2));
   return <>
     <Studio cam={push(t, d, 9.4, 8.9)} target={[0, .45, 0]}>
-      <group position={[lerp(-.6, .38, k), .62 + .3 * Math.sin(Math.PI * k), lerp(0, .25, k)]} scale={1 - .7 * seg(k, .8, 1)}><Medallion rot={t * .6} tilt={.2} size={.2} /></group>
+      <group position={[lerp(-.6, .38, k), .62 + .3 * Math.sin(Math.PI * k), lerp(0, .25, k)]} scale={1 - .7 * seg(k, .8, 1)}><BitcoinCoin rot={t * .6} tilt={.2} size={.2} /></group>
       <group position={[.42, .55, 0]} rotation={[0, -.5, 0]}><Mailbox size={.34} glow={1} progress={1} /></group>
       <Shadow y={-.1} x={.42} w={.9} d={.9} opacity={.45} />
     </Studio>
@@ -243,12 +243,12 @@ const S21: React.FC<P> = ({ T, t, d }) => {
   </>;
 };
 
-// 22 light: spent-from addresses show it too: a medallion beside a second safe that opens on "show"
+// 22 light: spent-from addresses show it too: a Bitcoin coin beside a second safe that opens on "show"
 const S22: React.FC<P> = ({ T, t, d }) => {
   const s0 = W('L13', 'show');
   return <>
     <Studio cam={push(t, d, 9.4, 8.9)} target={[0, .45, 0]}>
-      <group position={[-.55, .6, 0]}><Medallion rot={t * .5} tilt={.2} size={.24} /></group>
+      <group position={[-.55, .6, 0]}><BitcoinCoin rot={t * .5} tilt={.2} size={.24} /></group>
       <group position={[.45, .55, 0]} rotation={[0, -.35, 0]}><Safe size={.32} progress={eio(seg(T, s0 - .1, s0 + .5))} /></group>
       <Shadow y={-.12} w={2.6} d={.9} opacity={.45} />
     </Studio>
@@ -280,10 +280,12 @@ const S24: React.FC<P> = ({ T }) => <Svg>
   <Say T={T} words={['When?']} at={[W('L15', 'when')]} y={1050} size={72} fill={INK} />
 </Svg>;
 
-// 25 dark: coins nobody moves: an untouched stack, unlit
+// 25 dark: coins nobody moves: an untouched stack of Bitcoin coins
 const S25: React.FC<P> = ({ T, t, d }) => <>
   <Studio dark cam={push(t, d, 9, 8.5, 2.6)} target={[0, .2, 0]}>
-    <group position={[0, -.05, 0]} rotation={[0, .3 + t * .03, 0]}><CoinStack size={.42} /></group>
+    <group position={[0, -.05, 0]} rotation={[0, .3 + t * .03, 0]}>
+      {Array.from({ length: 7 }, (_, i) => <group key={i} position={[Math.sin(i * 2.3) * .025, i * .088, Math.cos(i * 1.7) * .025]} rotation={[0, i * .5, 0]}><BitcoinCoin size={.42} tilt={Math.PI / 2} /></group>)}
+    </group>
     <Shadow y={-.14} w={1.6} d={1.6} opacity={.55} />
   </Studio>
   <Svg>
@@ -321,7 +323,7 @@ const S29: React.FC<P> = ({ T, t }) => {
   const f = W('L20', 'follow');
   return <>
     <Studio dark cam={[0, 1.2, lerp(9.2, 8.8, eio(seg(t, 0, 4)))]} target={[0, .45, 0]}>
-      <group position={[0, 1.0, 0]}><Medallion rot={t * .6} tilt={.15} size={.36} glow={1} /></group>
+      <group position={[0, 1.0, 0]}><BitcoinCoin rot={t * .6} tilt={.15} size={.36} /></group>
     </Studio>
     <Svg>
       <Txt y={1150} f={F.sans(72, 700)} fill={PAPER} o={eo(seg(T, f - .1, f + .25))}>DRACK News</Txt>
