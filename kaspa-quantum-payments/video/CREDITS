@@ -16,7 +16,10 @@ SFX        synthesised in code (tools/mix.py). No recordings, no SFX libraries.
            ApprovalStamp (Mailbox is in the ModelGallery only). None of the template's or earlier episodes' models appear in the film.
            three.js (MIT) via @react-three/fiber (MIT) and @remotion/three; reflections from three's procedural
            RoomEnvironment.
-Logos      none. KasCoin carries a plain block letter "K", not Kaspa's logo. KasperoPay and the wallets are named in type only.
+Logo       Kaspa logo, unchanged in shape and colour (#6FC7BA on white), from kaspa.org/icon.svg (public/brand/kaspa-icon.svg);
+           drawn flat on both faces of KasCoin at the owner's request on 2026-12-07 to identify the network the film is about.
+           Trademark of its owner; not altered, recoloured or presented as DRACK's own. KasperoPay and the wallets are named in
+           type only.
 People     Michael Sutton appears as a name card: no freely licensed photo was found (Wikimedia Commons search, 2026-12-06).
 Fonts      Montserrat and Playfair Display Italic (SIL Open Font License), local woff2 files.
 Footage    none. No stock or third-party footage or images.
