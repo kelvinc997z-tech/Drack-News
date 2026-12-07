@@ -31,9 +31,8 @@ const S02: React.FC<P> = ({ T, t, d }) => {
   const w = W('L01', 'warning'), m = W('L01', 'math'), g = W('L01', 'guards');
   return <>
     <Studio cam={[0, 1.6, lerp(9.2, 8.8, eio(seg(t, 0, d)))]} target={[0, .8, 0]}>
-      <group position={[-.95, .95 + bob(t, .03), 0]} rotation={[0, .35, 0]} scale={pop(T, w - .25) * bump(T, w, .1)}><Megaphone size={.36} glow={T >= w ? 1 : 0} progress={T >= w ? ((T - w) * .8) % 1 : 0} /></group>
-      <group position={[.95, 1.0 + bob(t, .04, 1.5, 1), 0]} rotation={[0, -.4, 0]} scale={pop(T, m - .3) * bump(T, g, .1)}><CipherLock size={.38} glow={T >= g ? 1 : 0} progress={0} spin={Math.max(0, T - m) * 1.2} /></group>
-      <Shadow y={-.02} w={2.6} d={.8} opacity={.3} />
+      <group position={[-.56, 1.25 + bob(t, .03), 0]} rotation={[0, .35, 0]} scale={pop(T, w - .25) * bump(T, w, .1)}><Megaphone size={.26} glow={T >= w ? 1 : 0} progress={T >= w ? ((T - w) * .8) % 1 : 0} /></group>
+      <group position={[.58, 1.3 + bob(t, .04, 1.5, 1), 0]} rotation={[0, -.4, 0]} scale={pop(T, m - .3) * bump(T, g, .1)}><CipherLock size={.28} glow={T >= g ? 1 : 0} progress={0} spin={Math.max(0, T - m) * 1.2} /></group>
     </Studio>
     <Svg>
       <Say T={T} words={['a', 'warning', 'about', 'the', 'math']} at={ws('L01', ['a', 'warning', 'about', 'the', 'math'])} y={1300} size={60} fill={INK} />
@@ -47,10 +46,10 @@ const S03: React.FC<P> = ({ T, t, d }) => {
   const a = W('L02', 'ai'), b = W('L02', 'bounce');
   return <>
     <Studio dark cam={push(t, d, 9.4, 9.0)} target={[0, .8, 0]}>
-      {[-1, 1].map(s => <group key={s} position={[s * 1.25, 0, -.2]} scale={pop(T, a - .3 + (s > 0 ? .12 : 0)) * bump(T, a, .08)}><LabFlask size={.42} glow={T >= a ? 1 : 0} progress={t * .7 + (s > 0 ? .3 : 0)} /></group>)}
-      <group position={[0, 0, .2]} scale={pop(T, b - .5)}><ReboundSpring size={.48} glow={T >= b ? 1 : 0} progress={eo(seg(T, b - .35, b + 1.2))}>
+      {[-1, 1].map(s => <group key={s} position={[s * .7, .55, -.2]} scale={pop(T, a - .3 + (s > 0 ? .12 : 0)) * bump(T, a, .08)}><LabFlask size={.3} glow={T >= a ? 1 : 0} progress={t * .7 + (s > 0 ? .3 : 0)} /></group>)}
+      <group position={[0, .5, .2]} scale={pop(T, b - .5)}><ReboundSpring size={.36} glow={T >= b ? 1 : 0} progress={eo(seg(T, b - .35, b + 1.2))}>
         <group position={[0, .55, 0]} rotation={[0, t * .4, 0]}><HexBitcoin size={.45} progress={0} /></group></ReboundSpring></group>
-      <Shadow y={-.02} w={3} d={1} opacity={.4} />
+      <Shadow y={0.53} w={3} d={1} opacity={.4} />
     </Studio>
     <Svg>
       <Say T={T} words={['a', 'statement', 'from']} at={ws('L02', ['a', 'statement', 'from'])} y={1300} size={60} fill={PAPER} />
@@ -69,13 +68,13 @@ const S05: React.FC<P> = ({ T, t, d }) => {
   const dc = W('L03', 'december'), n = W('L03', 'nsa'), r = W('L03', 'reported');
   return <>
     <Studio dark cam={[.6, 1.9, lerp(9.4, 9.0, eio(seg(t, 0, d)))]} target={[0, .95, 0]}>
-      <group position={[0, .1, 0]} rotation={[0, -.3 + t * .03, 0]} scale={pop(T, dc - .2) * bump(T, n, .06)}><AgencyBuilding size={.5} glow={T >= n ? 1 : 0} progress={eo(seg(T, n - .2, n + .6))} /></group>
-      <Shadow y={-.02} w={1.8} d={1.1} opacity={.4} />
+      <group position={[0, .6, 0]} rotation={[0, -.3 + t * .03, 0]} scale={pop(T, dc - .2) * bump(T, n, .06)}><AgencyBuilding size={.38} glow={T >= n ? 1 : 0} progress={eo(seg(T, n - .2, n + .6))} /></group>
+      <Shadow y={0.58} w={1.8} d={1.1} opacity={.4} />
     </Studio>
     <Svg>
       <Pill y={330} label="DEC 2" k={seg(T, dc - .1, dc + .25)} size={36} />
       <Say T={T} words={['The', 'NSA', 'said']} at={ws('L03', ['the', 'nsa', 'said'])} y={1260} size={72} fill={PAPER} />
-      <Say T={T} words={['AI', 'companies', 'had', 'reported']} at={ws('L03', ['ai', 'companies', 'had', 'reported'])} y={1350} size={52} fill={PAPER} />
+      <Say T={T} words={['AI', 'companies', 'had', 'reported']} at={ws('L03', ['ai', 'companies', 'had', 'reported'])} y={1350} size={44} fill={PAPER} />
       <Say T={T} words={['discoveries', 'that', 'affect', 'some']} at={ws('L03', ['discoveries', 'that', 'affect', 'some'])} y={1420} size={52} fill={PAPER} />
       <Txt y={1485} f={F.sans(40, 600)} fill={SUB_DARK} o={eo(seg(T, W('L03', 'cryptography') - .1, W('L03', 'cryptography') + .2))}>of today's cryptography</Txt>
     </Svg>
@@ -87,8 +86,7 @@ const S06: React.FC<P> = ({ T, t, d }) => {
   const s = W('L04', 'switch'), q = W('L04', 'post-quantum');
   return <>
     <Studio cam={push(t, d, 9.0, 8.6)} target={[0, .9, 0]}>
-      <group position={[0, 1.0 + bob(t, .04), 0]} rotation={[.15, -.35 + t * .05, 0]} scale={pop(T, W('L04', 'it') - .1) * bump(T, q, .08)}><CipherLock size={.5} glow={T >= q ? 1 : 0} progress={1 - eio(seg(T, s - .1, s + .5))} spin={t * .8} /></group>
-      <Shadow y={-.02} w={1.6} d={.7} opacity={.3} />
+      <group position={[0, 1.25 + bob(t, .04), 0]} rotation={[.15, -.35 + t * .05, 0]} scale={pop(T, W('L04', 'it') - .1) * bump(T, q, .08)}><CipherLock size={.5} glow={T >= q ? 1 : 0} progress={1 - eio(seg(T, s - .1, s + .5))} spin={t * .8} /></group>
     </Studio>
     <Svg>
       <Say T={T} words={['national', 'security', 'systems']} at={ws('L04', ['national', 'security', 'systems'])} y={1230} size={44} fill={SUB_LIGHT} />
@@ -115,9 +113,9 @@ const S08: React.FC<P> = ({ T, t, d }) => {
   const e = W('L05', 'elliptic'), s = W('L05', 'sold');
   return <>
     <Studio cam={push(t, d, 9.0, 8.6)} target={[0, .9, 0]}>
-      <group position={[.25, 1.05, -.8]} rotation={[0, -.25, 0]} scale={pop(T, e - .4)}><CrackPane size={.62} glow={0} progress={eo(seg(T, e - .05, e + 1.2))} /></group>
-      <group position={[-.35, lerp(.85, .55, eio(seg(T, s, s + .5))) + bob(t, .03), .5]} rotation={[0, .4 + t * .2, lerp(0, -.5, eio(seg(T, s, s + .5)))]} scale={pop(T, W('L05', 'bitcoin') - .1)}><HexBitcoin size={.3} glow={0} progress={0} /></group>
-      <Shadow y={-.02} w={1.8} d={1} opacity={.3} />
+      <group position={[.25, 1.4, -.8]} rotation={[0, -.25, 0]} scale={pop(T, e - .4)}><CrackPane size={.5} glow={0} progress={eo(seg(T, e - .05, e + 1.2))} /></group>
+      <group position={[-.35, lerp(1.25, .95, eio(seg(T, s, s + .5))) + bob(t, .03), .5]} rotation={[0, .4 + t * .2, lerp(0, -.5, eio(seg(T, s, s + .5)))]} scale={pop(T, W('L05', 'bitcoin') - .1)}><HexBitcoin size={.3} glow={0} progress={0} /></group>
+      <Shadow y={0.75} w={1.8} d={1} opacity={.3} />
     </Studio>
     <Svg>
       <Say T={T} words={['elliptic', 'curves']} at={ws('L05', ['elliptic', 'curves'])} y={1300} size={76} fill={INK} />
@@ -131,8 +129,8 @@ const S09: React.FC<P> = ({ T, t, d }) => {
   const b = W('L06', 'below'), fr = W('L06', 'friday'), s = W('L06', 'since');
   return <>
     <Studio dark cam={[0, 1.5, lerp(9.0, 8.7, eio(seg(t, 0, d)))]} target={[0, .85, 0]}>
-      <group position={[0, .1, 0]} rotation={[.05, -.12, 0]} scale={pop(T, W('L06', 'bitcoin') - .1)}><PriceSlide size={.62} glow={0} progress={lerp(.05, .6, eio(seg(T, W('L06', 'fell'), s + .3)))} /></group>
-      <Shadow y={-.02} w={2.2} d={.7} opacity={.4} />
+      <group position={[0, .6, 0]} rotation={[.05, -.12, 0]} scale={pop(T, W('L06', 'bitcoin') - .1)}><PriceSlide size={.5} glow={0} progress={lerp(.05, .6, eio(seg(T, W('L06', 'fell'), s + .3)))} /></group>
+      <Shadow y={0.58} w={2.2} d={.7} opacity={.4} />
     </Studio>
     <Svg>
       <Pill y={330} label="FRIDAY" k={seg(T, fr - .1, fr + .25)} size={36} />
@@ -148,8 +146,8 @@ const S10: React.FC<P> = ({ T, t, d }) => {
   const n = W('L07', '9'), r = W('L07', 'record');
   return <>
     <Studio cam={push(t, d, 9.0, 8.6)} target={[0, .9, 0]}>
-      <group position={[0, .05, 0]} rotation={[0, -.3 + t * .06, 0]} scale={pop(T, W('L07', 'holders') - .1) * bump(T, r, .06)}><FundJar size={.5} glow={T >= r ? 1 : 0} progress={eio(seg(T, W('L07', 'locked'), W('L07', 'days') + .3))} /></group>
-      <Shadow y={-.02} w={1.3} d={1.1} opacity={.3} />
+      <group position={[0, .55, 0]} rotation={[0, -.3 + t * .06, 0]} scale={pop(T, W('L07', 'holders') - .1) * bump(T, r, .06)}><FundJar size={.42} glow={T >= r ? 1 : 0} progress={eio(seg(T, W('L07', 'locked'), W('L07', 'days') + .3))} /></group>
+      <Shadow y={0.53} w={1.3} d={1.1} opacity={.3} />
     </Studio>
     <Svg>
       <Txt y={1300} f={F.sans(104, 700)} fill={INK} o={eo(seg(T, n - .1, n + .2))}>{`$${Math.max(1, Math.round(lerp(1, 9, eo(seg(T, n - .1, W('L07', 'losses'))))))} billion`}</Txt>
@@ -167,8 +165,8 @@ const S11: React.FC<P> = ({ T, t, d }) => {
     <text x={x} y={1385} textAnchor="middle" fill={SUB_DARK} style={F.sans(32, 600)}>{small}</text></g>;
   return <>
     <Studio dark cam={[.8, 2.2, lerp(9.2, 8.8, eio(seg(t, 0, d)))]} target={[0, .7, 0]}>
-      <group position={[0, .1, 0]} rotation={[0, -.35 + t * .04, 0]} scale={pop(T, f - .2) * bump(T, m, .06)}><AntiqueChest size={.55} glow={T >= m ? 1 : 0} progress={eio(seg(T, m - .1, m + .7))} /></group>
-      <Shadow y={-.02} w={1.6} d={1.1} opacity={.4} />
+      <group position={[0, .6, 0]} rotation={[0, -.35 + t * .04, 0]} scale={pop(T, f - .2) * bump(T, m, .06)}><AntiqueChest size={.46} glow={T >= m ? 1 : 0} progress={eio(seg(T, m - .1, m + .7))} /></group>
+      <Shadow y={0.58} w={1.6} d={1.1} opacity={.4} />
     </Studio>
     <Svg>
       {row(250, f, '4', 'wallets')}
@@ -190,9 +188,9 @@ const S13: React.FC<P> = ({ T, t, d }) => {
   const s = W('L10', 'saturday'), a = W('L10', 'anthropic'), o = W('L10', 'openai'), u = W('L10', 'testing');
   return <>
     <Studio dark cam={push(t, d, 9.2, 8.8)} target={[0, .9, 0]}>
-      <group position={[-1.05, .05, 0]} scale={pop(T, a - .25) * bump(T, a, .08)}><LabFlask size={.46} glow={T >= a ? 1 : 0} progress={t * .7} /></group>
-      <group position={[1.05, .05, 0]} scale={pop(T, o - .25) * bump(T, o, .08)}><LabFlask size={.46} glow={T >= o ? 1 : 0} progress={t * .7 + .4} /></group>
-      <Shadow y={-.02} w={3} d={.9} opacity={.4} />
+      <group position={[-.72, .6, 0]} scale={pop(T, a - .25) * bump(T, a, .08)}><LabFlask size={.32} glow={T >= a ? 1 : 0} progress={t * .7} /></group>
+      <group position={[.72, .6, 0]} scale={pop(T, o - .25) * bump(T, o, .08)}><LabFlask size={.32} glow={T >= o ? 1 : 0} progress={t * .7 + .4} /></group>
+      <Shadow y={0.58} w={3} d={.9} opacity={.4} />
     </Studio>
     <Svg>
       <Pill y={330} label="SATURDAY" k={seg(T, s - .1, s + .25)} size={36} />
@@ -209,9 +207,9 @@ const S14: React.FC<P> = ({ T, t, d }) => {
   const n = W('L11', 'not'), s = W('L11', 'standards');
   return <>
     <Studio cam={[.6, 2.0, lerp(9.0, 8.6, eio(seg(t, 0, d)))]} target={[0, .7, 0]}>
-      <group position={[0, .05, 0]} rotation={[0, -.3 + t * .05, 0]} scale={pop(T, W('L11', 'flaws') - .2) * bump(T, s, .05)}><ShieldDome size={.55} glow={T >= s ? 1 : 0} progress={eio(seg(T, n, n + .7))}>
-        <group position={[0, .55, 0]}><CipherLock size={.3} progress={0} spin={t * .6} /></group></ShieldDome></group>
-      <Shadow y={-.02} w={1.6} d={1.6} opacity={.3} />
+      <group position={[0, .55, 0]} rotation={[0, -.3 + t * .05, 0]} scale={pop(T, W('L11', 'flaws') - .2) * bump(T, s, .05)}><ShieldDome size={.45} glow={T >= s ? 1 : 0} progress={eio(seg(T, n, n + .7))}>
+        <group position={[0, .55, 0]}><CipherLock size={.42} progress={0} spin={t * .6} /></group></ShieldDome></group>
+      <Shadow y={0.53} w={1.6} d={1.6} opacity={.3} />
     </Studio>
     <Svg>
       <Say T={T} words={['do', 'not', 'affect']} at={ws('L11', ['do', 'not', 'affect'])} y={1280} size={64} fill={INK} />
@@ -238,9 +236,9 @@ const S16: React.FC<P> = ({ T, t, d }) => {
   const c = W('L13', 'climbed'), n = W('L13', '45,000'), w = W('L13', 'down');
   return <>
     <Studio cam={push(t, d, 9.0, 8.6)} target={[0, .9, 0]}>
-      <group position={[0, 0, 0]} rotation={[0, -.3 + t * .05, 0]} scale={pop(T, W('L13', 'bitcoin') - .1)}><ReboundSpring size={.55} glow={T >= n ? 1 : 0} progress={eo(seg(T, c - .4, c + 1.4))}>
+      <group position={[0, .5, 0]} rotation={[0, -.3 + t * .05, 0]} scale={pop(T, W('L13', 'bitcoin') - .1)}><ReboundSpring size={.42} glow={T >= n ? 1 : 0} progress={eo(seg(T, c - .4, c + 1.4))}>
         <group position={[0, .55, 0]} rotation={[0, t * .4, 0]}><HexBitcoin size={.42} progress={0} /></group></ReboundSpring></group>
-      <Shadow y={-.02} w={1.2} d={1} opacity={.3} />
+      <Shadow y={0.48} w={1.2} d={1} opacity={.3} />
     </Studio>
     <Svg>
       <Txt y={1260} f={F.sans(44, 600)} fill={SUB_LIGHT} o={eo(seg(T, W('L13', 'back') - .1, W('L13', 'back') + .2))}>back above</Txt>
@@ -255,13 +253,13 @@ const S17: React.FC<P> = ({ T, t, d }) => {
   const m = W('L14', 'moving'), b = W('L14', 'backed'), q = W('L14', 'post-quantum');
   return <>
     <Studio dark cam={push(t, d, 9.2, 8.8)} target={[0, .95, 0]}>
-      <group position={[-.1, .05, 0]} rotation={[0, -.2 + t * .03, 0]} scale={pop(T, W('L14', 'crypto') - .1) * bump(T, q, .05)}><GearPair size={.55} glow={T >= q ? 1 : 0} progress={eio(seg(T, m - .2, m + .6))} spin={Math.max(0, T - m) * 1.1} /></group>
-      <Shadow y={-.02} w={1.8} d={.7} opacity={.4} />
+      <group position={[-.15, .65, 0]} rotation={[0, -.2 + t * .03, 0]} scale={pop(T, W('L14', 'crypto') - .1) * bump(T, q, .05)}><GearPair size={.4} glow={T >= q ? 1 : 0} progress={eio(seg(T, m - .2, m + .6))} spin={Math.max(0, T - m) * 1.1} /></group>
+      <Shadow y={0.63} w={1.8} d={.7} opacity={.4} />
     </Studio>
     <Svg>
       <Say T={T} words={["Ethereum's", 'client', 'teams']} at={ws('L14', ["ethereum's", 'client', 'teams'])} y={1270} size={60} fill={PAPER} />
-      <Say T={T} words={['backed', 'dropping', 'a', 'planned', 'feature']} at={ws('L14', ['backed', 'dropping', 'a', 'planned', 'feature'])} y={1350} size={52} fill={PAPER} />
-      <Say T={T} words={['to', 'focus', 'on', 'post-quantum', 'work']} at={ws('L14', ['to', 'focus', 'on', 'post-quantum', 'work'])} y={1425} size={52} fill={PAPER} />
+      <Say T={T} words={['backed', 'dropping', 'a', 'planned', 'feature']} at={ws('L14', ['backed', 'dropping', 'a', 'planned', 'feature'])} y={1350} size={44} fill={PAPER} />
+      <Say T={T} words={['to', 'focus', 'on', 'post-quantum', 'work']} at={ws('L14', ['to', 'focus', 'on', 'post-quantum', 'work'])} y={1420} size={44} fill={PAPER} />
       <Txt y={1490} f={F.sans(28, 500)} fill={SUB_DARK} o={eo(seg(T, b - .1, b + .2))}>FOCIL, backed by all 6 execution-client teams</Txt>
     </Svg>
   </>;
@@ -272,8 +270,8 @@ const S18: React.FC<P> = ({ T, t, d }) => {
   const dc = W('L15', 'decision'), dm = W('L15', 'december'), s = W('L15', 'systems');
   return <>
     <Studio cam={push(t, d, 9.0, 8.6)} target={[0, .8, 0]}>
-      <group position={[0, .05, 0]} rotation={[0, -.15 + bob(t, .03, 1), 0]} scale={pop(T, W('L15', 'watch') - .1)}><RateGauge size={.6} glow={T >= dc ? 1 : 0} progress={lerp(.2, .5, eio(seg(T, dc - .1, dc + .6))) + bob(t, .03, 2.5)} /></group>
-      <Shadow y={-.02} w={1.6} d={.6} opacity={.3} />
+      <group position={[0, .65, 0]} rotation={[0, -.15 + bob(t, .03, 1), 0]} scale={pop(T, W('L15', 'watch') - .1)}><RateGauge size={.5} glow={T >= dc ? 1 : 0} progress={lerp(.2, .5, eio(seg(T, dc - .1, dc + .6))) + bob(t, .03, 2.5)} /></group>
+      <Shadow y={0.63} w={1.6} d={.6} opacity={.3} />
     </Studio>
     <Svg>
       <Pill y={330} label="DEC 9" k={seg(T, dm - .1, dm + .25)} size={36} />
@@ -295,9 +293,9 @@ const S20: React.FC<P> = ({ T, t }) => {
   const f = W('L20', 'follow');
   return <>
     <Studio cam={[.6, 2.0, lerp(9.0, 8.7, eio(seg(t, 0, 3)))]} target={[0, .75, 0]}>
-      <group position={[0, .1, 0]} rotation={[0, -.3 + t * .1, 0]} scale={bump(T, f, .05)}><ShieldDome size={.5} glow={T >= f ? 1 : 0} progress={1}>
+      <group position={[0, .6, 0]} rotation={[0, -.3 + t * .1, 0]} scale={bump(T, f, .05)}><ShieldDome size={.42} glow={T >= f ? 1 : 0} progress={1}>
         <group position={[0, .55, 0]} rotation={[0, t * .3, 0]}><HexBitcoin size={.35} glow={T >= f ? 1 : 0} progress={0} /></group></ShieldDome></group>
-      <Shadow y={-.02} w={1.5} d={1.5} opacity={.3} />
+      <Shadow y={0.58} w={1.5} d={1.5} opacity={.3} />
     </Studio>
     <Svg>
       <Txt y={1240} f={F.sans(72, 700)} fill={INK} o={eo(seg(T, f - .1, f + .25))}>DRACK News</Txt>

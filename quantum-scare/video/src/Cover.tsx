@@ -3,14 +3,14 @@
 // node tools/cover.js   (or: npx remotion still Cover out/cover.png)
 import React from 'react';
 import { AbsoluteFill, Img, staticFile } from 'remotion';
-import { Stage, ShieldDome, HexBitcoin, CrackPane } from './three';
+import { Stage, ShieldDome, HexBitcoin } from './three';
 import { F, INK, SUB_LIGHT, PILL } from './kit';
 import META from '../episode/meta.json';
 
 const BG = 'radial-gradient(ellipse 70% 55% at 50% 48%, #EFEFEF 0%, #E6E6E4 55%, #D0D0CD 100%)';
 // one hero object per cover; add a case when a new model should be available as a cover
 const HERO: Record<string, React.ReactNode> = {
-  scare: <group position={[0, -.2, 0]} rotation={[0, -.3, 0]}><group position={[-.75, .15, -.6]} rotation={[0, .5, 0]}><CrackPane size={.42} glow={0} progress={.8} /></group><ShieldDome size={.4} glow={1} progress={1}><group position={[0, .55, 0]} rotation={[0, .3, 0]}><HexBitcoin size={.35} glow={1} progress={0} /></group></ShieldDome></group>,
+  scare: <group position={[0, .15, 0]} rotation={[0, -.3, 0]}><ShieldDome size={.55} glow={1} progress={1}><group position={[0, .55, 0]} rotation={[0, .3, 0]}><HexBitcoin size={.38} glow={1} progress={0} /></group></ShieldDome></group>,
 };
 // "quantum *scare*" -> quantum + italic scare
 const rich = (s: string) => s.split(/(\*[^*]+\*)/).map((p, i) => p.startsWith('*')
