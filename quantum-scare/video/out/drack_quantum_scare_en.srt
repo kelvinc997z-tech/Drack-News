@@ -1,0 +1,125 @@
+1
+00:00:00,100 --> 00:00:02,490
+Bitcoin fell to a two-year low this week,
+
+2
+00:00:02,580 --> 00:00:05,170
+after a warning about the math
+that guards the internet.
+
+3
+00:00:05,400 --> 00:00:08,170
+Then a statement from two
+AI labs helped it bounce.
+
+4
+00:00:08,567 --> 00:00:09,497
+Let us explain.
+
+5
+00:00:09,833 --> 00:00:13,073
+On December 2, the NSA said AI companies
+
+6
+00:00:13,093 --> 00:00:16,423
+had reported discoveries that affect
+some of today's cryptography.
+
+7
+00:00:16,700 --> 00:00:20,770
+It told national security systems to
+switch to post-quantum encryption now,
+
+8
+00:00:21,000 --> 00:00:24,130
+but said there was no
+immediate, widespread threat.
+
+9
+00:00:24,400 --> 00:00:28,670
+Bitcoin signs transactions with
+elliptic curves, so traders sold.
+
+10
+00:00:29,000 --> 00:00:34,190
+Bitcoin fell below 50,000 dollars on
+Friday, for the first time since 2024.
+
+11
+00:00:34,633 --> 00:00:38,723
+Holders locked in 9 billion dollars
+of losses in two days, a record.
+
+12
+00:00:39,700 --> 00:00:42,510
+Four wallets untouched for about 17 years
+
+13
+00:00:42,740 --> 00:00:45,330
+each moved 50 bitcoin to
+newer address formats.
+
+14
+00:00:45,767 --> 00:00:48,757
+That proves no attack,
+but it added to the fear.
+
+15
+00:00:49,033 --> 00:00:51,833
+On Saturday, Anthropic
+and OpenAI said their
+
+16
+00:00:51,853 --> 00:00:55,663
+researchers found the weaknesses
+while testing unreleased models.
+
+17
+00:00:56,000 --> 00:00:59,000
+They said the flaws do not affect
+NIST's post-quantum standards,
+
+18
+00:00:59,020 --> 00:01:01,670
+and are not an immediate
+threat to the public.
+
+19
+00:01:01,967 --> 00:01:04,377
+They did not say which
+systems are affected.
+
+20
+00:01:04,667 --> 00:01:10,017
+Bitcoin climbed back above 45,000 dollars,
+still down 23 percent on the week.
+
+21
+00:01:10,267 --> 00:01:14,457
+Crypto developers are moving faster:
+Ethereum's client teams backed
+
+22
+00:01:14,627 --> 00:01:17,617
+dropping a planned feature to
+focus on post-quantum work.
+
+23
+00:01:19,033 --> 00:01:21,633
+Watch the Fed's rate
+decision on December 9,
+
+24
+00:01:21,653 --> 00:01:24,143
+and any detail on which
+systems are affected.
+
+25
+00:01:24,467 --> 00:01:28,497
+The figures in this video are estimates,
+and this is not financial advice.
+
+26
+00:01:28,833 --> 00:01:29,883
+Follow DRACK News.
+

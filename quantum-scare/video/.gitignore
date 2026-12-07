@@ -1,0 +1,15 @@
+node_modules/
+.remotion/
+.cache/
+*.log
+__pycache__/
+# generated: voice wavs are rebuilt offline from episode/vo/cache by tools/tts.py --offline; the mix by tools/mix.py
+episode/build/wav/
+public/audio/
+# renders: only the delivered files are kept
+out/*
+!out/drack_quantum_scare_en.mp4
+!out/drack_quantum_scare_en.srt
+!out/cover.png
+!out/cover_grid_3x4.png
+!out/model_gallery.mp4

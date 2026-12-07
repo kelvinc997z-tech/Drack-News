@@ -1,0 +1,294 @@
+{
+ "_doc": "Sound events on the voice's words, applied in this order after a soft whoosh on every cut (order matters: the noise generator is seeded, so reordering changes the noise). Each event: sound (tick, flip_tile, clack, thump, chime, click, shimmer, hum), at [line, word, n?], offset s, gain, pan (number or [lo, hi] for random), args (sound parameters; an object {until: [line, word], plus} means 'seconds from this event until that word + plus'), repeat with step s, panStep and argsStep per repeat.",
+ "events": [
+  {
+   "sound": "thump",
+   "at": [
+    "L01",
+    "fell"
+   ],
+   "offset": 0.35,
+   "gain": 0.12
+  },
+  {
+   "sound": "hum",
+   "at": [
+    "L01",
+    "warning"
+   ],
+   "offset": 0,
+   "gain": 0.04,
+   "args": [
+    1.4,
+    90
+   ]
+  },
+  {
+   "sound": "tick",
+   "at": [
+    "L01",
+    "math"
+   ],
+   "offset": 0,
+   "gain": 0.06,
+   "repeat": 4,
+   "step": 0.18,
+   "pan": [
+    -0.3,
+    0.3
+   ]
+  },
+  {
+   "sound": "shimmer",
+   "at": [
+    "L02",
+    "ai"
+   ],
+   "offset": 0,
+   "gain": 0.05,
+   "args": [
+    1.2
+   ]
+  },
+  {
+   "sound": "thump",
+   "at": [
+    "L02",
+    "bounce"
+   ],
+   "offset": -0.1,
+   "gain": 0.1
+  },
+  {
+   "sound": "flip_tile",
+   "at": [
+    "L03",
+    "december"
+   ],
+   "offset": 0,
+   "gain": 0.08
+  },
+  {
+   "sound": "chime",
+   "at": [
+    "L03",
+    "nsa"
+   ],
+   "offset": 0,
+   "gain": 0.05
+  },
+  {
+   "sound": "clack",
+   "at": [
+    "L04",
+    "switch"
+   ],
+   "offset": 0.3,
+   "gain": 0.12,
+   "args": [
+    1400
+   ]
+  },
+  {
+   "sound": "shimmer",
+   "at": [
+    "L04",
+    "post-quantum"
+   ],
+   "offset": 0,
+   "gain": 0.05,
+   "args": [
+    1.2
+   ]
+  },
+  {
+   "sound": "tick",
+   "at": [
+    "L05",
+    "elliptic"
+   ],
+   "offset": 0,
+   "gain": 0.06,
+   "repeat": 5,
+   "step": 0.14,
+   "pan": [
+    -0.4,
+    0.4
+   ]
+  },
+  {
+   "sound": "thump",
+   "at": [
+    "L05",
+    "sold"
+   ],
+   "offset": 0.1,
+   "gain": 0.1
+  },
+  {
+   "sound": "flip_tile",
+   "at": [
+    "L06",
+    "friday"
+   ],
+   "offset": 0,
+   "gain": 0.08
+  },
+  {
+   "sound": "thump",
+   "at": [
+    "L06",
+    "50,000"
+   ],
+   "offset": 0,
+   "gain": 0.1
+  },
+  {
+   "sound": "tick",
+   "at": [
+    "L07",
+    "9"
+   ],
+   "offset": 0,
+   "gain": 0.06,
+   "repeat": 6,
+   "step": 0.1
+  },
+  {
+   "sound": "clack",
+   "at": [
+    "L08",
+    "moved"
+   ],
+   "offset": 0,
+   "gain": 0.1,
+   "args": [
+    900
+   ]
+  },
+  {
+   "sound": "tick",
+   "at": [
+    "L08",
+    "four"
+   ],
+   "offset": 0,
+   "gain": 0.06
+  },
+  {
+   "sound": "tick",
+   "at": [
+    "L08",
+    "17"
+   ],
+   "offset": 0,
+   "gain": 0.06
+  },
+  {
+   "sound": "tick",
+   "at": [
+    "L08",
+    "50"
+   ],
+   "offset": 0,
+   "gain": 0.06
+  },
+  {
+   "sound": "flip_tile",
+   "at": [
+    "L10",
+    "saturday"
+   ],
+   "offset": 0,
+   "gain": 0.08
+  },
+  {
+   "sound": "chime",
+   "at": [
+    "L10",
+    "anthropic"
+   ],
+   "offset": 0,
+   "gain": 0.045
+  },
+  {
+   "sound": "chime",
+   "at": [
+    "L10",
+    "openai"
+   ],
+   "offset": 0,
+   "gain": 0.045
+  },
+  {
+   "sound": "clack",
+   "at": [
+    "L11",
+    "not"
+   ],
+   "offset": 0.5,
+   "gain": 0.1,
+   "args": [
+    1600
+   ]
+  },
+  {
+   "sound": "thump",
+   "at": [
+    "L13",
+    "climbed"
+   ],
+   "offset": -0.2,
+   "gain": 0.1
+  },
+  {
+   "sound": "chime",
+   "at": [
+    "L13",
+    "45,000"
+   ],
+   "offset": 0,
+   "gain": 0.05
+  },
+  {
+   "sound": "click",
+   "at": [
+    "L14",
+    "moving"
+   ],
+   "offset": 0.2,
+   "gain": 0.08,
+   "repeat": 3,
+   "step": 0.25
+  },
+  {
+   "sound": "flip_tile",
+   "at": [
+    "L15",
+    "december"
+   ],
+   "offset": 0,
+   "gain": 0.08
+  },
+  {
+   "sound": "tick",
+   "at": [
+    "L15",
+    "decision"
+   ],
+   "offset": 0,
+   "gain": 0.06,
+   "repeat": 3,
+   "step": 0.15
+  },
+  {
+   "sound": "chime",
+   "at": [
+    "L20",
+    "follow"
+   ],
+   "offset": 0,
+   "gain": 0.06
+  }
+ ]
+}

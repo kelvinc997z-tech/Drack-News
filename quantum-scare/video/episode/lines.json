@@ -1,0 +1,87 @@
+[
+ {
+  "id": "L01",
+  "text": "Bitcoin fell to a two-year low this week, after a warning about the math that guards the internet.",
+  "say": "Bitcoin fell to a two-year low this week, after a warning about the math that guards the internet."
+ },
+ {
+  "id": "L02",
+  "text": "Then a statement from two AI labs helped it bounce.",
+  "say": "Then a statement from two A-I labs helped it bounce.",
+  "asr": "then a statement from two ai labs helped it bounce"
+ },
+ {
+  "id": "L02b",
+  "text": "Let us explain."
+ },
+ {
+  "id": "L03",
+  "text": "On December 2, the NSA said AI companies had reported discoveries that affect some of today's cryptography.",
+  "say": "On December second, the N-S-A said A-I companies had reported discoveries that affect some of today's cryptography.",
+  "asr": "on december 2 the nsa said ai companies had reported discoveries that affect some of today's cryptography"
+ },
+ {
+  "id": "L04",
+  "text": "It told national security systems to switch to post-quantum encryption now, but said there was no immediate, widespread threat."
+ },
+ {
+  "id": "L05",
+  "text": "Bitcoin signs transactions with elliptic curves, so traders sold."
+ },
+ {
+  "id": "L06",
+  "text": "Bitcoin fell below 50,000 dollars on Friday, for the first time since 2024.",
+  "say": "Bitcoin fell below fifty thousand dollars on Friday, for the first time since twenty twenty-four."
+ },
+ {
+  "id": "L07",
+  "text": "Holders locked in 9 billion dollars of losses in two days, a record.",
+  "say": "Holders locked in nine billion dollars of losses in two days, a record."
+ },
+ {
+  "id": "L08",
+  "text": "Four wallets untouched for about 17 years each moved 50 bitcoin to newer address formats.",
+  "say": "Four wallets untouched for about seventeen years each moved fifty bitcoin to newer address formats."
+ },
+ {
+  "id": "L09",
+  "text": "That proves no attack, but it added to the fear."
+ },
+ {
+  "id": "L10",
+  "text": "On Saturday, Anthropic and OpenAI said their researchers found the weaknesses while testing unreleased models."
+ },
+ {
+  "id": "L11",
+  "text": "They said the flaws do not affect NIST's post-quantum standards, and are not an immediate threat to the public.",
+  "say": "They said the flaws do not affect nist's post-quantum standards, and are not an immediate threat to the public.",
+  "asr": "they said the flaws do not affect nist's post-quantum standards and are not an immediate threat to the public"
+ },
+ {
+  "id": "L12",
+  "text": "They did not say which systems are affected."
+ },
+ {
+  "id": "L13",
+  "text": "Bitcoin climbed back above 45,000 dollars, still down 23 percent on the week.",
+  "say": "Bitcoin climbed back above forty-five thousand dollars, still down twenty-three percent on the week."
+ },
+ {
+  "id": "L14",
+  "text": "Crypto developers are moving faster: Ethereum's client teams backed dropping a planned feature to focus on post-quantum work."
+ },
+ {
+  "id": "L15",
+  "text": "Watch the Fed's rate decision on December 9, and any detail on which systems are affected.",
+  "say": "Watch the Fed's rate decision on December ninth, and any detail on which systems are affected."
+ },
+ {
+  "id": "L19",
+  "text": "The figures in this video are estimates, and this is not financial advice."
+ },
+ {
+  "id": "L20",
+  "text": "Follow DRACK News.",
+  "say": "Follow Drack News."
+ }
+]
