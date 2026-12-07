@@ -1,0 +1,117 @@
+1
+00:00:00,100 --> 00:00:02,220
+A Kaspa core developer has built a
+
+2
+00:00:02,240 --> 00:00:05,170
+vault to protect KAS from
+future quantum computers.
+
+3
+00:00:05,533 --> 00:00:08,783
+This week, Michael Sutton
+published the code, called KOC.
+
+4
+00:00:09,367 --> 00:00:10,297
+Let us explain.
+
+5
+00:00:10,633 --> 00:00:14,063
+Today, a standard Kaspa address
+contains its public key.
+
+6
+00:00:14,333 --> 00:00:18,583
+A powerful quantum computer could work
+out the private key and move the coins.
+
+7
+00:00:18,967 --> 00:00:22,317
+KOC signs each payment with
+one-time hash chains instead.
+
+8
+00:00:22,633 --> 00:00:26,483
+Each key signs once, and then the
+vault moves on to the next key.
+
+9
+00:00:26,733 --> 00:00:30,423
+The code says forging a payment
+would require breaking BLAKE3,
+
+10
+00:00:30,653 --> 00:00:32,263
+the hash function it uses.
+
+11
+00:00:32,667 --> 00:00:36,537
+The cost is size: each
+signature is 2,080 bytes.
+
+12
+00:00:36,967 --> 00:00:40,897
+The full input is still about a quarter
+the size of an older Lamport design.
+
+13
+00:00:41,233 --> 00:00:45,603
+Kaspa is built for fast payments, so
+size decides how many fit in a block.
+
+14
+00:00:45,867 --> 00:00:47,407
+In an otherwise empty block,
+
+15
+00:00:47,427 --> 00:00:50,657
+Sutton measured room for 26
+payments out of these vaults.
+
+16
+00:00:50,800 --> 00:00:55,010
+The vault runs on covenants, which let a
+coin set rules for how it is spent next.
+
+17
+00:00:55,300 --> 00:00:58,430
+Kaspa added them this year in
+a hard fork called Toccata.
+
+18
+00:00:58,733 --> 00:01:00,003
+Payments are moving too.
+
+19
+00:01:01,033 --> 00:01:06,703
+KasperoPay now accepts kUSDT, a
+bridged dollar token, in beta.
+
+20
+00:01:07,567 --> 00:01:09,637
+Shoppers can pay from four wallets.
+
+21
+00:01:09,867 --> 00:01:14,297
+KOC is experimental, opt-in,
+and has only run locally.
+
+22
+00:01:14,600 --> 00:01:16,390
+It still needs an independent audit.
+
+23
+00:01:16,667 --> 00:01:19,817
+Watch for that audit, and for
+wallets that support the vault.
+
+24
+00:01:20,100 --> 00:01:24,130
+The figures in this video are estimates,
+and this is not financial advice.
+
+25
+00:01:24,467 --> 00:01:25,517
+Follow DRACK News.
+

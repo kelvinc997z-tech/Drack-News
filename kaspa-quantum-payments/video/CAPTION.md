@@ -1,36 +1,40 @@
-# Instagram / TikTok caption: DRACK News #6
+# Instagram / TikTok caption: DRACK News #7
 
-## English (for drack_bitcoin_pqsb_en.mp4)
+## English (for drack_kaspa_koc_en.mp4)
 
-Can bitcoin be protected from quantum computers without changing Bitcoin's rules? A new method called PQSB says yes, at least for people who opt in.
+Kaspa is built for fast payments. So what happens when you make those payments quantum-safe?
 
-Espresso Systems published PQSB on December 4. It was proposed by a researcher known as "gets", and developed with Yale's Ben Fisch and NYU's Benedikt Bünz. Today a bitcoin spend is approved with an elliptic-curve signature. A powerful enough quantum computer could work out the private key from the public key and spend the coins. PQSB swaps that signature for one-time secrets that are checked with hashes, plus a puzzle tied to the recipient.
+This week Kaspa core developer Michael Sutton published KOC, the Kaspa One-Time Signature Chain. Today a standard Kaspa address contains its public key, and a powerful enough quantum computer could work out the private key from it. KOC signs each payment with one-time hash chains instead: each key signs once, then the vault moves on to the next key. The code says forging a payment would require breaking the BLAKE3 hash function.
 
-The faster version signed in about 17 seconds on an Apple M3 laptop, but its transactions are nonstandard and go straight to a mining pool. A SegWit version relays normally, with weaker forgery protection at the start. Seven test spends were mined on Bitcoin mainnet by six pools.
+The cost is size. Each signature is 2,080 bytes, though the full input is about a quarter the size of an older Lamport design. In an otherwise empty block, Sutton measured room for 26 payments out of these vaults. The vault relies on covenants, which Kaspa added this year in the Toccata hard fork.
 
-Holders would move coins to a new PQSB address. Each spend needs fresh secrets, and the code has not been audited. No post-quantum address type is active on Bitcoin yet; nine developers plan to draft proposals by the end of January 2027.
+Payments are moving too: KasperoPay now accepts kUSDT, a bridged dollar token, in beta, from four wallets.
 
-Based on reports from Phemex News, Blockonomi and Crypto Briefing, read on December 6, 2026. Not financial advice.
+KOC is experimental, opt-in, and has only run locally. It still needs an independent audit.
+
+Based on Michael Sutton's kaspa-ots-chain repository, KIP-17, Hokanews and Cryptonews, read on December 6, 2026. Not financial advice.
 
 Follow @drack.news for more explainers.
 
-#bitcoin #btc #quantum #quantumcomputing #postquantum #cryptography #pqsb #espresso #crypto #cryptonews #bitcoinnews #security #blockchain #explainer #drack
+#kaspa #kas #quantum #quantumcomputing #postquantum #cryptography #blockdag #covenants #crypto #cryptonews #payments #stablecoin #blockchain #explainer #drack
 
 ## Bahasa Indonesia (versi caption untuk video bahasa Inggris)
 
-Bisakah bitcoin dilindungi dari komputer kuantum tanpa mengubah aturan Bitcoin? Metode baru bernama PQSB bilang bisa, setidaknya untuk yang memilih ikut.
+Kaspa dibuat untuk pembayaran cepat. Lalu apa yang terjadi kalau pembayaran itu dibuat tahan komputer kuantum?
 
-Espresso Systems merilis PQSB pada 4 Desember. Metode ini diusulkan peneliti yang dikenal sebagai "gets", lalu dikembangkan bersama Ben Fisch dari Yale dan Benedikt Bünz dari NYU. Saat ini transaksi bitcoin disahkan dengan tanda tangan elliptic-curve. Komputer kuantum yang cukup kuat bisa menghitung private key dari public key lalu memindahkan koinnya. PQSB mengganti tanda tangan itu dengan rahasia sekali pakai yang dicek dengan hash, ditambah teka-teki yang terikat ke penerima.
+Minggu ini developer inti Kaspa, Michael Sutton, merilis KOC (Kaspa One-Time Signature Chain). Saat ini alamat Kaspa standar berisi public key-nya sendiri, dan komputer kuantum yang cukup kuat bisa menghitung private key dari situ. KOC menandatangani setiap pembayaran dengan rantai hash sekali pakai: setiap kunci hanya dipakai sekali, lalu vault pindah ke kunci berikutnya. Menurut kodenya, memalsukan pembayaran berarti harus membobol fungsi hash BLAKE3.
 
-Versi yang lebih cepat menandatangani dalam sekitar 17 detik di laptop Apple M3, tetapi transaksinya nonstandar dan harus dikirim langsung ke mining pool. Versi SegWit bisa diteruskan seperti biasa, dengan perlindungan pemalsuan yang lebih lemah di awal. Tujuh transaksi uji sudah ditambang di mainnet Bitcoin oleh enam pool.
+Harganya ada di ukuran. Setiap tanda tangan berukuran 2.080 byte, meski total input-nya sekitar seperempat dari desain Lamport yang lebih lama. Dalam satu blok yang selain itu kosong, Sutton mengukur ada ruang untuk 26 pembayaran dari vault ini. Vault ini memakai covenant, fitur yang ditambahkan Kaspa tahun ini lewat hard fork Toccata.
 
-Pemilik koin perlu memindahkan koin ke alamat PQSB baru. Setiap transaksi butuh rahasia baru, dan kodenya belum diaudit. Belum ada tipe alamat post-quantum yang aktif di Bitcoin; sembilan developer berencana menyusun proposal paling lambat akhir Januari 2027.
+Pembayaran juga bergerak: KasperoPay sekarang menerima kUSDT, token dolar hasil bridge, dalam versi beta, dari empat wallet.
 
-Berdasarkan laporan Phemex News, Blockonomi dan Crypto Briefing, dibaca 6 Desember 2026. Bukan saran keuangan.
+KOC masih eksperimental, opt-in, dan baru dijalankan secara lokal. Kodenya masih perlu audit independen.
+
+Berdasarkan repositori kaspa-ots-chain milik Michael Sutton, KIP-17, Hokanews dan Cryptonews, dibaca 6 Desember 2026. Bukan saran keuangan.
 
 Follow @drack.news untuk penjelasan berikutnya.
 
-#bitcoin #btc #kuantum #komputerkuantum #postquantum #kriptografi #pqsb #kripto #beritakripto #cryptoindonesia #keamanan #blockchain #edukasikripto #drack
+#kaspa #kas #kuantum #komputerkuantum #postquantum #kriptografi #blockdag #kripto #beritakripto #cryptoindonesia #pembayaran #stablecoin #blockchain #edukasikripto #drack
 
 ## Thumbnail
 
@@ -39,8 +43,8 @@ Follow @drack.news untuk penjelasan berikutnya.
 
 ## Notes
 
-- Before posting, read Espresso's paper or blog once and confirm the "gets" credit and the seven-spend count. The facts come from news outlets; the paper itself was not reachable from this session.
-- The Benedikt Bünz photo is CC0 (Wikimedia Commons). No freely licensed photo of Ben Fisch was found, so he is shown as a name card. If you have a photo you have rights to, it can be swapped in.
+- Michael Sutton is shown as a name card: no freely licensed photo was found. If you have a photo you have rights to, it can be swapped in.
+- The KasperoPay facts come from one news report (Cryptonews, December 2); check KasperoPay's own announcement before posting if you want a primary source.
 - Replace `@drack.news` with the real account handle.
-- Upload `out/drack_bitcoin_pqsb_en.srt` as captions if the app offers it.
+- Upload `out/drack_kaspa_koc_en.srt` as captions if the app offers it.
 - Copy checked with antislop-copywriting: no em dashes, no hype words, no price predictions, figures match episode/facts.md.

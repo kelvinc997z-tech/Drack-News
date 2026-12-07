@@ -10,7 +10,7 @@ import META from '../episode/meta.json';
 const BG = 'radial-gradient(ellipse 70% 55% at 50% 48%, #EFEFEF 0%, #E6E6E4 55%, #D0D0CD 100%)';
 // one hero object per cover; add a case when a new model should be available as a cover
 const HERO: Record<string, React.ReactNode> = {
-  kvault: <group position={[0, -.1, 0]} rotation={[0, -.45, 0]}><RoundSafe size={.5} glow={1} progress={.75} spin={.6}><group position={[0, .05, .3]} rotation={[0, .45, 0]}><KasCoin size={.42} glow={1} progress={.02} /></group></RoundSafe></group>,
+  kvault: <group position={[0, -.1, 0]} rotation={[0, -.35, 0]}><RoundSafe size={.36} glow={1} progress={0} spin={.6} /><group position={[0, 1.02, .05]} rotation={[0, .25, 0]}><KasCoin size={.3} glow={1} progress={0} /></group></group>,
 };
 // "quantum *scare*" -> quantum + italic scare
 const rich = (s: string) => s.split(/(\*[^*]+\*)/).map((p, i) => p.startsWith('*')

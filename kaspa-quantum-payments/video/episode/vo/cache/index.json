@@ -168,7 +168,7 @@
   "say": "The vault runs on covenants, which let a coin set rules for how it is spent next."
  },
  "L13": {
-  "key": "6d6d696b11ec067f",
+  "key": "571b36ce4c3122c2",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
   "model": "eleven_multilingual_v2",
   "settings": {
@@ -177,10 +177,10 @@
    "style": 0.1,
    "use_speaker_boost": true
   },
-  "say": "It is opt-in: holders must move coins to a new P-Q-S-B address."
+  "say": "Kaspa added them this year in a hard fork called Toccata."
  },
  "L14": {
-  "key": "05d7eb84165afeb7",
+  "key": "21acdd2b87631c0d",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
   "model": "eleven_multilingual_v2",
   "settings": {
@@ -189,10 +189,10 @@
    "style": 0.1,
    "use_speaker_boost": true
   },
-  "say": "Each spend needs fresh secrets, and the code has not been audited."
+  "say": "Payments are moving too. Kaspero-Pay now accepts K-U-S-D-T, a bridged dollar token, in beta."
  },
  "L15": {
-  "key": "82810fa2e577edea",
+  "key": "691ccc43b9663e14",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
   "model": "eleven_multilingual_v2",
   "settings": {
@@ -201,10 +201,10 @@
    "style": 0.1,
    "use_speaker_boost": true
   },
-  "say": "One developer asked whether it protects payments before confirmation."
+  "say": "Shoppers can pay from four wallets."
  },
  "L16": {
-  "key": "1d7bd134a5ff64d0",
+  "key": "94766d92d45fe100",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
   "model": "eleven_multilingual_v2",
   "settings": {
@@ -213,10 +213,10 @@
    "style": 0.1,
    "use_speaker_boost": true
   },
-  "say": "No post-quantum address type is active on Bitcoin yet."
+  "say": "K-O-C is experimental, opt-in, and has only run locally."
  },
  "L17": {
-  "key": "4c389bf529617f5a",
+  "key": "68e323c553639e0a",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
   "model": "eleven_multilingual_v2",
   "settings": {
@@ -225,10 +225,10 @@
    "style": 0.1,
    "use_speaker_boost": true
   },
-  "say": "Nine developers plan to draft proposals by the end of January twenty twenty-seven."
+  "say": "It still needs an independent audit."
  },
  "L18": {
-  "key": "67782108a4de2d8d",
+  "key": "19c8a68dd4f2ad19",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
   "model": "eleven_multilingual_v2",
   "settings": {
@@ -237,7 +237,7 @@
    "style": 0.1,
    "use_speaker_boost": true
   },
-  "say": "Watch for an independent audit and those proposals."
+  "say": "Watch for that audit, and for wallets that support the vault."
  },
  "L19": {
   "key": "9d97e6b3b8ba353a",
