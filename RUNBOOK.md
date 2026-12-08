@@ -60,8 +60,8 @@ Mon preview of the week | Tue explainer of the biggest story | Wed "Crypto 101" 
 Fri market recap | Sat one-project spotlight | Sun one number of the week. Big news on a day overrides the rhythm.
 
 ## Growth levers that are allowed
-Hook in the first 2 seconds; one idea per video; same time every day (test 12:00 and 19:00 WIB in week 1); cross-post the
-same video to TikTok and YouTube Shorts (the owner posts those unless given access); reply to every comment; useful comments on
+Hook in the first 2 seconds; one idea per video; same time every day (test 12:00 and 19:00 WIB in week 1); Focus: Instagram only for now (no TikTok or Shorts).
+reply to every comment; useful comments on
 larger crypto accounts; save-worthy "Crypto 101" posts; weekly review: drop the weakest format, repeat the strongest.
 
 ## SEO (Instagram search and web discoverability), checked daily at 18:17 WIB
