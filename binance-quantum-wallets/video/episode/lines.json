@@ -1,0 +1,50 @@
+[
+ {
+  "id": "L01",
+  "text": "Binance moved about 15 billion dollars of bitcoin to new wallets this weekend.",
+  "say": "Binance moved about fifteen billion dollars of bitcoin to new wallets this weekend."
+ },
+ {
+  "id": "L02b",
+  "text": "Let us explain."
+ },
+ {
+  "id": "L02",
+  "text": "Older address formats expose a wallet's public key, which a powerful quantum computer could one day use to find the private key.",
+  "say": "Older address formats expose a wallet's public key, which a powerful quantum computer could one day use to find the private key."
+ },
+ {
+  "id": "L03",
+  "text": "Binance moved about 340,000 bitcoin into eight new addresses whose keys have never been exposed.",
+  "say": "Binance moved about three hundred forty thousand bitcoin into eight new addresses whose keys have never been exposed."
+ },
+ {
+  "id": "L04",
+  "text": "It calls these planned internal transfers, not sales, and says customers need do nothing.",
+  "say": "It calls these planned internal transfers, not sales, and says customers need do nothing."
+ },
+ {
+  "id": "L05",
+  "text": "But spending from a new address exposes its key again, and full protection needs changes to Bitcoin itself.",
+  "say": "But spending from a new address exposes its key again, and full protection needs changes to Bitcoin itself."
+ },
+ {
+  "id": "L06",
+  "text": "Galaxy Research counts under 7 million bitcoin with exposed keys, still about a third of supply.",
+  "say": "Galaxy Research counts under seven million bitcoin with exposed keys, still about a third of supply."
+ },
+ {
+  "id": "L07",
+  "text": "Nine Bitcoin Core developers promised draft post-quantum proposals by the end of January.",
+  "say": "Nine Bitcoin Core developers promised draft post-quantum proposals by the end of January."
+ },
+ {
+  "id": "L19",
+  "text": "The figures in this video are estimates, and this is not financial advice."
+ },
+ {
+  "id": "L20",
+  "text": "Follow DRACK News.",
+  "say": "Follow Drack News."
+ }
+]

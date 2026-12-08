@@ -1,0 +1,57 @@
+{
+ "title": "Why Binance moved 15 billion dollars of bitcoin",
+ "series": "DRACK News daily #9, English",
+ "language": "en",
+ "composition": "DrackExplainer",
+ "fps": 30,
+ "output": {
+  "video": "out/drack_binance_wallets_en.mp4",
+  "srt": "out/drack_binance_wallets_en.srt",
+  "audio": "audio/episode_mix.flac",
+  "cover": "out/cover.png"
+ },
+ "cta": "Follow DRACK News.",
+ "disclaimer": "Figures are estimates. Not financial advice.",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.2,
+  "endHold": 1.6
+ },
+ "keywordProperNames": [
+  "Binance",
+  "Bitcoin",
+  "Galaxy",
+  "Research",
+  "Core",
+  "January",
+  "DRACK"
+ ],
+ "voice": {
+  "provider": "elevenlabs",
+  "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+  "voiceName": "Liam",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "seed": 20261208,
+  "cache": "episode/vo/cache"
+ },
+ "asr": {
+  "model": "small",
+  "prompt": "Crypto news: Binance, Bitcoin, bitcoin wallets, public key, private key, quantum computer, Galaxy Research, Bitcoin Core developers, post-quantum, DRACK News."
+ },
+ "cover": {
+  "kicker": "DRACK NEWS · DAILY",
+  "headline": [
+   "Why Binance moved",
+   "*$15 billion* of bitcoin"
+  ],
+  "headlineSize": 88,
+  "pill": "Dec 8, 2026",
+  "model": "frost"
+ }
+}
