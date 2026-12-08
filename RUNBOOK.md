@@ -5,8 +5,10 @@ possible toward 20,000 followers. The target is the owner's; nobody can guarante
 control (30 videos, retention, follower growth per week) and reported honestly every day.
 
 ## Settings (the owner can change these)
-- `auto_post`: **false**. With false, every day's draft is sent to the owner and posted only after they reply "posting".
-  Set to true only when the owner says so; then post after the checks pass and report the link.
+- `auto_post`: **true** (owner enabled it on 2026-12-08). After every check passes (numbers sourced, loudness, safe area, sheets
+  reviewed, no em dash, caption lint), publish without waiting, then send the video, caption, link and daily report to the owner.
+  If any check fails or a fact has only one weak source, do NOT post: send the draft and the reason instead. Never post on a hack
+  or breaking story that fails the go/no-go checklist. The owner can say "auto-post mati" to switch it back to false.
 - Language: videos and captions in English; replies to the owner in Indonesian.
 - Length: 35 to 55 seconds (the 90 s explainer is for a big story only).
 
