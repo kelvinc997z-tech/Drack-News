@@ -1,0 +1,19 @@
+DRACK News daily #9, English: "Why Binance moved 15 billion dollars of bitcoin"
+
+Template   built from templates/drack-explainer via episodes 6 to 8 (look, 2D kit, studio, materials and tools unchanged); new
+           episode/ (script, facts, shots, SFX) and all-new 3D assets (below).
+Script     written in-session under antislop DURING mode, read on 2026-12-08: Decrypt (Binance and Galaxy Research report),
+           with a second Decrypt article read for context only. Sources and claim table in episode/facts.md.
+Voice      ElevenLabs premade voice "Liam" (TX3LPaxmHKxFdv7VOQHJ), model eleven_multilingual_v2 (first cut). To be redone on the
+           owner's paid account; use follows ElevenLabs' terms for that plan. Takes are cached in episode/vo/cache/.
+Music      a quiet synthesised pad, made in code (tools/mix.py). No samples, no third-party music.
+SFX        synthesised in code (tools/mix.py) in the first cut. No recordings, no SFX libraries.
+3D         9 new models made for this episode from three.js primitives, in src/three/models/ep9/: BtcMedal, FrostBox, Conveyor,
+           EnvelopeSeal, QuantumChip, DockBay, WallPatch, PieDisc, DeskCalendar. None of the template's or earlier episodes'
+           models appear in the film. three.js (MIT) via @react-three/fiber (MIT) and @remotion/three; helvetiker font (three.js
+           examples) for the B and the calendar label; reflections from three's procedural RoomEnvironment.
+Logo       the Bitcoin "B" (public domain) on BtcMedal. No company logos: Binance, Galaxy Research and Bitcoin Core are named in type only.
+People     none shown.
+Fonts      Montserrat and Playfair Display Italic (SIL Open Font License), local woff2 files.
+Footage    none. No stock or third-party footage or images.
+Render     Remotion 4.0.548; ffmpeg 7 static build (GPLv3) used as a tool only.
