@@ -72,3 +72,15 @@ Instagram has no rank tracker for us, so this checks the inputs we control and w
 - Each day: WebSearch today's trending crypto terms, compare with the last 3 captions, write findings to `growth/seo-log.md`, report in Indonesian what changes tomorrow.
 - Web side: the media repo README links the Instagram account; keep video file names keyword-based.
 - Measure by follower and like trend in `growth/daily-log.csv` (reach needs the insights permission).
+
+## Playbook merged from the three marketing agents (details in growth/agent-*.md)
+Honest range for day 30 (agents agree): 15 to 60 pessimistic, 80 to 400 base (likely 150 to 250), 600 to 2,500 optimistic. 20k is a stretch ceiling, not a forecast.
+- **Caption template** (under 700 chars; first 125 carry the keyword): 1 keyword sentence | 2 key fact + source name | 3 one CTA (save, share, vote or follow, one per Reel) | 4 a specific question | 5 Sources (names only) | 6 Not financial advice, plus the Anthropic disclosure if relevant | 7 three to five hashtags (1 broad, 1 or 2 topical, 1 format).
+- **Same keyword in three places**: spoken line, on-screen text in the first 2 s, caption line 1; add alt text.
+- **Series identity**: every Reel ends with the same follow line ("Follow for one crypto story a day"). Use the hook bank in `agent-content-creator.md`; max 8 words per on-screen card.
+- **Tests (one variable at a time, at least 3 posts per arm)**: week 1 series tag, stakes hook vs headline hook, 12:00 vs 19:00 WIB; week 2 Crypto 101 vs news, question ending; week 3 breaking speed; week 4 double down on the winner. Decide on 3-post medians; engagement proxy = likes + 3 x comments at 24 h.
+- **Breaking news go/no-go** (all yes): two independent sources; one idea and one number in facts.md; bigger than a price move; no unverified accusations. Max 1 breaking post per day and 3 per week. Accuracy beats speed.
+- **Evergreen buffer**: pre-build the Wednesday Crypto 101 videos and 2 spare evergreen videos in the first 10 days (all-new 3D assets are the bottleneck).
+- **Manual community work (the owner or a reply draft I prepare, never automated)**: 5 to 10 useful comments a day on mid-size crypto education accounts; reply to every comment within 2 hours; Collab offers to 15 to 20 small creators by polite one-time DM, owner approves each.
+- **Never**: follow-gated giveaways, follow trains, mass DMs, paid shoutout farms.
+- **Weekly review (Sunday)**: double down at 1.5x or more over 3+ posts, keep testing at 0.8x to 1.5x, drop below 0.6x two weeks running; a Reel at 5x median likes gets a follow-up within 48 h. If day 14 followers are under 60, change format, not volume.
