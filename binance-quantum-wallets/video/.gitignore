@@ -13,3 +13,4 @@ out/*
 !out/cover.png
 !out/cover_grid_3x4.png
 !out/model_gallery.mp4
+episode/build/sfx/

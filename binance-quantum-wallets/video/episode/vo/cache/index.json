@@ -1,8 +1,8 @@
 {
  "L01": {
-  "key": "aa97edc7472c6c95",
+  "key": "0f5fb6d7d840bd7c",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
-  "model": "eleven_multilingual_v2",
+  "model": "eleven_v4",
   "settings": {
    "stability": 0.5,
    "similarity_boost": 0.75,
@@ -12,9 +12,9 @@
   "say": "Binance moved about fifteen billion dollars of bitcoin to new wallets this weekend."
  },
  "L02": {
-  "key": "67b6d8c8ded3a2b2",
+  "key": "2f7e5f0227d1987a",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
-  "model": "eleven_multilingual_v2",
+  "model": "eleven_v4",
   "settings": {
    "stability": 0.5,
    "similarity_boost": 0.75,
@@ -24,9 +24,9 @@
   "say": "Older address formats expose a wallet's public key, which a powerful quantum computer could one day use to find the private key."
  },
  "L02b": {
-  "key": "373f7cf8b3392b4c",
+  "key": "bb06f3a9e92a6a43",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
-  "model": "eleven_multilingual_v2",
+  "model": "eleven_v4",
   "settings": {
    "stability": 0.5,
    "similarity_boost": 0.75,
@@ -36,9 +36,9 @@
   "say": "Let us explain."
  },
  "L03": {
-  "key": "f7d1a73232ec1468",
+  "key": "5113ed89bac33a96",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
-  "model": "eleven_multilingual_v2",
+  "model": "eleven_v4",
   "settings": {
    "stability": 0.5,
    "similarity_boost": 0.75,
@@ -60,9 +60,9 @@
   "say": "Yale's Ben Fisch and N-Y-U's Benedikt Bünz helped develop it."
  },
  "L04": {
-  "key": "ecf1a98f420360da",
+  "key": "6ce079f983f22019",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
-  "model": "eleven_multilingual_v2",
+  "model": "eleven_v4",
   "settings": {
    "stability": 0.5,
    "similarity_boost": 0.75,
@@ -72,9 +72,9 @@
   "say": "It calls these planned internal transfers, not sales, and says customers need do nothing."
  },
  "L05": {
-  "key": "0810a766cddeb924",
+  "key": "1cc84a7aa8742c99",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
-  "model": "eleven_multilingual_v2",
+  "model": "eleven_v4",
   "settings": {
    "stability": 0.5,
    "similarity_boost": 0.75,
@@ -84,9 +84,9 @@
   "say": "But spending from a new address exposes its key again, and full protection needs changes to Bitcoin itself."
  },
  "L06": {
-  "key": "ba8db1ca68509e32",
+  "key": "da99877dd84dfe60",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
-  "model": "eleven_multilingual_v2",
+  "model": "eleven_v4",
   "settings": {
    "stability": 0.5,
    "similarity_boost": 0.75,
@@ -96,9 +96,9 @@
   "say": "Galaxy Research counts under seven million bitcoin with exposed keys, still about a third of supply."
  },
  "L07": {
-  "key": "15be31ae4c0eb340",
+  "key": "6025e7bcd3df44cb",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
-  "model": "eleven_multilingual_v2",
+  "model": "eleven_v4",
   "settings": {
    "stability": 0.5,
    "similarity_boost": 0.75,
@@ -240,9 +240,9 @@
   "say": "Watch for that audit, and for wallets that support the vault."
  },
  "L19": {
-  "key": "9d97e6b3b8ba353a",
+  "key": "439b1ddbc9a20d1d",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
-  "model": "eleven_multilingual_v2",
+  "model": "eleven_v4",
   "settings": {
    "stability": 0.5,
    "similarity_boost": 0.75,
@@ -252,9 +252,9 @@
   "say": "The figures in this video are estimates, and this is not financial advice."
  },
  "L20": {
-  "key": "b27afdd2359b3d2a",
+  "key": "c29083cabd8fb4e9",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
-  "model": "eleven_multilingual_v2",
+  "model": "eleven_v4",
   "settings": {
    "stability": 0.5,
    "similarity_boost": 0.75,

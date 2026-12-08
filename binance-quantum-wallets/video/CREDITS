@@ -4,10 +4,11 @@ Template   built from templates/drack-explainer via episodes 6 to 8 (look, 2D ki
            episode/ (script, facts, shots, SFX) and all-new 3D assets (below).
 Script     written in-session under antislop DURING mode, read on 2026-12-08: Decrypt (Binance and Galaxy Research report),
            with a second Decrypt article read for context only. Sources and claim table in episode/facts.md.
-Voice      ElevenLabs premade voice "Liam" (TX3LPaxmHKxFdv7VOQHJ), model eleven_multilingual_v2 (first cut). To be redone on the
-           owner's paid account; use follows ElevenLabs' terms for that plan. Takes are cached in episode/vo/cache/.
+Voice      ElevenLabs premade voice "Liam" (TX3LPaxmHKxFdv7VOQHJ), model eleven_v4, via the ElevenLabs API on the owner's paid
+           account (Starter); use follows ElevenLabs' terms for that plan. Takes are cached in episode/vo/cache/.
 Music      a quiet synthesised pad, made in code (tools/mix.py). No samples, no third-party music.
-SFX        synthesised in code (tools/mix.py) in the first cut. No recordings, no SFX libraries.
+SFX        ElevenLabs Sound Effects (episode/sfx_lib, made once by tools/sfx_gen.py on the owner's paid account, used under
+           ElevenLabs' terms for that plan), mixed in tools/mix.py; synthesised fallbacks stay in the mixer.
 3D         9 new models made for this episode from three.js primitives, in src/three/models/ep9/: BtcMedal, FrostBox, Conveyor,
            EnvelopeSeal, QuantumChip, DockBay, WallPatch, PieDisc, DeskCalendar. None of the template's or earlier episodes'
            models appear in the film. three.js (MIT) via @react-three/fiber (MIT) and @remotion/three; helvetiker font (three.js

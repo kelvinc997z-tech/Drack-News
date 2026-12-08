@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Episode mix. Everything except the voice is synthesised here (numpy + scipy, no samples, no music files).
+"""Episode mix. The music pad is synthesised here (numpy + scipy). Sound effects play the ElevenLabs Sound Effects files in
+episode/sfx_lib (made once by tools/sfx_gen.py) and fall back to a synthesised version of the same name when a file is missing.
 
 Reads episode/build/timeline.json (line and word times), episode/build/wav/<id>.wav, episode/shots.tsx (cut times) and
 episode/sfx.json (sound events on words); writes out/mix.wav (48 kHz stereo, unmastered).
@@ -153,8 +154,32 @@ def cut_times():
     for sid, l, w, off in re.findall(r"\{ id: '(S\w+)', at: cut\('(\w+)'(?:, '([^']+)')?\)(?: - ([\d.]+))?", src):
         out.append((W(l, w) - .1 if w else SC[l]['A']) - float(off or 0))
     return out
-for c in cut_times()[1:]: add(whoosh(.45), c - .22, .05, pan=rng.uniform(-.3, .3))
 SOUNDS = dict(tick=tick, flip_tile=flip_tile, clack=clack, thump=thump, chime=chime, click=click, shimmer=shimmer, hum=hum)
+
+# Library effects: decode each mp3 once (ffmpeg), normalise to a peak of .8, cycle through the variants of a name so repeats differ.
+import glob, subprocess
+LIBDIR = os.path.join(EP, 'sfx_lib'); LIBWAV = os.path.join(EP, 'build', 'sfx'); os.makedirs(LIBWAV, exist_ok=True)
+def lib_variants(name):
+    out = []
+    for f in sorted(glob.glob(os.path.join(LIBDIR, name + '.mp3')) + glob.glob(os.path.join(LIBDIR, name + '_[0-9].mp3'))):
+        w = os.path.join(LIBWAV, os.path.basename(f)[:-4] + '.wav')
+        if not os.path.exists(w) or os.path.getmtime(w) < os.path.getmtime(f):
+            subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', f, '-ar', str(SR), '-ac', '1', '-c:a', 'pcm_s16le', w], check=True)
+        x = read_wav(w); out.append(x / (np.abs(x).max() + 1e-9) * .8)
+    return out
+_count = {}
+def lib_sound(name, synth):
+    v = lib_variants(name)
+    if not v: return synth
+    def play(*args):
+        k = _count.get(name, 0); _count[name] = k + 1; x = v[k % len(v)].copy()
+        if name in ('shimmer', 'hum') and args:                     # args[0] is a length in seconds: trim with a short fade
+            n = min(len(x), int(args[0] * SR)); x = x[:n]; m = min(n, int(.15 * SR)); x[n - m:] *= np.linspace(1, 0, m)
+        return x
+    return play
+SOUNDS = {k: lib_sound(k, fn) for k, fn in SOUNDS.items()}
+_whoosh = lib_sound('whoosh', None)
+for c in cut_times()[1:]: add(_whoosh(.45) if _whoosh else whoosh(.45), c - .22, .05, pan=rng.uniform(-.3, .3))
 for e in json.load(open(os.path.join(EP, 'sfx.json')))['events']:
     t0 = W(*e['at']) + e.get('offset', 0)
     for r in range(e.get('repeat', 1)):

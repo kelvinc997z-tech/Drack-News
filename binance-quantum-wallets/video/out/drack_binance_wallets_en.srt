@@ -1,76 +1,76 @@
 1
-00:00:00,100 --> 00:00:04,910
+00:00:00,100 --> 00:00:05,090
 Binance moved about 15 billion dollars
 of bitcoin to new wallets this weekend.
 
 2
-00:00:05,233 --> 00:00:06,163
+00:00:05,433 --> 00:00:06,403
 Let us explain.
 
 3
-00:00:06,500 --> 00:00:09,570
+00:00:06,767 --> 00:00:10,157
 Older address formats expose
 a wallet's public key,
 
 4
-00:00:09,680 --> 00:00:13,470
+00:00:10,287 --> 00:00:14,857
 which a powerful quantum computer could
 one day use to find the private key.
 
 5
-00:00:13,733 --> 00:00:17,113
+00:00:15,567 --> 00:00:19,427
 Binance moved about
 340,000 bitcoin into eight
 
 6
-00:00:17,133 --> 00:00:19,923
+00:00:19,447 --> 00:00:22,277
 new addresses whose keys
 have never been exposed.
 
 7
-00:00:20,300 --> 00:00:23,090
+00:00:22,733 --> 00:00:26,303
 It calls these planned
 internal transfers, not sales,
 
 8
-00:00:23,240 --> 00:00:25,370
+00:00:26,533 --> 00:00:28,603
 and says customers need do nothing.
 
 9
-00:00:25,667 --> 00:00:28,597
+00:00:29,300 --> 00:00:32,870
 But spending from a new
 address exposes its key again,
 
 10
-00:00:28,807 --> 00:00:31,777
+00:00:33,100 --> 00:00:36,130
 and full protection needs
 changes to Bitcoin itself.
 
 11
-00:00:32,100 --> 00:00:36,010
+00:00:36,533 --> 00:00:40,903
 Galaxy Research counts under 7
 million bitcoin with exposed keys,
 
 12
-00:00:36,240 --> 00:00:37,790
+00:00:41,153 --> 00:00:43,083
 still about a third of supply.
 
 13
-00:00:38,833 --> 00:00:41,413
+00:00:43,467 --> 00:00:46,147
 Nine Bitcoin Core
 developers promised draft
 
 14
-00:00:41,433 --> 00:00:43,823
+00:00:46,167 --> 00:00:48,957
 post-quantum proposals
 by the end of January.
 
 15
-00:00:44,233 --> 00:00:48,263
+00:00:49,333 --> 00:00:53,363
 The figures in this video are estimates,
 and this is not financial advice.
 
 16
-00:00:48,600 --> 00:00:49,650
+00:00:53,967 --> 00:00:55,277
 Follow DRACK News.
 

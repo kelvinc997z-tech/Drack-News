@@ -30,7 +30,7 @@
   "provider": "elevenlabs",
   "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
   "voiceName": "Liam",
-  "model": "eleven_multilingual_v2",
+  "model": "eleven_v4",
   "settings": {
    "stability": 0.5,
    "similarity_boost": 0.75,
