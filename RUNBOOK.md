@@ -63,3 +63,12 @@ Fri market recap | Sat one-project spotlight | Sun one number of the week. Big n
 Hook in the first 2 seconds; one idea per video; same time every day (test 12:00 and 19:00 WIB in week 1); cross-post the
 same video to TikTok and YouTube Shorts (the owner posts those unless given access); reply to every comment; useful comments on
 larger crypto accounts; save-worthy "Crypto 101" posts; weekly review: drop the weakest format, repeat the strongest.
+
+## SEO (Instagram search and web discoverability), checked daily at 18:17 WIB
+Instagram has no rank tracker for us, so this checks the inputs we control and what is trending.
+- Name field and bio carry the searchable keywords (crypto news, bitcoin, explained). Propose changes to the owner; never edit the bio unasked.
+- Caption: the first line has the main keyword in plain words (people search it); 3 to 5 relevant hashtags only, no spam blocks; add the keyword as on-screen text and in the spoken line.
+- Cover text and alt text use the same keyword as the caption. Keep the handle `@drack.news` consistent everywhere.
+- Each day: WebSearch today's trending crypto terms, compare with the last 3 captions, write findings to `growth/seo-log.md`, report in Indonesian what changes tomorrow.
+- Web side: the media repo README links the Instagram account; keep video file names keyword-based.
+- Measure by follower and like trend in `growth/daily-log.csv` (reach needs the insights permission).
