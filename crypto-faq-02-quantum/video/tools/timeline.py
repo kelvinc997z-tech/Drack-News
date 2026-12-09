@@ -74,5 +74,6 @@ for i in range(len(cues) - 1):                       # no overlaps
     if cues[i][1] > cues[i + 1][0] - .02: cues[i] = (cues[i][0], cues[i + 1][0] - .02, cues[i][2])
 srt = path(META['output']['srt']); os.makedirs(os.path.dirname(srt), exist_ok=True)
 with open(srt, 'w', encoding='utf-8') as f:
-    for n, (a, b, s) in enumerate(cues, 1): f.write(f'{n}\n{ts(a)} --> {ts(b)}\n{wrap(s)}\n\n')
+    entries = [f'{n}\n{ts(a)} --> {ts(b)}\n{wrap(text)}' for n, (a, b, text) in enumerate(cues, 1)]
+    f.write('\n\n'.join(entries) + '\n')
 print('total', round(t, 2), 's,', len(scenes), 'scenes,', len(cues), 'cues')
