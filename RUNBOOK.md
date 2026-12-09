@@ -14,7 +14,7 @@ Kampanye aktif dijadwalkan 10 Desember 2026 sampai 8 Januari 2027 WIB. Handoff p
 
 ## Produksi sebelum slot tayang
 
-Job produksi harian mulai pukul 04.45 WIB pada 11 Desember. Produser menyiapkan naskah, caption, dan sumber episode, lalu menjalankan workflow `DRACK Episode Render` dengan nama folder episode. Gunakan `narration` untuk narasi Liam baru setelah cek saldo paket, atau `cached` untuk take yang tersedia. `preview` memeriksa pemasangan, tipe dan perkiraan kredit. `smoke` juga mencoba render beberapa frame dari cache. Tinjau hasil melalui artifact, lalu siapkan hosting dan manifest untuk publisher pukul 07.45 WIB.
+Job produksi harian mulai pukul 04.45 WIB pada 11 Desember. Setelah episode Fed, episode rutin ditargetkan tepat 60 detik dengan `target_duration_seconds: 60` pada metadata episode. Siapkan cover 9:16 dan crop grid 3:4. Produser menyiapkan naskah, caption, dan sumber episode, lalu menjalankan workflow `DRACK Episode Render` dengan nama folder episode. Gunakan `narration` untuk narasi Liam baru setelah cek saldo paket, atau `cached` untuk take yang tersedia. `preview` memeriksa pemasangan, tipe dan perkiraan kredit. `smoke` juga mencoba render beberapa frame dari cache. Tinjau hasil melalui artifact, lalu siapkan hosting dan manifest untuk publisher pukul 07.45 WIB.
 
 ## Kredensial dan uji baca
 

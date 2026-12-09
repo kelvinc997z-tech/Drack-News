@@ -82,6 +82,8 @@ jobs:
             python3 tools/asr.py
           fi
           python3 tools/timeline.py
+          python3 "$GITHUB_WORKSPACE/social/render_timing.py"
+          python3 tools/timeline.py
           python3 tools/mix.py
           mkdir -p public/audio
           sh tools/master_audio.sh out/mix.wav public/audio/episode_mix.flac
@@ -94,15 +96,25 @@ jobs:
           ./node_modules/.bin/remotion render DrackExplainer out/reel.mp4 --concurrency=4 --log=warn
           node tools/cover.js out/reel-cover.png
           ffmpeg -v error -y -i out/reel-cover.png -q:v 2 out/reel-cover.jpg
+          ffmpeg -v error -y -i out/reel-cover.png -vf crop=1080:1440:0:240 -q:v 2 out/reel-cover-grid.jpg
           python3 tools/checks.py all --video out/reel.mp4
           python3 - <<'PY'
           import json
           import subprocess
-          result = subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration',
+          from pathlib import Path
+          result = subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'v:0',
+                                            '-show_entries', 'stream=width,height,r_frame_rate,nb_frames:format=duration',
                                             '-of', 'json', 'out/reel.mp4'])
-          duration = float(json.loads(result)['format']['duration'])
-          if not 35 <= duration <= 55:
-              raise SystemExit('Reel perlu durasi 35–55 detik')
+          info = json.loads(result)
+          video = info['streams'][0]
+          if (video['width'], video['height'], video['r_frame_rate']) != (1080, 1920, '30/1'):
+              raise SystemExit('Reel perlu format 1080×1920 pada 30 fps')
+          meta = json.loads(Path('episode/meta.json').read_text())
+          if meta.get('target_duration_seconds') == 60:
+              if int(video['nb_frames']) != 1800:
+                  raise SystemExit('Reel 60 detik perlu tepat 1.800 frame')
+          elif not 35 <= float(info['format']['duration']) <= 55:
+              raise SystemExit('Reel sebelumnya perlu durasi 35–55 detik')
           PY
       - uses: actions/upload-artifact@v4
         if: always() && steps.validate.conclusion == 'success' && (inputs.mode == 'cached' || inputs.mode == 'narration')
@@ -111,6 +123,7 @@ jobs:
           path: |
             ${{ inputs.episode }}/video/out/reel.mp4
             ${{ inputs.episode }}/video/out/reel-cover.jpg
+            ${{ inputs.episode }}/video/out/reel-cover-grid.jpg
             ${{ inputs.episode }}/video/out/sheet_*.jpg
             ${{ inputs.episode }}/video/out/*.srt
             ${{ inputs.episode }}/video/CAPTION.md
