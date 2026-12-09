@@ -1,0 +1,58 @@
+{
+ "title": "Crypto Fact 1: the bitcoin pizza",
+ "series": "DRACK News Crypto Fact #1, English",
+ "language": "en",
+ "composition": "DrackExplainer",
+ "fps": 30,
+ "output": {
+  "video": "out/drack_cryptofact01_pizza_en.mp4",
+  "srt": "out/drack_cryptofact01_pizza_en.srt",
+  "audio": "audio/episode_mix.flac",
+  "cover": "out/cover.png"
+ },
+ "cta": "Follow DRACK News for one crypto story a day.",
+ "disclaimer": "Not financial advice.",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.2,
+  "endHold": 1.6
+ },
+ "keywordProperNames": [
+  "Bitcoin",
+  "Pizza",
+  "Day",
+  "Florida",
+  "May",
+  "Crypto",
+  "Fact",
+  "DRACK"
+ ],
+ "voice": {
+  "provider": "elevenlabs",
+  "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+  "voiceName": "Liam",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "seed": 20261210,
+  "cache": "episode/vo/cache"
+ },
+ "asr": {
+  "model": "small",
+  "prompt": "Crypto Fact: Bitcoin Pizza Day, May 22 2010, a programmer in Florida, 10,000 bitcoin, two pizzas, 41 dollars, DRACK News."
+ },
+ "cover": {
+  "kicker": "DRACK NEWS · CRYPTO FACT #1",
+  "headline": [
+   "10,000 bitcoin",
+   "for *two pizzas*"
+  ],
+  "headlineSize": 96,
+  "pill": "May 22, 2010",
+  "model": "pizza"
+ }
+}

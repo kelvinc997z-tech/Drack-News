@@ -1,0 +1,89 @@
+{
+ "_doc": "Sound events on the voice's words, applied in this order after a soft whoosh on every cut (order matters: the noise generator is seeded, so reordering changes the noise). Each event: sound (tick, flip_tile, clack, thump, chime, click, shimmer, hum), at [line, word, n?], offset s, gain, pan (number or [lo, hi] for random), args (sound parameters; an object {until: [line, word], plus} means 'seconds from this event until that word + plus'), repeat with step s, panStep and argsStep per repeat.",
+ "events": [
+  {
+   "sound": "chime",
+   "at": [
+    "L01",
+    "fact"
+   ],
+   "offset": 0,
+   "gain": 0.05
+  },
+  {
+   "sound": "thump",
+   "at": [
+    "L01",
+    "pizzas"
+   ],
+   "offset": -0.2,
+   "gain": 0.1
+  },
+  {
+   "sound": "click",
+   "at": [
+    "L02",
+    "may"
+   ],
+   "offset": 0,
+   "gain": 0.07
+  },
+  {
+   "sound": "tick",
+   "at": [
+    "L02",
+    "10,000"
+   ],
+   "offset": 0,
+   "gain": 0.06,
+   "repeat": 7,
+   "step": 0.12,
+   "pan": [
+    -0.3,
+    0.3
+   ]
+  },
+  {
+   "sound": "clack",
+   "at": [
+    "L03",
+    "41"
+   ],
+   "offset": 0,
+   "gain": 0.1,
+   "args": [
+    1300
+   ]
+  },
+  {
+   "sound": "shimmer",
+   "at": [
+    "L04",
+    "pizza"
+   ],
+   "offset": 0,
+   "gain": 0.05,
+   "args": [
+    1.2
+   ]
+  },
+  {
+   "sound": "chime",
+   "at": [
+    "L04",
+    "day"
+   ],
+   "offset": 0.2,
+   "gain": 0.05
+  },
+  {
+   "sound": "chime",
+   "at": [
+    "L20",
+    "follow"
+   ],
+   "offset": 0,
+   "gain": 0.06
+  }
+ ]
+}
