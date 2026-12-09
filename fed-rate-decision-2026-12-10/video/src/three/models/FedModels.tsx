@@ -5,11 +5,11 @@ export type FedModelName = 'prism' | 'banks' | 'bridge' | 'coin';
 const green = '#4ed958';
 const silver = '#c1ced6';
 
-export function FedModel({ kind, progress = 1 }: { kind: FedModelName; progress?: number }) {
+export function FedModel({ kind, progress = 1, cover = false }: { kind: FedModelName; progress?: number; cover?: boolean }) {
   if (kind === 'prism') {
     return <group rotation={[.12, -.1, 0]}>
       <mesh rotation={[0, 0, .18]}><torusGeometry args={[1.03, .12, 14, 54, Math.PI]} />
-        <meshStandardMaterial color={silver} metalness={.63} roughness={.23} />
+        <meshStandardMaterial color={cover ? "#456756" : silver} metalness={cover ? .26 : .63} roughness={.23} />
       </mesh>
       {[.47, .77, 1.07, 1.37, 1.67, 1.97, 2.27, 2.57].map(theta =>
         <mesh key={theta} position={[Math.cos(theta) * .88, Math.sin(theta) * .88, .11]} rotation={[0, 0, theta]}>

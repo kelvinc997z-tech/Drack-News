@@ -10,7 +10,7 @@ import META from '../episode/meta.json';
 const BG = 'radial-gradient(ellipse 70% 55% at 50% 48%, #EFEFEF 0%, #E6E6E4 55%, #D0D0CD 100%)';
 // one hero object per cover; add a case when a new model should be available as a cover
 const HERO: Record<string, React.ReactNode> = {
-  prism: <group position={[0, .7, 0]} scale={.53}><FedModel kind="prism" /></group>,
+  prism: <group position={[0, .15, 0]} scale={.55}><FedModel kind="prism" cover /></group>,
 };
 // "quantum *scare*" -> quantum + italic scare
 const rich = (s: string) => s.split(/(\*[^*]+\*)/).map((p, i) => p.startsWith('*')
@@ -19,7 +19,7 @@ const rich = (s: string) => s.split(/(\*[^*]+\*)/).map((p, i) => p.startsWith('*
 export const Cover: React.FC = () => {
   const c = META.cover;
   return <AbsoluteFill style={{ background: BG }}>
-    <div style={{ position: 'absolute', top: 690, left: 260, width: 560, height: 762, WebkitMaskImage: 'radial-gradient(ellipse 48% 50% at 50% 50%, #000 70%, transparent 100%)' }}>
+    <div style={{ position: 'absolute', top: 690, left: 260, width: 560, height: 762, WebkitMaskImage: 'radial-gradient(ellipse 51% 51% at 50% 50%, #000 84%, transparent 100%)' }}>
       <div style={{ position: 'absolute', left: -260, top: -690, width: 1080, height: 1920 }}>
         <Stage cam={[0, 1.2, 8.6]} target={[0, .55, 0]}>{HERO[c.model] ?? HERO.prism}</Stage>
       </div>
