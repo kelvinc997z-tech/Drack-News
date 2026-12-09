@@ -86,3 +86,12 @@ Honest range for day 30 (agents agree): 15 to 60 pessimistic, 80 to 400 base (li
 - **Manual community work (the owner or a reply draft I prepare, never automated)**: 5 to 10 useful comments a day on mid-size crypto education accounts; reply to every comment within 2 hours; Collab offers to 15 to 20 small creators by polite one-time DM, owner approves each.
 - **Never**: follow-gated giveaways, follow trains, mass DMs, paid shoutout farms.
 - **Weekly review (Sunday)**: double down at 1.5x or more over 3+ posts, keep testing at 0.8x to 1.5x, drop below 0.6x two weeks running; a Reel at 5x median likes gets a follow-up within 48 h. If day 14 followers are under 60, change format, not volume.
+
+## Series: Crypto Fact (owner request, 2026-12-09)
+A short, save-worthy fact in a 15 to 20 s Reel (or a 3-slide carousel), on top of the daily video, never instead of it.
+- One sourced fact, one number or date, one 3D object, cover title "Crypto Fact #N". Same voice, same copy rules, sourced in facts.md.
+- Examples: the first bitcoin purchase (pizza, May 2010), the 21 million supply cap, halvings every 210,000 blocks, the
+  genesis block headline, the smallest unit (1 satoshi = 0.00000001 BTC).
+- Frequency: start with 2 a week (Tue and Sat, posted 8 to 10 hours after the main video); judge it in the Sunday review
+  like any format.
+- It reuses the episode pipeline with 3 to 4 lines, so it costs about 300 voice characters each.
