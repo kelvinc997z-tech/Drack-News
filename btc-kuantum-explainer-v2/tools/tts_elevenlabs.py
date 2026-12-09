@@ -48,9 +48,11 @@ def fetch(voice, body, path):
             output.write(data)
         os.replace(part, path)
     except urllib.error.HTTPError as error:
-        sys.exit(f'ElevenLabs HTTP {error.code}')
-    except (OSError, TimeoutError):
-        sys.exit('ElevenLabs request or audio write failed')
+        print(f'ElevenLabs HTTP {error.code}', file=sys.stderr)
+        sys.exit(1 if error.code in (400, 404, 422) else 2)
+    except OSError:
+        print('ElevenLabs request or audio write failed', file=sys.stderr)
+        sys.exit(2)
     finally:
         if os.path.exists(part):
             os.remove(part)
