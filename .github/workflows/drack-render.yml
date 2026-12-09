@@ -35,6 +35,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Validasi episode
+        id: validate
         run: |
           python3 - <<'PY'
           import json
@@ -100,7 +101,7 @@ jobs:
               raise SystemExit('Reel perlu durasi 35–55 detik')
           PY
       - uses: actions/upload-artifact@v4
-        if: always() && (inputs.mode == 'cached' || inputs.mode == 'narration')
+        if: always() && steps.validate.conclusion == 'success' && (inputs.mode == 'cached' || inputs.mode == 'narration')
         with:
           name: drack-render
           path: |
