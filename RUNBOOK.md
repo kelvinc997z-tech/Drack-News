@@ -9,6 +9,8 @@ control (30 videos, retention, follower growth per week) and reported honestly e
   reviewed, no em dash, caption lint), publish without waiting, then send the video, caption, link and daily report to the owner.
   If any check fails or a fact has only one weak source, do NOT post: send the draft and the reason instead. Never post on a hack
   or breaking story that fails the go/no-go checklist. The owner can say "auto-post mati" to switch it back to false.
+  Owner standing instruction (2026-12-09): "kamu auto posting aja cukup kasih saya laporan video nya aja". Post daily videos
+  and Crypto Facts without asking; afterwards send only the report (video file, post link, numbers).
 - Language: videos and captions in English; replies to the owner in Indonesian.
 - Length: 35 to 55 seconds (the 90 s explainer is for a big story only).
 
