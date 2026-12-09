@@ -2,9 +2,14 @@
 """Builds the sound-effect library with the ElevenLabs Sound Effects API (episode/sfx_lib/<name>[_n].mp3).
 Each effect is generated once and reused by every episode (tools/mix.py plays these files when they exist and falls back to
 its synthesised version when not). Existing files are skipped; delete one to regenerate it.
-The API key is injected by the network proxy (send the placeholder header); the script never reads or stores a key.
+Set ELEVENLABS_API_KEY from GitHub Secrets to generate additional effects.
 Credits: about 20 per second of audio generated, drawn from the same monthly allowance as narration."""
 import json, os, sys, urllib.request, urllib.error
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+
 HERE = os.path.dirname(os.path.abspath(__file__)); LIB = os.path.join(os.path.dirname(HERE), 'episode', 'sfx_lib')
 # name: (prompt, seconds, variants)
 SPEC = {
@@ -24,8 +29,12 @@ for name, (prompt, sec, n) in SPEC.items():
         out = os.path.join(LIB, f'{name}.mp3' if n == 1 else f'{name}_{i + 1}.mp3')
         if os.path.exists(out) and os.path.getsize(out) > 1000: continue
         body = json.dumps(dict(text=prompt + ('' if i == 0 else f', variation {i + 1}'), duration_seconds=sec, prompt_influence=.6)).encode()
+        key = os.environ.get('ELEVENLABS_API_KEY')
+        if not key:
+            sys.exit('ELEVENLABS_API_KEY is required for new sound effects')
         req = urllib.request.Request('https://api.elevenlabs.io/v1/sound-generation?output_format=mp3_44100_128', body,
-                                     {'xi-api-key': 'proxy-injected', 'Content-Type': 'application/json'})
-        try: data = urllib.request.urlopen(req, timeout=120).read()
-        except urllib.error.HTTPError as e: sys.exit(f'{name}: HTTP {e.code} {e.read()[:200]}')
+                                     {'xi-api-key': key, 'Content-Type': 'application/json'})
+        try: data = urllib.request.build_opener(NoRedirect).open(req, timeout=120).read()
+        except urllib.error.HTTPError as e: sys.exit(f'{name}: HTTP {e.code}')
+        except OSError: sys.exit(f'{name}: ElevenLabs connection failed')
         open(out, 'wb').write(data); print('made', os.path.basename(out), len(data))

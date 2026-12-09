@@ -16,8 +16,17 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            social
+            growth
       - name: Periksa Instagram Insights dan kuota ElevenLabs
         env:
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: python3 social/preflight.py
+      - name: Ringkasan akun tanpa menulis data
+        if: always()
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+        run: python3 -I social/ig_report.py --no-write >> "$GITHUB_STEP_SUMMARY"

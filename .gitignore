@@ -1,4 +1,4 @@
-node_modules/
+node_modules
 __pycache__/
 .cache/
 **/tools/ffmpeg7/
@@ -7,3 +7,7 @@ __pycache__/
 **/film/out/*.lock
 # Local secrets written by `elevenlabs onboard`
 /.env
+.env
+.env.*
+!.env.example
+/growth/agent-output/

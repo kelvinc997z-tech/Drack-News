@@ -1,4 +1,32 @@
-# DRACK News: daily runbook (1 video per day, 30-day growth plan from 2026-12-09)
+# DRACK News Agent V2
+
+Target aktif V2 adalah 10.000 followers selama 30 hari dengan anggaran tambahan Rp0. Video dan caption memakai bahasa Inggris. Laporan memakai bahasa Indonesia. Format 3D, Remotion, branding, dan suara Liam mengikuti episode yang sudah ada.
+
+## Jadwal WIB
+
+- **07.45**: baca followers dan media, cari berita crypto dari 24 jam terakhir, cek draft yang lolos QA, proses slot publikasi, lalu susun laporan berisi video, permalink jika tersedia, followers, dan kata kunci pencarian target komentar manual.
+- **18.30**: cek baris pertama caption dan hashtag Reel hari ini, tinjau tren dari berita terbaru, lalu siapkan kata kunci, baris pertama caption, hashtag, kata kunci di layar dan pencarian target untuk esok hari.
+- Crypto News memakai fakta baru dengan sumber independen. Crypto FAQ menjadi cadangan editorial saat berita kuat belum tersedia. Satu slot publikasi per hari, kecuali pemilik mengubah aturan dan mekanisme deduplikasi.
+
+Storyteller memilih angle, hook, dan alur naskah. Video Optimization mengatur tempo, retensi, dan keterbacaan animasi. Instagram Curator menyiapkan SEO, caption, dan cover. Growth Hacker membandingkan kinerja News dan FAQ dengan skor interaksi 24 jam, jangkauan, tayangan, simpan, bagikan, dan pertumbuhan followers. Master Agent menjalankan riset kandidat, memeriksa draft, menerbitkan dari antrean, dan membuat laporan. Pengembangan naskah final, model 3D baru, render, pemeriksaan sumber, dan hosting final masih memerlukan produser atau job produksi yang memasok antrean.
+
+## Kredensial dan uji baca
+
+Workflow memakai GitHub Actions environment `INSTAGRAM_ACCESS_TOKEN` yang sudah ada. Isi `INSTAGRAM_ACCESS_TOKEN` dan `ELEVENLABS_API_KEY` sebagai Actions Secrets. Instagram memakai bearer header dan ElevenLabs memakai `xi-api-key`. Script menghasilkan kode kesalahan yang aman dicatat. Gunakan `DRACK API preflight` untuk memeriksa akun, penggunaan kuota publikasi, Insights, suara Liam, model produksi dan kuota ElevenLabs. Semua permintaan preflight memakai GET. Untuk uji produksi lokal gunakan `tools/tts.py --offline` atau `--dry-run`. Penyusunan audio, Remotion, FFmpeg dan pemeriksaan Pages dapat diuji dengan cache lama.
+
+## Antrean dan pengalihan scheduler
+
+1. Jalankan pemeriksaan editorial, QA video, dan verifikasi hak cuplikan. Siapkan MP4 1080×1920 dan cover JPEG dari pipeline existing. Simpan hanya media final di repositori Pages yang sudah dipakai DRACK.
+2. Sediakan `growth/queue/YYYY-MM-DD.json` dengan tanggal WIB. Contoh manifest ada di [growth/queue/README.md](growth/queue/README.md). V2 membaca ulang file dari Pages dan mencocokkan hash kedua media sebelum meminta container Instagram.
+3. Jeda publikasi Claude atau alihkan Claude menjadi produser draft. Periksa riwayat task Claude dan antreannya sebelum mengatur `DRACK_CLAUDE_PUBLISH_PAUSED=true`. Flag ini mencatat status handoff yang sudah dikonfirmasi. V2 juga mengecek media Instagram sebelum dan sesudah mencatat klaim slot.
+4. Jalankan preflight dan review hasil dengan pemilik. Pastikan saldo kredit tersedia serta pengaturan tagihan GitHub dan ElevenLabs tetap dalam budget Rp0. Atur `DRACK_START_DATE` sebagai tanggal WIB dan `DRACK_ENABLED=true` sesudah pengalihan siap. Scheduler GitHub cron berjalan dari default branch. Jalankan preview manual untuk pemeriksaan tanpa publikasi. Branch pengujian tetap terpisah selama fase ini.
+5. Laporan Indonesia berada di step summary dan artifact GitHub Actions. Riwayat, observasi, dan status publikasi berada pada branch privat `drack-v2-state`. Status `pending` berarti publikasi perlu direkonsiliasi terlebih dahulu memakai container ID dan media Instagram. Klaim slot dibuat sebelum panggilan publish, dan push jurnal memakai fast-forward.
+
+## Runbook produksi sebelumnya
+
+Bagian berikut menyimpan pola kreatif dan referensi tooling dari Claude. Untuk V2, ikuti target, jadwal, kredensial, branch, dan pengalihan publisher di atas.
+
+# DRACK News daily production reference
 
 Goal set by the owner: one crypto-update video every day for 30 days, growing the Instagram account `drack.news` as far as
 possible toward 20,000 followers. The target is the owner's; nobody can guarantee it, so success is measured by what is in our
@@ -15,8 +43,7 @@ control (30 videos, retention, follower growth per week) and reported honestly e
 - Length: 35 to 55 seconds (the 90 s explainer is for a big story only).
 
 ## Hard rules (never break)
-- Never read, print or store an API key. ElevenLabs: send `xi-api-key: proxy-injected`. Instagram (graph.facebook.com): no
-  header; the proxy injects the token. New keys only through the `request_credential` form, never in chat.
+- Simpan kredensial di GitHub Secrets dan gunakan konfigurasi V2 di atas.
 - No bots, no bought followers, no follow/unfollow, no engagement pods. Growth comes from the content, cross-posting and
   replying to real comments.
 - Copy: no em dashes, no hype, no price predictions, no unsupported claims. Every number on air is in `episode/facts.md` with a
@@ -48,7 +75,7 @@ control (30 videos, retention, follower growth per week) and reported honestly e
    `npx remotion render DrackExplainer out/<name>.mp4 --concurrency=4` (about 4 min, run in the background, one render at a
    time); `$PY tools/checks.py all --video out/<name>.mp4`; read `out/sheet_mid.jpg` and `out/sheet_end.jpg` and fix any object
    over text; `node tools/cover.js` plus the 3x4 crop; `npx remotion render ModelGallery out/model_gallery.mp4`.
-   Voice: ElevenLabs Liam (`TX3LPaxmHKxFdv7VOQHJ`), model `eleven_v4`, key proxy-injected. Sound effects: the library in
+   Voice: ElevenLabs Liam (`TX3LPaxmHKxFdv7VOQHJ`), model `eleven_v4`, key dari GitHub Secrets. Sound effects: the library in
    `episode/sfx_lib` (make new ones with `tools/sfx_gen.py` only when needed; credits are shared with narration, 30,021 per month).
    Write `CAPTION.md` (EN and ID), `CREDITS`, `anti-slop/report-<date>-en.md`; keep `out/` files named in `.gitignore`.
 4. **Draft to the owner**: send the mp4, cover and caption with SendUserFile and wait for "posting" (unless `auto_post` is true).

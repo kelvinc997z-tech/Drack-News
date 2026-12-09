@@ -10,13 +10,17 @@ editing one line re-generates only that line. vo/.eleven/index.json records whic
 --offline (what build.sh uses) never touches the network: it rebuilds the wavs from the cached mp3s and stops with
 an error if one is missing. A line is fetched at most once per (voice, settings, text); delete its mp3 to force a retake.
 
-Auth: the session proxy injects the API key for api.elevenlabs.io. This script sends only the placeholder header
-"xi-api-key: proxy-injected" (override with ELEVEN_KEY_HEADER_VALUE if you run it elsewhere); no key is read or stored.
+Auth: set ELEVENLABS_API_KEY from GitHub Secrets for requests that need new audio.
 Exit codes: 0 ok · 1 bad input / missing cache in --offline · 2 network or API refusal (e.g. 401/402 plan limits)."""
-import sys, io, os, json, hashlib, subprocess, argparse, ssl, time, urllib.request, urllib.error
+import sys, io, os, json, hashlib, subprocess, argparse, ssl, urllib.request, urllib.error
 import numpy as np, soundfile as sf
 
 API = 'https://api.elevenlabs.io/v1/text-to-speech/{voice}?output_format=mp3_44100_128'
+
+
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
 
 
 def ctx():
@@ -27,26 +31,29 @@ def ctx():
 
 
 def fetch(voice, body, path):
+    key = os.environ.get('ELEVENLABS_API_KEY')
+    if not key:
+        sys.exit('ELEVENLABS_API_KEY is required for new audio')
     req = urllib.request.Request(API.format(voice=voice), data=json.dumps(body).encode('utf-8'), method='POST', headers={
-        'xi-api-key': os.environ.get('ELEVEN_KEY_HEADER_VALUE', 'proxy-injected'),
+        'xi-api-key': key,
         'Content-Type': 'application/json', 'Accept': 'audio/mpeg'})
     part = path + '.part'
     try:
-        for attempt in range(3):
-            try:
-                with urllib.request.urlopen(req, context=ctx(), timeout=120) as r: data = r.read()
-                if len(data) < 1000: raise OSError('the service returned an almost empty file')
-                open(part, 'wb').write(data); os.replace(part, path); return
-            except urllib.error.HTTPError as e:
-                msg = e.read()[:300].decode('utf-8', 'replace')
-                if e.code in (400, 401, 402, 403, 404, 422): sys.exit(f'tts_elevenlabs.py: API refused ({e.code}): {msg}') if e.code in (400, 404, 422) \
-                    else (print(f'tts_elevenlabs.py: API refused ({e.code}): {msg}', file=sys.stderr), sys.exit(2))
-                if attempt == 2: print(f'tts_elevenlabs.py: HTTP {e.code}: {msg}', file=sys.stderr); sys.exit(2)
-            except (urllib.error.URLError, OSError, TimeoutError) as e:
-                if attempt == 2: print(f'tts_elevenlabs.py: network error: {e}', file=sys.stderr); sys.exit(2)
-            time.sleep(2 * (attempt + 1))
+        opener = urllib.request.build_opener(NoRedirect, urllib.request.HTTPSHandler(context=ctx()))
+        with opener.open(req, timeout=120) as response:
+            data = response.read()
+        if len(data) < 1000:
+            sys.exit('ElevenLabs returned an almost empty file')
+        with open(part, 'wb') as output:
+            output.write(data)
+        os.replace(part, path)
+    except urllib.error.HTTPError as error:
+        sys.exit(f'ElevenLabs HTTP {error.code}')
+    except (OSError, TimeoutError):
+        sys.exit('ElevenLabs request or audio write failed')
     finally:
-        if os.path.exists(part): os.remove(part)
+        if os.path.exists(part):
+            os.remove(part)
 
 
 def decode(mp3):

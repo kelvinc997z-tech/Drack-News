@@ -1,0 +1,73 @@
+name: DRACK Master Agent
+on:
+  schedule:
+    - cron: '45 0 * * *'  # 07.45 WIB
+    - cron: '30 10 * * *' # 18.30 WIB
+  workflow_dispatch:
+    inputs:
+      phase:
+        description: 'Read-only test phase'
+        type: choice
+        options: [morning, seo]
+        default: morning
+permissions:
+  contents: read
+concurrency:
+  group: drack-master-${{ github.repository }}
+  cancel-in-progress: false
+jobs:
+  preview:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: INSTAGRAM_ACCESS_TOKEN
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            social
+            growth
+      - name: Uji baca dan simpan laporan
+        env:
+          PHASE: ${{ inputs.phase }}
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+        run: python3 social/master_agent.py "$PHASE"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: drack-preview
+          path: growth/agent-output/
+          retention-days: 30
+  scheduled:
+    if: github.event_name == 'schedule' && vars.DRACK_ENABLED == 'true'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    environment: INSTAGRAM_ACCESS_TOKEN
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            social
+            growth
+      - name: Jalankan slot kampanye
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          DRACK_START_DATE: ${{ vars.DRACK_START_DATE }}
+          DRACK_ENABLED: ${{ vars.DRACK_ENABLED }}
+          DRACK_CLAUDE_PUBLISH_PAUSED: ${{ vars.DRACK_CLAUDE_PUBLISH_PAUSED }}
+          CRON: ${{ github.event.schedule }}
+        run: |
+          case "$CRON" in
+            '45 0 * * *') python3 social/master_agent.py morning --live ;;
+            '30 10 * * *') python3 social/master_agent.py seo --live ;;
+            *) exit 1 ;;
+          esac
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: drack-daily
+          path: growth/agent-output/
+          if-no-files-found: ignore
+          retention-days: 30
