@@ -32,7 +32,8 @@ control (30 videos, retention, follower growth per week) and reported honestly e
 1. **Report** the account: `python3 -I social/ig_report.py` (followers, posts, likes and comments per post; it appends to
    `growth/daily-log.csv`). Views and reach need the `instagram_manage_insights` permission on the token; until the owner adds it,
    say so once, then leave it out.
-2. **Pick the story** (weekly rhythm below). Search with WebSearch, read primary articles (hosts allowed in the environment;
+2. **Pick the story** (weekly rhythm below). Read `growth/seo-next.md` (written by the 18:17 SEO task) and use its keyword,
+   caption first line, hashtags and on-screen keyword unless the story makes them wrong. Search with WebSearch, read primary articles (hosts allowed in the environment;
    Cloudflare-protected sites return 403, so use Decrypt, Fox Business, Yahoo, crypto.news, PrimeXBT and similar). Check the
    date; prefer news from the last 24 hours; cross-check numbers across two sources when possible.
 3. **Build the episode** in `<slug>/video` by copying the latest episode folder
