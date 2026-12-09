@@ -25,7 +25,7 @@ def subscription():
 
 def main():
     checks = (
-        ('Instagram akun', lambda: graph(IG, fields='username,followers_count,media_count')['username']),
+        ('Instagram akun', account_summary),
         ('Instagram batas publikasi', lambda: graph(f'{IG}/content_publishing_limit', fields='quota_usage')['data']),
         ('Instagram Insights akun', lambda: graph(f'{IG}/insights', metric='reach',
                                                   period='day', metric_type='total_value')['data'] is not None),
@@ -47,6 +47,11 @@ def main():
             print(f'{label}: respons tidak lengkap')
             ok = False
     return 0 if ok else 1
+
+
+def account_summary():
+    account = graph(IG, fields='username,followers_count,media_count')
+    return f'@{account["username"]}, {int(account["followers_count"])} followers, {int(account["media_count"])} postingan'
 
 
 def check_reel():
