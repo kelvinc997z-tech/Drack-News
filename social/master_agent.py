@@ -106,11 +106,10 @@ def hosted_asset(name, expected, mime):
 def release(journal, draft, today, start, now):
     day = str(today)
     posts = journal.data['posts']
-    if day in posts:
-        old = posts[day]
-        return old, 'Jurnal sudah mencatat slot hari ini.'
     if any(entry['status'] == 'pending' for entry in posts.values()):
         raise RuntimeError('Ada percobaan publikasi yang belum direkonsiliasi dengan Instagram.')
+    if day in posts:
+        return posts[day], 'Jurnal sudah mencatat slot hari ini.'
     if any(entry['story_id'] == draft['story_id'] or entry['digest'] == draft['video_sha256'] for entry in posts.values()):
         raise RuntimeError('Cerita atau video sudah tercatat di jurnal V2.')
     caption, topic = validate_draft(draft, now)
@@ -209,7 +208,6 @@ def main():
         details = report(account, media, history, now, start, journal.data['posts'] if journal else {})
         if journal:
             journal.data['reports'][str(today)] = observation(account, media, now)
-            journal.save()
     else:
         details = f'# DRACK News · {today} WIB\n\n- {account_error}\n'
     details += f'\n## Slot pagi\n\n- {failure or status}\n'
@@ -227,6 +225,8 @@ def main():
     save_output('research.md', format_plan(research, today))
     if previous_seo:
         save_output('planned-seo.md', format_plan(previous_seo, today))
+    if journal and account:
+        journal.save()
     if failure:
         sys.exit(1)
 

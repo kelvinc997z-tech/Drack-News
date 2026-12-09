@@ -49,7 +49,8 @@ class MasterAgentTest(unittest.TestCase):
         publish.side_effect = RuntimeError('network timeout')
         with self.assertRaisesRegex(RuntimeError, 'timeout'):
             release(journal, self.manifest, self.today, self.start, self.now)
-        release(journal, self.manifest, self.today, self.start, self.now)
+        with self.assertRaisesRegex(RuntimeError, 'belum direkonsiliasi'):
+            release(journal, self.manifest, self.today, self.start, self.now)
         publish.assert_called_once()
 
     @patch('master_agent.publish')
