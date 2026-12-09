@@ -111,7 +111,7 @@ def hosted_asset(name, expected, mime):
     return url
 
 
-def release(journal, draft, today, start, now, slot):
+def release(journal, draft, today, start, now, slot, *, transition_day=False):
     key = f'{today}:{slot}'
     expected_format, opening = SLOTS[slot]
     local_now = now.astimezone(WIB)
@@ -120,9 +120,9 @@ def release(journal, draft, today, start, now, slot):
     if draft.get('format') != expected_format:
         raise RuntimeError(f'Slot ini hanya untuk {expected_format}.')
     duration = draft.get('duration_seconds')
-    if type(duration) not in (int, float) or not (
-        59.99 <= duration <= 60.01 if slot == 'news' else 30 <= duration <= 45
-    ):
+    bounds = (35, 55) if transition_day else (59.99, 60.01)
+    minimum, maximum = bounds if slot == 'news' else (30, 45)
+    if type(duration) not in (int, float) or not minimum <= duration <= maximum:
         raise RuntimeError(f'Durasi {expected_format} tidak sesuai slot.')
 
     posts = journal.data['posts']
@@ -203,7 +203,7 @@ def main():
     if journal:
         capture_24h_scores(media, now, journal.data['posts'])
 
-    if args.phase in ('evaluation', 'seo') or (args.phase == 'morning' and legacy_day):
+    if args.phase in ('evaluation', 'seo'):
         history = load_history(ROOT / 'growth/daily-log.csv')
         if journal:
             history += list(journal.data['reports'].values())
@@ -211,9 +211,6 @@ def main():
             yesterday = today - dt.timedelta(days=1)
             save_output('daily.md', report(account, media, history, now, start,
                                            journal.data['posts'] if journal else None, reel_day=yesterday))
-        elif args.phase == 'morning':
-            details = report(account, media, history, now, start, journal.data['posts'] if journal else None)
-            save_output('daily.md', details + '\n- Slot FAQ #2 tetap pukul 19.00 WIB.\n')
         else:
             recent = [
                 item for item in media
@@ -229,7 +226,7 @@ def main():
                 review += '- Belum ada Reel untuk slot hari ini.\n'
             save_output('seo-review.md', review)
         research = plan(*discover(now), recent=[item.get('caption') or '' for item in media[:3]])
-        plan_day = today if args.phase == 'morning' else today + dt.timedelta(days=1)
+        plan_day = today + dt.timedelta(days=1)
         save_output('seo.md', format_plan(research, plan_day))
         if journal:
             journal.data['reports'][str(today)] = observation(account, media, now)
@@ -239,7 +236,7 @@ def main():
 
     slot = 'faq' if args.phase == 'faq' else 'news'
     format_name, opening = SLOTS[slot]
-    draft_path = QUEUE / (f'{today}.json' if legacy_day else f'{today}-{slot}.json')
+    draft_path = QUEUE / (f'{today}.json' if legacy_day and slot == 'faq' else f'{today}-{slot}.json')
     draft = {}
     entry = {}
     failure = ''
@@ -252,7 +249,7 @@ def main():
         else:
             try:
                 draft = json.loads(draft_path.read_text(encoding='utf-8'))
-                entry, status = release(journal, draft, today, start, now, slot)
+                entry, status = release(journal, draft, today, start, now, slot, transition_day=legacy_day)
             except (APIError, RuntimeError, OSError, ValueError, KeyError) as error:
                 failure = str(error)
     details = (f'# DRACK News · {today} WIB\n\n'

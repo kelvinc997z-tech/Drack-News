@@ -63,6 +63,19 @@ class MasterAgentTest(unittest.TestCase):
         self.assertIs(journal.data['posts'][morning_key], news)
         self.assertEqual(journal.data['posts'][f'{self.today}:faq']['status'], 'published')
 
+    @patch('master_agent.publish', return_value='fed-id')
+    @patch('master_agent.prepare', return_value='fed-container')
+    @patch('master_agent.hosted_asset', return_value='https://example.org/artifact')
+    @patch('master_agent.graph', return_value={'data': []})
+    def test_transition_morning_honors_fed_duration(self, graph, hosted, prepare, publish):
+        morning = self.now.replace(hour=7, minute=45)
+        draft = {**self.manifest, 'format': 'Crypto News', 'duration_seconds': 45,
+                 'verified_at': morning.isoformat(), 'source_domains': ['federalreserve.gov', 'reuters.com']}
+        journal = Mock(data={'posts': {}})
+        entry, _ = release(journal, draft, self.today, self.start, morning, 'news', transition_day=True)
+        self.assertEqual(entry['id'], 'fed-id')
+        self.assertEqual(journal.data['posts'][f'{self.today}:news']['status'], 'published')
+
     def test_incomplete_draft_is_rejected(self):
         self.manifest['checks']['safe_area'] = False
         with self.assertRaisesRegex(RuntimeError, 'safe_area'):

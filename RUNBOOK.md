@@ -4,7 +4,7 @@ Target aktif V2 adalah 10.000 followers selama 30 hari dengan anggaran tambahan 
 
 ## Jadwal WIB
 
-Jadwal transisi 10 Desember tetap memakai antrean FAQ #2 pukul 19.00 dan jadwal kerja episode Fed yang sudah ditetapkan. Mulai 11 Desember hingga akhir kampanye pada 8 Januari 2027 WIB:
+Pada 10 Desember, episode Fed menempati slot pagi pukul 07.45 WIB jika materi lolos QA. FAQ #2 tetap pukul 19.00 WIB. Mulai 11 Desember hingga akhir kampanye pada 8 Januari 2027 WIB:
 
 - **07.45**: terbitkan satu Crypto News 60 detik. Produksi mulai 04.45 dengan riset 24 jam terakhir, verifikasi dari dua sumber independen, naskah, render Remotion, suara Liam, caption Inggris dan thumbnail.
 - **08.00**: laporkan kinerja kemarin dalam bahasa Indonesia. Cakup followers, perubahan jumlah followers, performa kedua Reel kemarin, dan satu evaluasi yang bisa diuji. Simpan masukan SEO untuk produksi selanjutnya.
