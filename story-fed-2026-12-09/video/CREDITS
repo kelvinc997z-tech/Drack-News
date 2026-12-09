@@ -1,0 +1,19 @@
+DRACK News Crypto Fact #1, English: "the bitcoin pizza"
+
+Template   built from templates/drack-explainer via episodes 6 to 9 (look, 2D kit, studio, materials and tools unchanged); new
+           episode/ (script, facts, shots, SFX) and all-new 3D assets (below).
+Script     written in-session under antislop DURING mode, read on 2026-12-09: Wikipedia, "History of bitcoin".
+           Sources and claim table in episode/facts.md.
+Voice      ElevenLabs premade voice "Liam" (TX3LPaxmHKxFdv7VOQHJ), model eleven_v4, via the ElevenLabs API on the owner's paid
+           account (Starter); use follows ElevenLabs' terms for that plan. Takes are cached in episode/vo/cache/.
+Music      a quiet synthesised pad, made in code (tools/mix.py). No samples, no third-party music.
+SFX        ElevenLabs Sound Effects (episode/sfx_lib, made once by tools/sfx_gen.py on the owner's paid account, used under
+           ElevenLabs' terms for that plan), mixed in tools/mix.py; synthesised fallbacks stay in the mixer.
+3D         4 new models made for this video from three.js primitives, in src/three/models/fact01/: PizzaBox, CoinHeap,
+           PriceTag, PartySlice. None of the template's or earlier episodes' models appear in the film. three.js (MIT) via
+           @react-three/fiber (MIT) and @remotion/three; helvetiker font (three.js examples) for the B and the price.
+Logo       the Bitcoin "B" (public domain) on BtcMedal. No company logos: Binance, Galaxy Research and Bitcoin Core are named in type only.
+People     none shown.
+Fonts      Montserrat and Playfair Display Italic (SIL Open Font License), local woff2 files.
+Footage    none. No stock or third-party footage or images.
+Render     Remotion 4.0.548; ffmpeg 7 static build (GPLv3) used as a tool only.
