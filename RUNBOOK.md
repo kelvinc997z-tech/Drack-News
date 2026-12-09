@@ -56,7 +56,10 @@ control (30 videos, retention, follower growth per week) and reported honestly e
    `python3 -I social/ig_publish.py --video https://kelvinc997z-tech.github.io/drack-news-media/<file>.mp4 --cover https://kelvinc997z-tech.github.io/drack-news-media/<cover>.jpg --caption <caption.txt> --publish`
    (without `--publish` it only prepares the post). The caption file is the English caption, with the real handle `@drack.news`.
 6. **Commit and push** the episode folder to drack-news (not `.env`, not keys).
-7. **Report to the owner (Indonesian)**: followers now and change since yesterday and since 2026-12-08 (3 followers), the link
+7. **Daily target list**: write `growth/targets/<date>.md` with 10 accounts or hashtag searches that match today's topic
+   (handles from public lists, checked by the owner; the Graph API cannot read other accounts with this token), and send it with
+   the report. The owner comments by hand; never automate comments, follows or DMs.
+8. **Report to the owner (Indonesian)**: followers now and change since yesterday and since 2026-12-08 (3 followers), the link
    of today's post, yesterday's post performance, what was learned, and what changes tomorrow.
 
 ## Weekly rhythm
