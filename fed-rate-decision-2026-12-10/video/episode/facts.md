@@ -6,3 +6,10 @@
 | The Fed cited elevated inflation. | December statement above. |
 | The federal funds rate applies to overnight reserve balances, and policy can transmit to other financial conditions. | [Federal Reserve monetary policy overview](https://www.federalreserve.gov/monetarypolicy/fomc.htm), [Federal Reserve policy tools](https://www.federalreserve.gov/monetarypolicy/openmarket.htm). |
 | Given other factors, rising rates can increase borrowing costs and safer-asset yields, affecting investor comparisons with risk assets. | General mechanism, presented as a possibility. No Bitcoin forecast. |
+
+## Release evidence
+
+- Decision was checked at 03.12 WIB on 10 December 2026 against the official statement, CoinDesk and Decrypt.
+- The [Federal Reserve press conference archive](https://www.federalreserve.gov/monetarypolicy/fomcpresconf20261209.htm) presented the related statement and projections but no playable December recording at 03.25 WIB. The [official live page](https://www.federalreserve.gov/live-broadcast.htm) only supplied a roughly 30-second closing window. The captured footage includes the Fed social-media slate and has no usable spoken decision.
+- The release hook requires the official recording of Chair Kevin Warsh stating the decision, an exact verified timecode, and the source attribution. Add this evidence after the recording is available.
+- Queue the Fed story only after the combined video and cover pass QA and Pages verification. Use story ID `fed-rate-decision-2026-12-10`, keyword `Fed rate decision`, slot 07.45 WIB, and independent outlet domains `coindesk.com` and `decrypt.co`.
