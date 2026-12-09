@@ -1,0 +1,57 @@
+1
+00:00:00,100 --> 00:00:03,840
+A powerful quantum computer could work
+out the private key from a public key,
+
+2
+00:00:03,860 --> 00:00:05,350
+and spend the coins.
+
+3
+00:00:05,700 --> 00:00:09,030
+Today, bitcoin is spent with
+an elliptic-curve signature.
+
+4
+00:00:09,333 --> 00:00:12,723
+Older address formats expose
+a wallet's public key,
+
+5
+00:00:12,853 --> 00:00:17,423
+which a powerful quantum computer could
+one day use to find the private key.
+
+6
+00:00:18,133 --> 00:00:19,613
+Binance says there is no public
+
+7
+00:00:19,633 --> 00:00:22,443
+evidence that Bitcoin's
+cryptography has been broken.
+
+8
+00:00:22,767 --> 00:00:27,737
+One proposal, BIP-360, already
+describes a new type of address.
+
+9
+00:00:28,133 --> 00:00:31,843
+Nobody knows yet which signature
+scheme Bitcoin will pick, or when.
+
+10
+00:00:32,100 --> 00:00:35,130
+No post-quantum address type
+is active on Bitcoin yet.
+
+11
+00:00:35,800 --> 00:00:38,550
+This is education, not financial advice.
+
+12
+00:00:38,933 --> 00:00:42,003
+Follow DRACK News for
+one crypto story a day.
+

@@ -1,8 +1,8 @@
 {
-  "name": "drack-coinbase-code-red",
+  "name": "drack-crypto-faq-02",
   "version": "1.0.0",
   "private": true,
-  "description": "DRACK News explainer template: reference-matched vertical explainer (Reels 1080x1920, 30 fps), Remotion + three.js",
+  "description": "DRACK News Crypto FAQ #2, Reels 1080x1920 at 30 fps, Remotion + three.js",
   "scripts": {
     "studio": "remotion studio",
     "render": "remotion render DrackExplainer",

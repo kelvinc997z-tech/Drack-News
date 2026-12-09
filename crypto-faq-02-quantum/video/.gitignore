@@ -9,3 +9,7 @@ public/audio/
 # renders: only the delivered files are kept
 out/*
 episode/build/sfx/
+!out/drack_crypto_faq_02_quantum_en.mp4
+!out/drack_crypto_faq_02_quantum_en.srt
+!out/cover_crypto_faq_02_quantum.jpg
+!out/cover_grid_3x4.jpg

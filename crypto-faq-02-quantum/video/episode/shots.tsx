@@ -6,17 +6,18 @@ function shot(kind: ObjectName, light: boolean, lines: string[], featured = fals
   const Scene: React.FC<ShotProps> = ({ t, d }) => {
     const progress = eio(seg(t, 0, d));
     const rise = eio(seg(t, 0, .7));
+    const modelScale = kind === 'prism' ? .49 + .09 * rise : .63 + .11 * rise;
     return <>
       <Stage dark={!light} cam={push(t, d, 9.5, 8.95)} target={[0, .55, 0]}>
         <group position={[0, .67 + .1 * rise + .035 * Math.sin(t * 2), 0]}
-          scale={.63 + .11 * rise} rotation={[.12, -.32 + .74 * progress, -.06]}>
+          scale={modelScale} rotation={[.12, -.32 + .74 * progress, -.06]}>
           <QuantumObject kind={kind} progress={progress} />
         </group>
         <Shadow y={.15} w={1.65} d={1.15} opacity={.34} />
       </Stage>
       <Svg>
         {lines.map((line, i) => <Txt key={line} y={1260 + 91 * i} fill={light ? INK : PAPER}
-          f={F.sans(featured ? 79 : 61, featured ? 700 : 600)} o={featured ? 1 : .83 + .17 * rise}>{line}</Txt>)}
+          f={F.sans(featured ? 69 : 61, featured ? 700 : 600)} o={featured ? 1 : .83 + .17 * rise}>{line}</Txt>)}
       </Svg>
     </>;
   };
@@ -35,7 +36,7 @@ const Disclaimer: React.FC = () => <Svg>
   <Txt y={1140} f={F.sans(50, 500)} fill={INK}>Not financial advice</Txt>
 </Svg>;
 const Close: React.FC = () => <Svg>
-  <DrackMark x={540} y={860} s={1.15} />
+  <DrackMark x={454} y={860} s={1.15} />
   <Txt y={1110} f={F.sans(64, 700)} fill={PAPER}>Follow DRACK News</Txt>
   <Txt y={1200} f={F.sans(44, 500)} fill={PAPER}>One crypto story a day</Txt>
 </Svg>;
