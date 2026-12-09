@@ -93,7 +93,7 @@ jobs:
             ffprobe -v error -show_entries stream=width,height,r_frame_rate -of compact out/reel-smoke.mp4
             exit 0
           fi
-          ./node_modules/.bin/remotion render DrackExplainer out/reel.mp4 --concurrency=4 --log=warn
+          ./node_modules/.bin/remotion render DrackExplainer out/reel.mp4 --concurrency=2 --log=warn
           node tools/cover.js out/reel-cover.png
           ffmpeg -v error -y -i out/reel-cover.png -q:v 2 out/reel-cover.jpg
           ffmpeg -v error -y -i out/reel-cover.png -vf crop=1080:1440:0:240 -q:v 2 out/reel-cover-grid.jpg
@@ -133,5 +133,6 @@ jobs:
             ${{ inputs.episode }}/video/out/sheet_*.jpg
             ${{ inputs.episode }}/video/out/*.srt
             ${{ inputs.episode }}/video/CAPTION.md
+            ${{ inputs.episode }}/video/episode/vo/cache/
           retention-days: 14
           if-no-files-found: ignore
