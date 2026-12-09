@@ -19,7 +19,7 @@ Workflow memakai GitHub Actions environment `INSTAGRAM_ACCESS_TOKEN` yang sudah 
 1. Jalankan pemeriksaan editorial, QA video, dan verifikasi hak cuplikan. Siapkan MP4 1080×1920 dan cover JPEG dari pipeline existing. Simpan hanya media final di repositori Pages yang sudah dipakai DRACK.
 2. Sediakan `growth/queue/YYYY-MM-DD.json` dengan tanggal WIB. Contoh manifest ada di [growth/queue/README.md](growth/queue/README.md). V2 membaca ulang file dari Pages dan mencocokkan hash kedua media sebelum meminta container Instagram.
 3. Jeda publikasi Claude atau alihkan Claude menjadi produser draft. Periksa riwayat task Claude dan antreannya sebelum mengatur `DRACK_CLAUDE_PUBLISH_PAUSED=true`. Flag ini mencatat status handoff yang sudah dikonfirmasi. V2 juga mengecek media Instagram sebelum dan sesudah mencatat klaim slot.
-4. Jalankan preflight dan review hasil dengan pemilik. Pastikan saldo kredit tersedia serta pengaturan tagihan GitHub dan ElevenLabs tetap dalam budget Rp0. Atur `DRACK_START_DATE` sebagai tanggal WIB dan `DRACK_ENABLED=true` sesudah pengalihan siap. Scheduler GitHub cron berjalan dari default branch. Jalankan preview manual untuk pemeriksaan tanpa publikasi. Branch pengujian tetap terpisah selama fase ini.
+4. Jalankan preflight dan review hasil dengan pemilik. Pastikan saldo kredit tersedia serta pengaturan tagihan GitHub dan ElevenLabs tetap dalam budget Rp0. Atur `DRACK_START_DATE` sebagai tanggal WIB dan `DRACK_ENABLED=true` sesudah pengalihan siap. Scheduler GitHub cron berjalan dari default branch. Jalankan preview manual untuk pemeriksaan tanpa publikasi. Workflow menonaktifkan jadwal selepas slot SEO hari ke-30, atau pada pemicu berikutnya bila slot akhir terlewat. Branch pengujian tetap terpisah selama fase ini.
 5. Laporan Indonesia berada di step summary dan artifact GitHub Actions. Riwayat, observasi, dan status publikasi berada pada branch privat `drack-v2-state`. Status `pending` berarti publikasi perlu direkonsiliasi terlebih dahulu memakai container ID dan media Instagram. Klaim slot dibuat sebelum panggilan publish, dan push jurnal memakai fast-forward.
 
 ## Runbook produksi sebelumnya
@@ -50,7 +50,7 @@ control (30 videos, retention, follower growth per week) and reported honestly e
   source; drop anything only one weak source supports. If a company that helps make this film (Anthropic) is in the story,
   name it in type only and disclose it in the caption.
 - Every episode's 3D assets must be all new (no model from an earlier episode). Photos only if freely licensed and credited.
-- Do not push to third-party repos (lemo-opuscar, agency-agents, anti-slop are read-only). Push to origin main of drack-news.
+- Treat lemo-opuscar, agency-agents and anti-slop as read-only. Use the V2 branch instructions above.
 - Public hosting of videos is the separate repo `kelvinc997z-tech/drack-news-media` (GitHub Pages); put only final videos and
   covers there, never code or keys.
 - Commits end with the attribution lines the session gives. Keep the owner's email private.

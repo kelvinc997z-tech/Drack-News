@@ -49,6 +49,7 @@ jobs:
     if: github.event_name == 'schedule' && vars.DRACK_ENABLED == 'true'
     permissions:
       contents: write
+      actions: write
     runs-on: ubuntu-latest
     timeout-minutes: 12
     environment: INSTAGRAM_ACCESS_TOKEN
@@ -78,3 +79,25 @@ jobs:
           path: growth/agent-output/
           if-no-files-found: ignore
           retention-days: 30
+      - name: Akhiri jadwal setelah kampanye
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DRACK_START_DATE: ${{ vars.DRACK_START_DATE }}
+          CRON: ${{ github.event.schedule }}
+        run: |
+          if python3 - <<'PY_END'
+          from datetime import date, datetime
+          import os
+          from zoneinfo import ZoneInfo
+          value = os.environ.get('DRACK_START_DATE')
+          if not value:
+              raise SystemExit(1)
+          today = datetime.now(ZoneInfo('Asia/Jakarta')).date()
+          day = (today - date.fromisoformat(value)).days + 1
+          evening = os.environ['CRON'] == '30 10 * * *'
+          raise SystemExit(0 if day > 30 or day == 30 and evening else 1)
+          PY_END
+          then
+            gh api --method PUT "repos/$GITHUB_REPOSITORY/actions/workflows/drack-master.yml/disable" --silent
+          fi
