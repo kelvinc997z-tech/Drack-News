@@ -23,7 +23,29 @@ def subscription():
     return limit, used, info.get('can_extend_character_limit')
 
 
+def print_instagram_permissions():
+    permissions = (
+        'instagram_basic',
+        'instagram_manage_insights',
+        'instagram_content_publish',
+        'pages_read_engagement',
+    )
+    try:
+        rows = graph('me/permissions', fields='permission,status', limit=100)['data']
+        statuses = {row['permission']: row['status'] for row in rows}
+    except APIError as error:
+        print(f'Instagram izin token: {error}')
+        return
+    except (KeyError, TypeError):
+        print('Instagram izin token: respons tidak lengkap')
+        return
+    for permission in permissions:
+        status = statuses.get(permission)
+        print(f'Instagram izin {permission}: {status if status in ("granted", "declined", "expired") else "tidak tercantum"}')
+
+
 def main():
+    print_instagram_permissions()
     checks = (
         ('Instagram akun', account_summary),
         ('Instagram batas publikasi', lambda: graph(f'{IG}/content_publishing_limit', fields='quota_usage')['data']),
