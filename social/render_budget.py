@@ -25,7 +25,11 @@ def main(episode):
 
     meta = json.loads((episode / 'episode/meta.json').read_text())
     model = next((model for model in eleven('models') if model['model_id'] == meta['voice']['model']), None)
-    multiplier = model.get('character_cost_multiplier') if model else None
+    model = model or {}
+    rates = model.get('model_rates') or {}
+    multiplier = rates.get('character_cost_multiplier', model.get('character_cost_multiplier'))
+    if multiplier is None:
+        multiplier = model.get('token_cost_factor')
     if type(multiplier) not in (int, float) or multiplier <= 0 or not math.isfinite(multiplier):
         raise RuntimeError('Tarif kredit model ElevenLabs belum tersedia')
     required = math.ceil(characters * multiplier)
