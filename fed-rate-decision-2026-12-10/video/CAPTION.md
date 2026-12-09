@@ -6,7 +6,7 @@ The vote was unanimous, and the Fed said inflation remained elevated. Higher rat
 
 Follow @drack.news for one crypto story a day. What part of the decision should we explain next?
 
-Sources: Federal Reserve, CoinDesk, Decrypt. Not financial advice.
+Sources: Federal Reserve, CoinDesk, Decrypt. Opening footage: Federal Reserve. Not financial advice.
 
 #Bitcoin #CryptoNews #FOMC #FederalReserve #CryptoExplained
 
