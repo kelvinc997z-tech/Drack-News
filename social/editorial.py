@@ -14,6 +14,7 @@ FEEDS = {
 }
 KEYWORDS = {
     'Federal Reserve rate decision': r'\b(fed|fomc|federal reserve)\b.*\b(rate|cut|hold|decision)\w*\b',
+    'Bitcoin quantum risk': r'\b(bitcoin|btc|bip[- ]?360)\b.*\bquantum\b|\bquantum\b.*\b(bitcoin|btc)\b',
     'Bitcoin ETF': r'\b(bitcoin|btc)\b.*\betfs?\b',
     'Bitcoin': r'\b(bitcoin|btc)\b',
     'Ethereum': r'\b(ethereum|ether|eth)\b',
@@ -54,7 +55,16 @@ def plan(articles, unavailable, recent=()):
         if len(outlets) >= 2:
             ranked.append((keyword, matches, len(outlets), sum(keyword.casefold() in caption.casefold() for caption in recent)))
     if ranked:
-        keyword, sources, _, _ = max(ranked, key=lambda row: (row[2], -row[3], len(row[1])))
+        keyword, sources, _, _ = max(ranked, key=lambda row: (row[2], -row[3], ' ' in row[0], len(row[1])))
+        # Show several independent outlets before additional items from any one.
+        seen = set()
+        diverse, extras = [], []
+        for article in sorted(sources, key=lambda row: row[3], reverse=True):
+            source = article[0]
+            bucket = extras if source in seen else diverse
+            bucket.append(article)
+            seen.add(source)
+        sources = diverse + extras
         line = f'{keyword} explained: what happened and why it matters for crypto.'
         kind = 'Crypto News'
     else:
@@ -63,7 +73,11 @@ def plan(articles, unavailable, recent=()):
     return {
         'format': kind, 'keyword': keyword, 'caption_first_line': line, 'screen_keyword': keyword,
         'hashtags': [tag, '#CryptoNews' if sources else '#CryptoEducation', '#DrackNews'],
-        'target_keywords': [keyword, f'{keyword} explained', f'{keyword} {kind}', f'{keyword} discussion'],
+        'target_keywords': [
+            keyword, f'{keyword} explained', f'{keyword} {kind}', f'{keyword} discussion',
+            f'{keyword} for beginners', f'{keyword} FAQ', f'{keyword} analysis', f'{keyword} Q&A',
+            f'{keyword} misconceptions', tag,
+        ],
         'sources': [{'source': s, 'title': t, 'url': u, 'published': d.isoformat()} for s, t, u, d in sources[:6]],
         'unavailable_feeds': unavailable,
     }
