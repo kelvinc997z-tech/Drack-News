@@ -20,6 +20,10 @@ on:
         default: morning
 permissions:
   contents: read
+env:
+  DRACK_START_DATE: ${{ vars.DRACK_START_DATE || '2026-12-10' }}
+  DRACK_ENABLED: ${{ vars.DRACK_ENABLED || 'true' }}
+  DRACK_CLAUDE_PUBLISH_PAUSED: ${{ vars.DRACK_CLAUDE_PUBLISH_PAUSED || 'true' }}
 concurrency:
   group: drack-master-${{ github.repository }}
   cancel-in-progress: false
@@ -39,7 +43,15 @@ jobs:
         env:
           PHASE: ${{ inputs.phase || 'morning' }}
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
-        run: python3 social/master_agent.py "$PHASE"
+        run: |
+          python3 - <<'PY_CHECK'
+          import os
+          from datetime import date
+          print(f"Kampanye mulai: {date.fromisoformat(os.environ['DRACK_START_DATE'])}")
+          print("Auto-post dijadwalkan:", os.environ['DRACK_ENABLED'] == 'true')
+          print("Handoff Claude dikonfirmasi:", os.environ['DRACK_CLAUDE_PUBLISH_PAUSED'] == 'true')
+          PY_CHECK
+          python3 social/master_agent.py "$PHASE"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -63,9 +75,6 @@ jobs:
       - name: Jalankan slot kampanye
         env:
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
-          DRACK_START_DATE: ${{ vars.DRACK_START_DATE || '2026-12-10' }}
-          DRACK_ENABLED: ${{ vars.DRACK_ENABLED || 'true' }}
-          DRACK_CLAUDE_PUBLISH_PAUSED: ${{ vars.DRACK_CLAUDE_PUBLISH_PAUSED || 'true' }}
           CRON: ${{ github.event.schedule }}
         run: |
           case "$CRON" in
@@ -84,7 +93,6 @@ jobs:
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
-          DRACK_START_DATE: ${{ vars.DRACK_START_DATE || '2026-12-10' }}
           CRON: ${{ github.event.schedule }}
         run: |
           if python3 - <<'PY_END'
