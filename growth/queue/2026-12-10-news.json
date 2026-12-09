@@ -1,0 +1,39 @@
+{
+  "story_id": "fed-rate-decision-2026-12-10",
+  "format": "Crypto News",
+  "language": "en",
+  "duration_seconds": 53.3,
+  "hook_variant": "headline-first",
+  "keyword": "Fed rate decision",
+  "caption": "Fed rate decision explained: the Fed raised its benchmark target range by 25 basis points to 4.00%–4.25%.\n\nThe vote was unanimous, and the Fed said inflation remained elevated. Higher rates can change borrowing costs and what investors can earn from safer assets. That is one reason Bitcoin traders watch the Fed.\n\nFollow @drack.news for one crypto story a day. What part of the decision should we explain next?\n\nSources: Federal Reserve, CoinDesk, Decrypt. Opening footage: Federal Reserve. Not financial advice.\n\n#Bitcoin #CryptoNews #FOMC #FederalReserve #CryptoExplained",
+  "video": "drack-fed-rate-decision-2026-12-10.mp4",
+  "video_sha256": "9b8aa43ce8544f1537473a3487a09e877e81877dea213b758668f1a42996099d",
+  "cover": "cover-fed-rate-decision-2026-12-10.jpg",
+  "cover_sha256": "e6e0d1f5e9699460b6e095329a2cc841f4959382a335255c5b393c1afee67790",
+  "verified_at": "2026-12-10T05:45:00+07:00",
+  "source_domains": [
+    "federalreserve.gov",
+    "coindesk.com",
+    "decrypt.co"
+  ],
+  "target_keywords": [
+    "Fed rate decision",
+    "Kevin Warsh",
+    "December FOMC",
+    "federal funds rate",
+    "Fed rate hike",
+    "quarter-point hike",
+    "Fed press conference",
+    "Bitcoin and interest rates",
+    "monetary policy explained",
+    "FOMC statement"
+  ],
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  }
+}
