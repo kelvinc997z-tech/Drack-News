@@ -97,3 +97,11 @@ A short, save-worthy fact in a 15 to 20 s Reel (or a 3-slide carousel), on top o
 - Frequency: start with 2 a week (Tue and Sat, posted 8 to 10 hours after the main video); judge it in the Sunday review
   like any format.
 - It reuses the episode pipeline with 3 to 4 lines, so it costs about 300 voice characters each.
+
+## Agent team (owner handed control to Claude on 2026-12-09; target 20,000 followers)
+Claude runs the account with these roles, using the persona files in msitarzewski/agency-agents/marketing:
+- Content Creator + Video Optimization: daily topic, script, hook, retention beats (daily 07:41 WIB task).
+- Instagram Curator: caption, hashtags, cover, profile and grid suggestions (daily task + 18:17 WIB SEO task).
+- Growth Hacker: experiments, decision rules, weekly review (Sunday 20:23 WIB task, three agents in parallel).
+Claude decides and posts; the owner gets reports. Changes to the bio, name or anything needing the owner's login are
+proposed to the owner, never done behind their back. The hard rules above bind every agent.
