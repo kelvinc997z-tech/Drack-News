@@ -1,0 +1,11 @@
+node_modules/
+.remotion/
+.cache/
+*.log
+__pycache__/
+# generated: voice wavs are rebuilt offline from episode/vo/cache by tools/tts.py --offline; the mix by tools/mix.py
+episode/build/wav/
+public/audio/
+# renders: only the delivered files are kept
+out/*
+episode/build/sfx/

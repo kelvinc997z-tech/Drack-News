@@ -1,0 +1,54 @@
+{
+  "title": "Can quantum computers break Bitcoin?",
+  "series": "DRACK News · Crypto FAQ #2",
+  "language": "en",
+  "composition": "DrackExplainer",
+  "fps": 30,
+  "output": {
+    "video": "out/drack_crypto_faq_02_quantum_en.mp4",
+    "srt": "out/drack_crypto_faq_02_quantum_en.srt",
+    "audio": "audio/episode_mix.flac",
+    "cover": "out/cover.png"
+  },
+  "cta": "Follow DRACK News for one crypto story a day.",
+  "disclaimer": "Education, not financial advice.",
+  "timing": {
+    "lead": 0.1,
+    "tail": 0.2,
+    "endHold": 1.6
+  },
+  "keywordProperNames": [
+    "Bitcoin",
+    "Binance",
+    "BIP-360",
+    "DRACK"
+  ],
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+    "voiceName": "Liam",
+    "model": "eleven_v4",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "style": 0.1,
+      "use_speaker_boost": true
+    },
+    "seed": 20261209,
+    "cache": "episode/vo/cache"
+  },
+  "asr": {
+    "model": "small",
+    "prompt": "Crypto 101: what is a blockchain, shared record book, blocks, fingerprint, chain, Bitcoin, every ten minutes, January 2009, DRACK News."
+  },
+  "cover": {
+    "kicker": "DRACK NEWS · CRYPTO FAQ",
+    "headline": [
+      "Can quantum break",
+      "*Bitcoin?*"
+    ],
+    "headlineSize": 88,
+    "pill": "Crypto FAQ · #2",
+    "model": "prism"
+  }
+}

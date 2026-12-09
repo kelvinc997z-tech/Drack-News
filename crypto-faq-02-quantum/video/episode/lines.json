@@ -1,0 +1,41 @@
+[
+  {
+    "id": "L01",
+    "text": "A powerful quantum computer could work out the private key from a public key, and spend the coins."
+  },
+  {
+    "id": "L02",
+    "text": "Today, bitcoin is spent with an elliptic-curve signature."
+  },
+  {
+    "id": "L03",
+    "text": "Older address formats expose a wallet's public key, which a powerful quantum computer could one day use to find the private key.",
+    "say": "Older address formats expose a wallet's public key, which a powerful quantum computer could one day use to find the private key."
+  },
+  {
+    "id": "L04",
+    "text": "Binance says there is no public evidence that Bitcoin's cryptography has been broken."
+  },
+  {
+    "id": "L05",
+    "text": "One proposal, BIP-360, already describes a new type of address.",
+    "say": "One proposal, BIP three-sixty, already describes a new type of address."
+  },
+  {
+    "id": "L06",
+    "text": "Nobody knows yet which signature scheme Bitcoin will pick, or when."
+  },
+  {
+    "id": "L07",
+    "text": "No post-quantum address type is active on Bitcoin yet."
+  },
+  {
+    "id": "L08",
+    "text": "This is education, not financial advice."
+  },
+  {
+    "id": "L09",
+    "text": "Follow DRACK News for one crypto story a day.",
+    "say": "Follow Drack News for one crypto story a day."
+  }
+]
