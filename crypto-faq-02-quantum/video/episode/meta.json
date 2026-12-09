@@ -44,10 +44,10 @@
   "cover": {
     "kicker": "DRACK NEWS · CRYPTO FAQ",
     "headline": [
-      "Can quantum break",
-      "*Bitcoin?*"
+      "Can quantum computers",
+      "break *Bitcoin?*"
     ],
-    "headlineSize": 88,
+    "headlineSize": 72,
     "pill": "Crypto FAQ · #2",
     "model": "prism"
   }
