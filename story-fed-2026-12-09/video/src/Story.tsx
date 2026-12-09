@@ -46,5 +46,4 @@ export const Story: React.FC = () => <AbsoluteFill style={{ background: BG }}>
   <div style={{ position: 'absolute', top: 1545, left: '50%', transform: 'translateX(-50%)', whiteSpace: 'nowrap', padding: '18px 40px', borderRadius: 999, color: '#fff', ...F.sans(38, 700),
     background: `linear-gradient(${PILL.hi} 0%, ${PILL.body} 45%, ${PILL.low} 100%)`, boxShadow: '0 10px 24px rgba(0,0,0,.18)' }}>Dec 9, 2026</div>
   <Img src={staticFile('brand/drack-news-horizontal-light.svg')} style={{ position: 'absolute', top: 1650, left: 410, width: 260 }} />
-  <div style={{ position: 'absolute', top: 1745, width: '100%', textAlign: 'center', ...F.sans(18, 500), color: SUB_LIGHT }}>Photo: The White House, May 22, 2026 (public domain, background removed). Source: federalreserve.gov. Not financial advice.</div>
 </AbsoluteFill>;
