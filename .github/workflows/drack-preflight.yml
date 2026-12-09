@@ -1,0 +1,22 @@
+name: DRACK API preflight
+on:
+  push:
+    branches: [agent-v2/api-integration]
+    paths:
+      - '.github/workflows/drack-preflight.yml'
+      - 'social/api.py'
+      - 'social/preflight.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  read-only:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Periksa Instagram Insights dan kuota ElevenLabs
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python3 social/preflight.py
