@@ -9,7 +9,7 @@ on:
       mode:
         description: 'Mode produksi'
         type: choice
-        options: [preview, cached, narration]
+        options: [preview, smoke, cached, narration]
         default: preview
 permissions:
   contents: read
@@ -67,7 +67,7 @@ jobs:
           PYTHONPATH=social python3 social/render_budget.py "$EPISODE/video"
           python3 "$EPISODE/video/tools/tts.py"
       - name: Pakai cache Liam
-        if: inputs.mode == 'cached'
+        if: inputs.mode == 'cached' || inputs.mode == 'smoke'
         run: python3 "$EPISODE/video/tools/tts.py" --offline
       - name: Render dan periksa Reel
         if: inputs.mode != 'preview'
@@ -81,6 +81,11 @@ jobs:
           mkdir -p public/audio
           sh tools/master_audio.sh out/mix.wav public/audio/episode_mix.flac
           export REMOTION_BROWSER="$(command -v google-chrome || command -v chromium || true)"
+          if [ "$MODE" = smoke ]; then
+            ./node_modules/.bin/remotion render DrackExplainer out/reel-smoke.mp4 --frames=0-14 --concurrency=2 --log=warn
+            ffprobe -v error -show_entries stream=width,height,r_frame_rate -of compact out/reel-smoke.mp4
+            exit 0
+          fi
           ./node_modules/.bin/remotion render DrackExplainer out/reel.mp4 --concurrency=4 --log=warn
           node tools/cover.js out/reel-cover.png
           ffmpeg -v error -y -i out/reel-cover.png -q:v 2 out/reel-cover.jpg
@@ -95,7 +100,7 @@ jobs:
               raise SystemExit('Reel perlu durasi 35–55 detik')
           PY
       - uses: actions/upload-artifact@v4
-        if: always() && inputs.mode != 'preview'
+        if: always() && (inputs.mode == 'cached' || inputs.mode == 'narration')
         with:
           name: drack-render
           path: |

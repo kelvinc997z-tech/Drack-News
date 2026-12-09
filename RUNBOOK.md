@@ -12,6 +12,10 @@ Storyteller memilih angle, hook, dan alur naskah. Video Optimization mengatur te
 
 Kampanye aktif dijadwalkan 10 Desember 2026 sampai 8 Januari 2027 WIB. Handoff publisher Claude dikonfirmasi oleh pemilik. Slot khusus Crypto FAQ #2 pada 10 Desember pukul 19.00 WIB memakai antrean yang sama dan tetap memeriksa riwayat Instagram. Jadwal reguler pagi berikutnya tetap pukul 07.45 WIB. Untuk menjeda kampanye, nonaktifkan workflow DRACK Master Agent atau atur `DRACK_ENABLED=false` pada variabel Actions.
 
+## Produksi sebelum slot tayang
+
+Job produksi harian mulai pukul 04.45 WIB pada 11 Desember. Produser menyiapkan naskah, caption, dan sumber episode, lalu menjalankan workflow `DRACK Episode Render` dengan nama folder episode. Gunakan `narration` untuk narasi Liam baru setelah cek saldo paket, atau `cached` untuk take yang tersedia. `preview` memeriksa pemasangan, tipe dan perkiraan kredit. `smoke` juga mencoba render beberapa frame dari cache. Tinjau hasil melalui artifact, lalu siapkan hosting dan manifest untuk publisher pukul 07.45 WIB.
+
 ## Kredensial dan uji baca
 
 Workflow memakai GitHub Actions environment `INSTAGRAM_ACCESS_TOKEN` yang sudah ada. Isi `INSTAGRAM_ACCESS_TOKEN` dan `ELEVENLABS_API_KEY` sebagai Actions Secrets. Instagram memakai bearer header dan ElevenLabs memakai `xi-api-key`. Script menghasilkan kode kesalahan yang aman dicatat. Gunakan `DRACK API preflight` untuk memeriksa akun, penggunaan kuota publikasi, Insights, suara Liam, model produksi dan kuota ElevenLabs. Semua permintaan preflight memakai GET. Untuk uji produksi lokal gunakan `tools/tts.py --offline` atau `--dry-run`. Penyusunan audio, Remotion, FFmpeg dan pemeriksaan Pages dapat diuji dengan cache lama.
