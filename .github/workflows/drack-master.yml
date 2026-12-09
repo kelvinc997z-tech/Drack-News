@@ -1,4 +1,5 @@
 name: DRACK Master Agent
+run-name: ${{ github.event.schedule == '0 1 * * *' && 'DRACK Evaluasi 08.00 WIB' || github.event.schedule == '45 0 * * *' && 'DRACK Crypto News 07.45 WIB' || github.event.schedule == '0 12 * * *' && 'DRACK Crypto FAQ 19.00 WIB' || 'DRACK Master Agent' }}
 on:
   push:
     branches: [agent-v2/api-integration]
@@ -9,19 +10,21 @@ on:
       - 'social/ig_report.py'
   schedule:
     - cron: '45 0 * * *'  # 07.45 WIB
-    - cron: '30 10 * * *' # 18.30 WIB
-    - cron: '0 12 10 12 *' # Slot pertama FAQ, 10 Desember pukul 19.00 WIB
+    - cron: '0 1 * * *'   # 08.00 WIB, mulai 11 Desember
+    - cron: '0 12 * * *'  # 19.00 WIB
+    - cron: '30 10 10 12 *' # SEO transisi 10 Desember
   workflow_dispatch:
     inputs:
       phase:
         description: 'Read-only test phase'
         type: choice
-        options: [morning, seo]
+        options: [morning, evaluation, faq, seo]
         default: morning
 permissions:
   contents: read
 env:
   DRACK_START_DATE: ${{ vars.DRACK_START_DATE || '2026-12-10' }}
+  DRACK_TWO_SLOT_START: '2026-12-11'
   DRACK_ENABLED: ${{ vars.DRACK_ENABLED || 'true' }}
   DRACK_CLAUDE_PUBLISH_PAUSED: ${{ vars.DRACK_CLAUDE_PUBLISH_PAUSED || 'true' }}
 concurrency:
@@ -78,8 +81,10 @@ jobs:
           CRON: ${{ github.event.schedule }}
         run: |
           case "$CRON" in
-            '45 0 * * *'|'0 12 10 12 *') python3 social/master_agent.py morning --live ;;
-            '30 10 * * *') python3 social/master_agent.py seo --live ;;
+            '45 0 * * *') python3 social/master_agent.py morning --live ;;
+            '0 1 * * *') python3 social/master_agent.py evaluation --live ;;
+            '0 12 * * *') python3 social/master_agent.py faq --live ;;
+            '30 10 10 12 *') python3 social/master_agent.py seo --live ;;
             *) exit 1 ;;
           esac
       - uses: actions/upload-artifact@v4
@@ -104,7 +109,7 @@ jobs:
               raise SystemExit(1)
           today = datetime.now(ZoneInfo('Asia/Jakarta')).date()
           day = (today - date.fromisoformat(value)).days + 1
-          evening = os.environ['CRON'] == '30 10 * * *'
+          evening = os.environ['CRON'] == '0 12 * * *'
           raise SystemExit(0 if day > 30 or day == 30 and evening else 1)
           PY_END
           then

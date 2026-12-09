@@ -15,12 +15,15 @@ from agent_state import Journal
 from api import APIError, IG, graph
 from editorial import discover, format_plan, plan
 from ig_publish import check_caption, prepare, publish
-from ig_report import ROOT, WIB, load_history, observation, report, snapshot
+from ig_report import ROOT, WIB, capture_24h_scores, load_history, observation, report, snapshot
 
 MEDIA = 'https://kelvinc997z-tech.github.io/drack-news-media'
 QUEUE = ROOT / 'growth/queue'
 OUTPUT = ROOT / 'growth/agent-output'
-SENTINEL = 'DRACK_NEWS_V2'
+SLOTS = {
+    'news': ('Crypto News', dt.time(7, 45)),
+    'faq': ('Crypto FAQ', dt.time(19)),
+}
 
 
 def campaign(today, start):
@@ -35,10 +38,15 @@ def normalize(text):
     return ' '.join(text.casefold().split())
 
 
-def duplicate(media, today, caption, topic, start):
+def slot_at(timestamp):
+    return 'faq' if timestamp.astimezone(WIB).time() >= SLOTS['faq'][1] else 'news'
+
+
+def duplicate(media, today, caption, topic, start, slot):
     for item in media:
-        published = dt.datetime.fromisoformat(item['timestamp']).astimezone(WIB).date()
-        if published == today:
+        timestamp = dt.datetime.fromisoformat(item['timestamp'])
+        published = timestamp.astimezone(WIB).date()
+        if published == today and slot_at(timestamp) == slot:
             return True
         previous = item.get('caption') or ''
         lead = normalize(previous.partition('\n')[0])
@@ -103,13 +111,28 @@ def hosted_asset(name, expected, mime):
     return url
 
 
-def release(journal, draft, today, start, now):
-    day = str(today)
+def release(journal, draft, today, start, now, slot):
+    key = f'{today}:{slot}'
+    expected_format, opening = SLOTS[slot]
+    local_now = now.astimezone(WIB)
+    if local_now.date() != today or local_now.time() < opening or slot_at(now) != slot:
+        return {}, f'Slot {expected_format} belum dibuka atau sudah berakhir.'
+    if draft.get('format') != expected_format:
+        raise RuntimeError(f'Slot ini hanya untuk {expected_format}.')
+    duration = draft.get('duration_seconds')
+    if type(duration) not in (int, float) or not (
+        59.99 <= duration <= 60.01 if slot == 'news' else 30 <= duration <= 45
+    ):
+        raise RuntimeError(f'Durasi {expected_format} tidak sesuai slot.')
+
     posts = journal.data['posts']
     if any(entry['status'] == 'pending' for entry in posts.values()):
         raise RuntimeError('Ada percobaan publikasi yang belum direkonsiliasi dengan Instagram.')
-    if day in posts:
-        return posts[day], 'Jurnal sudah mencatat slot hari ini.'
+    if key in posts:
+        return posts[key], 'Jurnal sudah mencatat slot hari ini.'
+    legacy = posts.get(str(today), {})
+    if legacy.get('format') == expected_format:
+        return legacy, 'Jurnal lama sudah mencatat format ini hari ini.'
     if any(entry['story_id'] == draft['story_id'] or entry['digest'] == draft['video_sha256'] for entry in posts.values()):
         raise RuntimeError('Cerita atau video sudah tercatat di jurnal V2.')
     caption, topic = validate_draft(draft, now)
@@ -122,15 +145,15 @@ def release(journal, draft, today, start, now):
     video = hosted_asset(draft['video'], draft['video_sha256'], 'video/mp4')
     cover = hosted_asset(draft['cover'], draft['cover_sha256'], 'image/jpeg')
     query = dict(fields='id,timestamp,caption', limit=50)
-    if duplicate(recent_media(graph(f'{IG}/media', **query), start), today, caption, topic, start):
+    if duplicate(recent_media(graph(f'{IG}/media', **query), start), today, caption, topic, start, slot):
         return {}, 'Instagram sudah memuat Reel pada slot ini atau cerita serupa.'
     container = prepare(video, cover, caption, retries=1)
     # Claim the slot durably before Instagram can receive a publish request.
     entry = dict(story_id=draft['story_id'], digest=draft['video_sha256'], status='pending', container=container,
                  video=video, format=draft['format'])
-    posts[day] = entry
+    posts[key] = entry
     journal.save()
-    if duplicate(recent_media(graph(f'{IG}/media', **query), start), today, caption, topic, start):
+    if duplicate(recent_media(graph(f'{IG}/media', **query), start), today, caption, topic, start, slot):
         entry['status'] = 'blocked'
         journal.save()
         return entry, 'Instagram menerima unggahan lain sebelum publikasi V2.'
@@ -152,71 +175,89 @@ def save_output(name, text):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('phase', choices=['morning', 'seo'])
+    parser.add_argument('phase', choices=['morning', 'faq', 'evaluation', 'seo'])
     parser.add_argument('--live', action='store_true')
     args = parser.parse_args()
     now = dt.datetime.now(dt.timezone.utc)
     today = now.astimezone(WIB).date()
     start_value = os.environ.get('DRACK_START_DATE', '')
     start = dt.date.fromisoformat(start_value) if start_value else None
+    two_slots_from = dt.date.fromisoformat(os.environ.get('DRACK_TWO_SLOT_START', '2026-12-11'))
+    legacy_day = today < two_slots_from
     if args.live and (not campaign(today, start) or not flag('DRACK_ENABLED')):
         print('Scheduler berada di luar periode aktif 30 hari atau belum diaktifkan.')
         return
-    account = None
-    media = []
-    account_error = ''
+    if args.live and ((args.phase == 'evaluation' and legacy_day) or (args.phase == 'seo' and not legacy_day)):
+        print('Slot laporan ini berada di luar tanggal jadwalnya.')
+        return
+
     try:
         account, media = snapshot()
     except APIError as error:
-        account_error = str(error)
-    journal = Journal() if args.live else None
-    research = plan(*discover(now), recent=[item.get('caption') or '' for item in media[:3]])
-    if args.phase == 'seo':
-        current = [item for item in media if dt.datetime.fromisoformat(item['timestamp']).astimezone(WIB).date() == today]
-        review = '## Cek SEO hari ini\n\n'
-        for item in current:
-            caption = (item.get('caption') or '').strip().splitlines()
-            lead = caption[0] if caption else ''
-            count = len(set(re.findall(r'(?<!\w)#[A-Za-z0-9_]+', ' '.join(caption))))
-            review += f'- {item.get("permalink", "")} memiliki {count} hashtag. Baris pertama: {lead}\n'
-        if not current:
-            review += f'- {account_error or "Belum ada Reel untuk slot hari ini."}\n'
-        tomorrow = today + dt.timedelta(days=1)
-        save_output('seo.md', review + '\n' + format_plan(research, tomorrow))
-        if journal:
-            journal.data.setdefault('seo', {})[str(tomorrow)] = research
-            journal.save()
+        save_output('daily.md', f'# DRACK News · {today} WIB\n\n- Gagal membaca akun Instagram. {error}\n')
+        if args.live:
+            sys.exit(1)
         return
 
-    previous_seo = journal.data.get('seo', {}).get(str(today)) if journal else None
-    failure = ''
-    status = 'Mode uji baca.'
-    entry = {}
-    draft_path = QUEUE / f'{today}.json'
-    draft = {}
-    if args.live:
-        if not account:
-            failure = f'Akun belum bisa diperiksa. {account_error}'
-        elif not flag('DRACK_CLAUDE_PUBLISH_PAUSED'):
-            failure = 'Perpindahan scheduler belum dikonfirmasi.'
-        elif not draft_path.exists():
-            failure = 'Tidak ada video Crypto News atau Crypto FAQ yang sudah lolos pemeriksaan untuk hari ini.'
-        else:
-            try:
-                draft = json.loads(draft_path.read_text(encoding='utf-8'))
-                entry, status = release(journal, draft, today, start, now)
-            except (APIError, RuntimeError, OSError, ValueError, KeyError) as error:
-                failure = str(error)
-    if account:
+    journal = Journal() if args.live else None
+    if journal:
+        capture_24h_scores(media, now, journal.data['posts'])
+
+    if args.phase in ('evaluation', 'seo') or (args.phase == 'morning' and legacy_day):
         history = load_history(ROOT / 'growth/daily-log.csv')
         if journal:
             history += list(journal.data['reports'].values())
-        details = report(account, media, history, now, start, journal.data['posts'] if journal else {})
+        if args.phase == 'evaluation':
+            yesterday = today - dt.timedelta(days=1)
+            save_output('daily.md', report(account, media, history, now, start,
+                                           journal.data['posts'] if journal else None, reel_day=yesterday))
+        elif args.phase == 'morning':
+            details = report(account, media, history, now, start, journal.data['posts'] if journal else None)
+            save_output('daily.md', details + '\n- Slot FAQ #2 tetap pukul 19.00 WIB.\n')
+        else:
+            recent = [
+                item for item in media
+                if dt.datetime.fromisoformat(item['timestamp']).astimezone(WIB).date() == today
+            ]
+            review = '## Cek SEO hari ini\n\n'
+            for item in recent:
+                caption = (item.get('caption') or '').strip().splitlines()
+                lead = caption[0] if caption else ''
+                count = len(set(re.findall(r'(?<!\w)#[A-Za-z0-9_]+', ' '.join(caption))))
+                review += f'- {item.get("permalink", "")} memiliki {count} hashtag. Baris pertama: {lead}\n'
+            if not recent:
+                review += '- Belum ada Reel untuk slot hari ini.\n'
+            save_output('seo-review.md', review)
+        research = plan(*discover(now), recent=[item.get('caption') or '' for item in media[:3]])
+        plan_day = today if args.phase == 'morning' else today + dt.timedelta(days=1)
+        save_output('seo.md', format_plan(research, plan_day))
         if journal:
             journal.data['reports'][str(today)] = observation(account, media, now)
-    else:
-        details = f'# DRACK News · {today} WIB\n\n- {account_error}\n'
-    details += f'\n## Slot publikasi\n\n- {failure or status}\n'
+            journal.data.setdefault('seo', {})[str(plan_day)] = research
+            journal.save()
+        return
+
+    slot = 'faq' if args.phase == 'faq' else 'news'
+    format_name, opening = SLOTS[slot]
+    draft_path = QUEUE / (f'{today}.json' if legacy_day else f'{today}-{slot}.json')
+    draft = {}
+    entry = {}
+    failure = ''
+    status = 'Mode uji baca.'
+    if args.live:
+        if not flag('DRACK_CLAUDE_PUBLISH_PAUSED'):
+            failure = 'Perpindahan scheduler belum dikonfirmasi.'
+        elif not draft_path.exists():
+            failure = f'Belum ada {format_name} yang lolos pemeriksaan untuk slot ini.'
+        else:
+            try:
+                draft = json.loads(draft_path.read_text(encoding='utf-8'))
+                entry, status = release(journal, draft, today, start, now, slot)
+            except (APIError, RuntimeError, OSError, ValueError, KeyError) as error:
+                failure = str(error)
+    details = (f'# DRACK News · {today} WIB\n\n'
+               f'## {format_name} {opening:%H.%M} WIB\n\n- {failure or status}\n'
+               f'- Followers saat cek {account["followers_count"]}.\n')
     if entry.get('video'):
         details += f'- Video {entry["video"]}\n'
     if entry.get('id'):
@@ -225,13 +266,11 @@ def main():
             details += f'- Instagram {permalink}\n'
         except APIError as error:
             details += f'- ID Instagram {entry["id"]}. Permalink belum tersedia. {error}\n'
-    targets = draft.get('target_keywords') or (previous_seo or research)['target_keywords']
-    details += '\n## Pencarian untuk target komentar manual\n\n' + '\n'.join(f'- {term}' for term in targets) + '\n'
-    save_output('daily.md', details)
-    save_output('research.md', format_plan(research, today))
-    if previous_seo:
-        save_output('planned-seo.md', format_plan(previous_seo, today))
-    if journal and account:
+    if targets := draft.get('target_keywords'):
+        details += '\n## Pencarian untuk target komentar manual\n\n'
+        details += '\n'.join(f'- {term}' for term in targets) + '\n'
+    save_output('publication.md', details)
+    if journal:
         journal.save()
     if failure:
         sys.exit(1)

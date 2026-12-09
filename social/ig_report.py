@@ -49,7 +49,19 @@ def date(row):
     return dt.datetime.fromisoformat(row['date_utc']).replace(tzinfo=dt.timezone.utc).astimezone(WIB).date()
 
 
-def report(account, media, history, now, start=None, ledger=None):
+def capture_24h_scores(media, now, ledger):
+    by_id = {entry['id']: entry for entry in ledger.values() if entry.get('id')}
+    for item in media:
+        entry = by_id.get(item['id'])
+        if entry:
+            age = (now - dt.datetime.fromisoformat(item['timestamp'])).total_seconds() / 3600
+            likes, comments = item.get('like_count'), item.get('comments_count')
+            if 20 <= age <= 29 and likes is not None and comments is not None:
+                entry.setdefault('score_24h', likes + 3 * comments)
+    return by_id
+
+
+def report(account, media, history, now, start=None, ledger=None, reel_day=None):
     today = now.astimezone(WIB).date()
     by_day = {date(row): int(row['followers']) for row in sorted(history, key=lambda row: row['date_utc'])}
     followers = account['followers_count']
@@ -70,16 +82,17 @@ def report(account, media, history, now, start=None, ledger=None):
                      + (f'{followers - baseline:+d}.' if baseline is not None else 'belum bisa dihitung.'))
         if remaining:
             lines.append(f'- Rata-rata yang dibutuhkan {max(0, TARGET - followers) / remaining:,.1f} followers per hari tersisa.')
-    by_id = {entry['id']: entry for entry in (ledger or {}).values() if entry.get('id')}
+    by_id = capture_24h_scores(media, now, ledger or {})
     scores = {}
-    lines += ['', '## Reel terbaru', '']
-    for item in media[:7]:
+    lines += ['', f'## Reel {reel_day:%d/%m/%Y} WIB' if reel_day else '## Reel terbaru', '']
+    selected = [
+        item for item in media
+        if dt.datetime.fromisoformat(item['timestamp']).astimezone(WIB).date() == reel_day
+    ] if reel_day else media[:7]
+    for item in selected:
         published = dt.datetime.fromisoformat(item['timestamp']).astimezone(WIB)
         age = (now - published).total_seconds() / 3600
         likes, comments = item.get('like_count'), item.get('comments_count')
-        entry = by_id.get(item['id'])
-        if entry and 20 <= age <= 29 and likes is not None and comments is not None:
-            entry.setdefault('score_24h', likes + 3 * comments)
         lines.append(f'- {published:%d/%m %H:%M} WIB ({age:.0f} jam), likes {likes if likes is not None else "—"}, '
                      f'komentar {comments if comments is not None else "—"}. {item.get("permalink", "")}')
         if item.get('media_product_type') == 'REELS' and 0 <= age < 72:
@@ -90,8 +103,8 @@ def report(account, media, history, now, start=None, ledger=None):
                 lines.append(f'  {detail}.')
             if unavailable:
                 lines.append(f'  Belum tersedia: {unavailable}.' + (f' {reason}.' if reason else ''))
-    if not media:
-        lines.append('- Belum ada data media.')
+    if not selected:
+        lines.append('- Belum ada Reel pada tanggal tersebut.' if reel_day else '- Belum ada data media.')
     for entry in by_id.values():
         if 'score_24h' in entry and entry.get('format'):
             scores.setdefault(entry['format'], []).append(entry['score_24h'])
