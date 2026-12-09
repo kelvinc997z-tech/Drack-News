@@ -17,11 +17,27 @@ export const Story: React.FC = () => <AbsoluteFill style={{ background: BG }}>
   <div style={{ position: 'absolute', top: 310, width: '100%', textAlign: 'center', ...F.sans(100, 700), lineHeight: 1.02, letterSpacing: -1, color: INK }}>
     <div>The Fed decides</div><div><span style={{ ...F.serif(1), fontSize: 'inherit' }}>rates today</span></div>
   </div>
-  <div style={{ position: 'absolute', top: 580, left: 300, width: 480, height: 600, borderRadius: 36, overflow: 'hidden', boxShadow: '0 30px 60px rgba(0,0,0,.25)', border: `6px solid #fff` }}>
-    <Img src={staticFile('story/warsh.jpg')} style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 30%' }} />
-    <div style={{ position: 'absolute', left: 0, right: 0, bottom: 0, padding: '60px 0 22px', textAlign: 'center', background: 'linear-gradient(transparent, rgba(0,0,0,.72))', color: '#fff', ...F.sans(34, 700) }}>
-      Kevin Warsh<div style={{ ...F.sans(24, 500), letterSpacing: 2, opacity: .85, marginTop: 4 }}>FED CHAIR</div>
-    </div>
+  {/* US flag panel (drawn in code: 13 stripes, 50 stars), Warsh cut out in front of it */}
+  <div style={{ position: 'absolute', top: 600, left: 150, width: 780, height: 560, borderRadius: 36, overflow: 'hidden', boxShadow: '0 30px 60px rgba(0,0,0,.25)', border: '6px solid #fff' }}>
+    <svg width={780} height={560} viewBox="0 0 780 560" preserveAspectRatio="none" style={{ position: 'absolute', inset: 0 }}>
+      {Array.from({ length: 13 }, (_, i) => <rect key={i} x={0} y={i * 560 / 13} width={780} height={560 / 13 + .5} fill={i % 2 ? '#FFFFFF' : '#B22234'} />)}
+      <rect x={0} y={0} width={330} height={560 * 7 / 13} fill="#3C3B6E" />
+      {Array.from({ length: 9 }, (_, r) => Array.from({ length: r % 2 ? 5 : 6 }, (_, c) => {
+        const x = 27 + c * 55 + (r % 2 ? 27.5 : 0), y = 18 + r * 30;
+        const pts = Array.from({ length: 10 }, (_, k) => { const ang = -Math.PI / 2 + k * Math.PI / 5, rr = k % 2 ? 4.2 : 10.5; return `${x + rr * Math.cos(ang)},${y + rr * Math.sin(ang)}`; }).join(' ');
+        return <polygon key={r + '-' + c} points={pts} fill="#FFFFFF" />; }))}
+      <defs><linearGradient id="wave" x1="0" x2="1" y1="0" y2="0">
+        {[0, .18, .36, .54, .72, .9, 1].map((o, i) => <stop key={i} offset={o} stopColor="#000" stopOpacity={i % 2 ? .02 : .16} />)}
+      </linearGradient></defs>
+      <rect x={0} y={0} width={780} height={560} fill="url(#wave)" />
+      <rect x={0} y={0} width={780} height={560} fill="#000" opacity={.12} />
+    </svg>
+  </div>
+  <div style={{ position: 'absolute', top: 480, left: 150, width: 780, height: 680, overflow: 'hidden', borderBottomLeftRadius: 30, borderBottomRightRadius: 30 }}>
+    <Img src={staticFile('story/warsh_cut.png')} style={{ position: 'absolute', top: 30, left: 150, width: 480, filter: 'drop-shadow(0 18px 30px rgba(0,0,0,.35))' }} />
+  </div>
+  <div style={{ position: 'absolute', top: 1085, left: 150, width: 780, textAlign: 'center' }}>
+    <span style={{ display: 'inline-block', padding: '10px 28px', borderRadius: 14, background: 'rgba(17,17,17,.82)', color: '#fff', ...F.sans(32, 700) }}>Kevin Warsh <span style={{ ...F.sans(22, 500), letterSpacing: 2, opacity: .85 }}>· FED CHAIR</span></span>
   </div>
   <Row top={1225} k="Decision" v="2:00 PM ET · 02:00 WIB" />
   <Row top={1300} k="Rate now" v="3.75% to 4.00%" />
@@ -30,5 +46,5 @@ export const Story: React.FC = () => <AbsoluteFill style={{ background: BG }}>
   <div style={{ position: 'absolute', top: 1545, left: '50%', transform: 'translateX(-50%)', whiteSpace: 'nowrap', padding: '18px 40px', borderRadius: 999, color: '#fff', ...F.sans(38, 700),
     background: `linear-gradient(${PILL.hi} 0%, ${PILL.body} 45%, ${PILL.low} 100%)`, boxShadow: '0 10px 24px rgba(0,0,0,.18)' }}>Dec 9, 2026</div>
   <Img src={staticFile('brand/drack-news-horizontal-light.svg')} style={{ position: 'absolute', top: 1650, left: 410, width: 260 }} />
-  <div style={{ position: 'absolute', top: 1745, width: '100%', textAlign: 'center', ...F.sans(18, 500), color: SUB_LIGHT }}>Photo: The White House, May 22, 2026 (public domain). Source: federalreserve.gov. Not financial advice.</div>
+  <div style={{ position: 'absolute', top: 1745, width: '100%', textAlign: 'center', ...F.sans(18, 500), color: SUB_LIGHT }}>Photo: The White House, May 22, 2026 (public domain, background removed). Source: federalreserve.gov. Not financial advice.</div>
 </AbsoluteFill>;
