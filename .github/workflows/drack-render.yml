@@ -1,0 +1,108 @@
+name: DRACK Episode Render
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: 'Folder episode, misalnya crypto-faq-02-quantum'
+        type: string
+        required: true
+      mode:
+        description: 'Mode produksi'
+        type: choice
+        options: [preview, cached, narration]
+        default: preview
+permissions:
+  contents: read
+concurrency:
+  group: drack-render-${{ github.repository }}
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    environment: INSTAGRAM_ACCESS_TOKEN
+    env:
+      EPISODE: ${{ inputs.episode }}
+      MODE: ${{ inputs.mode }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validasi episode
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          import re
+          episode = os.environ['EPISODE']
+          if not re.fullmatch(r'[a-z0-9][a-z0-9-]{1,90}', episode):
+              raise SystemExit('Nama folder episode tidak valid')
+          folder = Path(episode) / 'video'
+          meta = json.loads((folder / 'episode/meta.json').read_text())
+          if meta.get('language') != 'en' or meta.get('voice', {}).get('voiceId') != 'TX3LPaxmHKxFdv7VOQHJ':
+              raise SystemExit('Episode perlu bahasa Inggris dan suara Liam')
+          caption = (folder / 'CAPTION.md').read_text().split('# English', 1)[1].split('# Indonesia', 1)[0].strip()
+          if not caption or '@drack.news' not in caption or len(caption) > 700 or '—' in caption:
+              raise SystemExit('Caption Inggris belum layak')
+          PY
+      - name: Siapkan paket render
+        run: |
+          python3 -m pip install numpy scipy soundfile pillow faster-whisper==1.2.1 av==16.1.0
+          npm ci --no-audit --no-fund --prefix "$EPISODE/video"
+          npm run typecheck --prefix "$EPISODE/video"
+      - name: Perkirakan pemakaian narasi
+        run: python3 "$EPISODE/video/tools/tts.py" --dry-run
+      - name: Buat narasi Liam dengan batas paket
+        if: inputs.mode == 'narration'
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: |
+          PYTHONPATH=social python3 social/render_budget.py "$EPISODE/video"
+          python3 "$EPISODE/video/tools/tts.py"
+      - name: Pakai cache Liam
+        if: inputs.mode == 'cached'
+        run: python3 "$EPISODE/video/tools/tts.py" --offline
+      - name: Render dan periksa Reel
+        if: inputs.mode != 'preview'
+        run: |
+          cd "$EPISODE/video"
+          if [ "$MODE" = narration ] || [ ! -f episode/build/words.json ]; then
+            python3 tools/asr.py
+          fi
+          python3 tools/timeline.py
+          python3 tools/mix.py
+          mkdir -p public/audio
+          sh tools/master_audio.sh out/mix.wav public/audio/episode_mix.flac
+          export REMOTION_BROWSER="$(command -v google-chrome || command -v chromium || true)"
+          ./node_modules/.bin/remotion render DrackExplainer out/reel.mp4 --concurrency=4 --log=warn
+          node tools/cover.js out/reel-cover.png
+          ffmpeg -v error -y -i out/reel-cover.png -q:v 2 out/reel-cover.jpg
+          python3 tools/checks.py all --video out/reel.mp4
+          python3 - <<'PY'
+          import json
+          import subprocess
+          result = subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration',
+                                            '-of', 'json', 'out/reel.mp4'])
+          duration = float(json.loads(result)['format']['duration'])
+          if not 35 <= duration <= 55:
+              raise SystemExit('Reel perlu durasi 35–55 detik')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always() && inputs.mode != 'preview'
+        with:
+          name: drack-render
+          path: |
+            ${{ inputs.episode }}/video/out/reel.mp4
+            ${{ inputs.episode }}/video/out/reel-cover.jpg
+            ${{ inputs.episode }}/video/out/sheet_*.jpg
+            ${{ inputs.episode }}/video/out/*.srt
+            ${{ inputs.episode }}/video/CAPTION.md
+          retention-days: 14
+          if-no-files-found: ignore
