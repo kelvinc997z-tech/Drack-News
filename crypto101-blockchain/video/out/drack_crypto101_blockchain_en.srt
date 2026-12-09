@@ -1,0 +1,68 @@
+1
+00:00:00,100 --> 00:00:01,570
+What is a blockchain?
+
+2
+00:00:02,000 --> 00:00:03,830
+One sentence, one picture.
+
+3
+00:00:04,200 --> 00:00:05,170
+Let us explain.
+
+4
+00:00:05,533 --> 00:00:10,563
+A blockchain is a shared record book, and
+many computers each keep their own copy.
+
+5
+00:00:10,867 --> 00:00:13,077
+New records are packed into blocks.
+
+6
+00:00:13,627 --> 00:00:17,077
+On Bitcoin, a new block arrives
+about every 10 minutes.
+
+7
+00:00:17,433 --> 00:00:20,583
+Each block carries a fingerprint
+of the block before it,
+
+8
+00:00:20,613 --> 00:00:22,663
+so the blocks link into a chain.
+
+9
+00:00:23,000 --> 00:00:26,670
+Change one old record, and its
+fingerprint no longer matches,
+
+10
+00:00:26,760 --> 00:00:28,790
+breaking every block after it.
+
+11
+00:00:29,000 --> 00:00:33,710
+The other computers check their copies,
+spot the mismatch, and reject the change.
+
+12
+00:00:34,067 --> 00:00:37,697
+That is how the record stays honest
+without one company in charge.
+
+13
+00:00:38,067 --> 00:00:43,297
+Bitcoin's chain has grown this way,
+block by block, since January 2009.
+
+14
+00:00:43,733 --> 00:00:46,483
+This is education, not financial advice.
+
+15
+00:00:46,867 --> 00:00:49,937
+Follow DRACK News for
+one crypto story a day.
+

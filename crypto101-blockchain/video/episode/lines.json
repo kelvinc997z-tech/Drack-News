@@ -1,0 +1,13 @@
+[
+ {"id": "L01", "text": "What is a blockchain? One sentence, one picture.", "say": "What is a blockchain? One sentence, one picture."},
+ {"id": "L02b", "text": "Let us explain."},
+ {"id": "L02", "text": "A blockchain is a shared record book, and many computers each keep their own copy.", "say": "A blockchain is a shared record book, and many computers each keep their own copy."},
+ {"id": "L03", "text": "New records are packed into blocks. On Bitcoin, a new block arrives about every 10 minutes.", "say": "New records are packed into blocks. On Bitcoin, a new block arrives about every ten minutes."},
+ {"id": "L04", "text": "Each block carries a fingerprint of the block before it, so the blocks link into a chain.", "say": "Each block carries a fingerprint of the block before it, so the blocks link into a chain."},
+ {"id": "L05", "text": "Change one old record, and its fingerprint no longer matches, breaking every block after it.", "say": "Change one old record, and its fingerprint no longer matches, breaking every block after it."},
+ {"id": "L06", "text": "The other computers check their copies, spot the mismatch, and reject the change.", "say": "The other computers check their copies, spot the mismatch, and reject the change."},
+ {"id": "L07", "text": "That is how the record stays honest without one company in charge.", "say": "That is how the record stays honest without one company in charge."},
+ {"id": "L08", "text": "Bitcoin's chain has grown this way, block by block, since January 2009.", "say": "Bitcoin's chain has grown this way, block by block, since January two thousand nine."},
+ {"id": "L19", "text": "This is education, not financial advice."},
+ {"id": "L20", "text": "Follow DRACK News for one crypto story a day.", "say": "Follow Drack News for one crypto story a day."}
+]
