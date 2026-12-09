@@ -24,6 +24,10 @@ SLOTS = {
     'news': ('Crypto News', dt.time(7, 45)),
     'faq': ('Crypto FAQ', dt.time(19)),
 }
+HOOK_VARIANTS = {
+    'Crypto News': ('impact-first', 'headline-first'),
+    'Crypto FAQ': ('question-first', 'answer-first'),
+}
 
 
 def campaign(today, start):
@@ -73,6 +77,8 @@ def recent_media(first_page, start):
 def validate_draft(raw, now):
     if raw.get('format') not in ('Crypto News', 'Crypto FAQ') or raw.get('language') != 'en':
         raise RuntimeError('Format atau bahasa draft belum valid.')
+    if 'hook_variant' in raw and raw['hook_variant'] not in HOOK_VARIANTS[raw['format']]:
+        raise RuntimeError('Varian hook tidak cocok dengan format.')
     if not re.fullmatch(r'[a-z0-9][a-z0-9-]{2,79}', raw.get('story_id', '')):
         raise RuntimeError('ID cerita tidak valid.')
     for key in ('facts_checked', 'numbers', 'loudness', 'safe_area', 'contact_sheets', 'clip_rights'):
@@ -150,7 +156,7 @@ def release(journal, draft, today, start, now, slot, *, transition_day=False):
     container = prepare(video, cover, caption, retries=1)
     # Claim the slot durably before Instagram can receive a publish request.
     entry = dict(story_id=draft['story_id'], digest=draft['video_sha256'], status='pending', container=container,
-                 video=video, format=draft['format'])
+                 video=video, format=draft['format'], duration_seconds=duration, hook_variant=draft.get('hook_variant'))
     posts[key] = entry
     journal.save()
     if duplicate(recent_media(graph(f'{IG}/media', **query), start), today, caption, topic, start, slot):

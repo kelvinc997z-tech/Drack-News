@@ -18,6 +18,7 @@ CSV_FIELDS = ['date_utc', 'followers', 'following', 'posts', 'last_post_likes', 
 METRICS = {
     'views': 'tayangan', 'reach': 'jangkauan', 'saved': 'simpan',
     'shares': 'bagikan', 'ig_reels_avg_watch_time': 'waktu tonton rata-rata (ms)',
+    'follows': 'follow dari Reel',
 }
 
 
@@ -43,6 +44,19 @@ def media_insights(item):
                 continue
             return stats, str(error)
     return stats, ''
+
+
+def comparable_rates(values, duration):
+    rates = []
+    reach = values.get('reach', 0)
+    if reach > 0:
+        for name in ('follows', 'shares', 'saved'):
+            if name in values:
+                rates.append(f'{METRICS[name]} {values[name] * 1000 / reach:.1f} per 1.000 akun dijangkau')
+    if duration and 'ig_reels_avg_watch_time' in values:
+        percentage = values['ig_reels_avg_watch_time'] / (duration * 1000) * 100
+        rates.append(f'waktu tonton rata-rata {percentage:.1f}% dari durasi')
+    return rates
 
 
 def date(row):
@@ -95,12 +109,17 @@ def report(account, media, history, now, start=None, ledger=None, reel_day=None)
         likes, comments = item.get('like_count'), item.get('comments_count')
         lines.append(f'- {published:%d/%m %H:%M} WIB ({age:.0f} jam), likes {likes if likes is not None else "—"}, '
                      f'komentar {comments if comments is not None else "—"}. {item.get("permalink", "")}')
+        entry = by_id.get(item['id'], {})
+        if entry.get('hook_variant'):
+            lines.append(f'  {entry["format"]}, hook {entry["hook_variant"]}.')
         if item.get('media_product_type') == 'REELS' and 0 <= age < 72:
             values, reason = media_insights(item)
             detail = ', '.join(f'{METRICS[key]} {value}' for key, value in values.items())
             unavailable = ', '.join(label for key, label in METRICS.items() if key not in values)
             if detail:
                 lines.append(f'  {detail}.')
+            if rates := comparable_rates(values, entry.get('duration_seconds')):
+                lines.append(f'  {", ".join(rates)}.')
             if unavailable:
                 lines.append(f'  Belum tersedia: {unavailable}.' + (f' {reason}.' if reason else ''))
     if not selected:
@@ -111,15 +130,8 @@ def report(account, media, history, now, start=None, ledger=None, reel_day=None)
     lines += ['', '## Evaluasi format', '', '- Skor interaksi sekitar 24 jam = likes + 3 × komentar.']
     for kind, values in sorted(scores.items()):
         lines.append(f'- {kind} memiliki median {median(values):g} dari {len(values)} Reel.')
-    if len(scores) < 2 or any(len(values) < 3 for values in scores.values()):
-        lines.append('- Lanjutkan uji format sampai tersedia minimal tiga Reel per format.')
-    else:
-        ranked = sorted(scores, key=lambda kind: median(scores[kind]), reverse=True)
-        lead, other = (median(scores[kind]) for kind in ranked)
-        if lead > other and lead >= 1.5 * other:
-            lines.append(f'- Uji satu follow-up {ranked[0]} dan pertahankan waktu rilis agar hasil dapat dibandingkan.')
-        else:
-            lines.append('- Lanjutkan pengujian satu variabel per Reel.')
+    lines.append('- Bandingkan dua varian hook dalam format yang sama pada umur Reel yang sebanding.')
+    lines.append('- Tunggu minimal tiga Reel per varian. Nilai follow, bagikan dan simpan per 1.000 jangkauan serta persentase waktu tonton.')
     return '\n'.join(lines) + '\n'
 
 

@@ -15,6 +15,14 @@ Storyteller memilih angle, hook, dan alur naskah. Video Optimization mengatur te
 
 Handoff publisher Claude dikonfirmasi oleh pemilik. Untuk menjeda kampanye, nonaktifkan workflow DRACK Master Agent atau atur `DRACK_ENABLED=false` pada variabel Actions.
 
+## Siklus pertumbuhan Instagram
+
+- **Storyteller:** News membuka dengan hasil atau dampak yang sudah terverifikasi dalam dua detik, lalu menjelaskan satu mekanisme dan satu konsekuensi. FAQ membuka dengan pertanyaan atau jawaban singkat, memberi jawaban utama dalam delapan detik dan menjelaskan satu contoh 3D.
+- **Video Optimization:** mulai gerak objek 3D dari frame pembuka. Cek ritme, keterbacaan caption layar, safe area, dan payoff visual sebelum render final. Pertahankan Liam dan format tiap slot.
+- **Instagram Curator:** selaraskan satu keyword pada narasi, teks layar, thumbnail, dan pembuka caption. Siapkan target komentar manual yang relevan. Pilih satu CTA yang sesuai dengan seri dan pertahankan sepanjang eksperimen.
+- **Growth Hacker:** uji satu variabel per putaran, mulai dari hook. Untuk News, alternasikan `headline-first` dan `impact-first`. Untuk FAQ, alternasikan `question-first` dan `answer-first`. Catat `hook_variant` dalam manifest. Pertahankan format, rentang durasi, CTA, dan waktu rilis. Pakai sekurangnya tiga Reel per varian sebagai sinyal awal dan ulangi sebelum menetapkan pola.
+- **Laporan 08.00 WIB:** pantau pertumbuhan dan jarak target 10.000. Bandingkan Reel dari slot yang sama pada umur yang sebanding. Pantau follow per 1.000 akun dijangkau bila tersedia, bagikan per 1.000 untuk News, simpan per 1.000 untuk FAQ, dan waktu tonton sebagai persentase durasi. News kemarin berumur sekitar 24 jam dan FAQ kemarin sekitar 13 jam saat laporan pagi. Laporkan median dan ukuran sampel serta satu perubahan yang bisa dijalankan produser.
+
 ## Produksi sebelum slot tayang
 
 Produser menyiapkan naskah, caption, thumbnail, dan sumber episode, lalu menjalankan workflow `DRACK Episode Render` dengan nama folder episode. Tambahkan `episode_format` di metadata. Crypto News memakai `target_duration_seconds: 60` dan Crypto FAQ memakai rentang 30–45 detik. Gunakan `narration` untuk narasi Liam baru setelah cek saldo paket, atau `cached` untuk take yang tersedia. `preview` memeriksa pemasangan, tipe dan perkiraan kredit. `smoke` juga mencoba render beberapa frame dari cache. Tinjau hasil melalui artifact, lalu siapkan hosting dan manifest untuk publisher.
@@ -26,7 +34,7 @@ Workflow memakai GitHub Actions environment `INSTAGRAM_ACCESS_TOKEN` yang sudah 
 ## Antrean dan pengalihan scheduler
 
 1. Jalankan pemeriksaan editorial, QA video, dan verifikasi hak cuplikan. Siapkan MP4 1080×1920 dan cover JPEG dari pipeline existing. Simpan hanya media final di repositori Pages yang sudah dipakai DRACK.
-2. Sediakan `growth/queue/YYYY-MM-DD.json` dengan tanggal WIB. Contoh manifest ada di [growth/queue/README.md](growth/queue/README.md). V2 membaca ulang file dari Pages dan mencocokkan hash kedua media sebelum meminta container Instagram.
+2. Sediakan `growth/queue/YYYY-MM-DD-news.json` atau `growth/queue/YYYY-MM-DD-faq.json` dengan tanggal WIB. Contoh manifest ada di [growth/queue/README.md](growth/queue/README.md). V2 membaca ulang file dari Pages dan mencocokkan hash kedua media sebelum meminta container Instagram.
 3. Jeda publikasi Claude atau alihkan Claude menjadi produser draft. Periksa riwayat task Claude dan antreannya sebelum mengatur `DRACK_CLAUDE_PUBLISH_PAUSED=true`. Flag ini mencatat status handoff yang sudah dikonfirmasi. V2 juga mengecek media Instagram sebelum dan sesudah mencatat klaim slot.
 4. Jalankan preflight dan review hasil dengan pemilik. Pastikan saldo kredit tersedia serta pengaturan tagihan GitHub dan ElevenLabs tetap dalam budget Rp0. Atur `DRACK_START_DATE` sebagai tanggal WIB dan `DRACK_ENABLED=true` sesudah pengalihan siap. Scheduler GitHub cron berjalan dari default branch. Jalankan preview manual untuk pemeriksaan tanpa publikasi. Workflow menonaktifkan jadwal selepas slot FAQ malam hari ke-30, atau pada pemicu berikutnya bila slot akhir terlewat. Branch pengujian tetap terpisah selama fase ini.
 5. Laporan Indonesia berada di step summary dan artifact GitHub Actions. Riwayat, observasi, dan status publikasi berada pada branch privat `drack-v2-state`. Status `pending` berarti publikasi perlu direkonsiliasi terlebih dahulu memakai container ID dan media Instagram. Klaim slot dibuat sebelum panggilan publish, dan push jurnal memakai fast-forward.
