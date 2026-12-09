@@ -1,0 +1,32 @@
+{
+  "story_id": "crypto-faq-02-bitcoin-quantum",
+  "format": "Crypto FAQ",
+  "language": "en",
+  "keyword": "Bitcoin quantum risk",
+  "caption": "Bitcoin quantum risk explained: could a quantum computer break Bitcoin?\n\nA sufficiently capable quantum computer could target an exposed public key. Some older outputs and Taproot reveal a public key on-chain. BIP-360 is a proposed change to Bitcoin's output types, and it leaves post-quantum signatures to future work.\n\nSave this if you've heard the phrase “quantum risk” and want to remember what it means. What should @drack.news explain next?\n\nSources: Bitcoin BIPs and crypto.news. Not financial advice.\n\n#Bitcoin #CryptoFAQ #CryptoExplained #QuantumComputing #CryptoSecurity",
+  "publish_after": "2026-12-10T19:00:00+07:00",
+  "video": "drack_crypto_faq_02_quantum_en.mp4",
+  "video_sha256": "5b128c1cd76255bcf0d59a56801497e9adc0f082846a8a6d97dcdabfdf0df6a0",
+  "cover": "cover_crypto_faq_02_quantum.jpg",
+  "cover_sha256": "b77f34d45ad7d5646a32168667572119b51ade5fe7275e2645963360ec5dc0ea",
+  "target_keywords": [
+    "Bitcoin quantum risk",
+    "Can quantum computers break Bitcoin?",
+    "Bitcoin public key exposure",
+    "Bitcoin elliptic-curve signature",
+    "Bitcoin and post-quantum cryptography",
+    "BIP-360 explained",
+    "Bitcoin security for beginners",
+    "Pay to Merkle Root",
+    "Crypto FAQ Bitcoin",
+    "#QuantumComputing #Bitcoin"
+  ],
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  }
+}

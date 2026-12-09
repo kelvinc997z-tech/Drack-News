@@ -10,6 +10,7 @@ on:
   schedule:
     - cron: '45 0 * * *'  # 07.45 WIB
     - cron: '30 10 * * *' # 18.30 WIB
+    - cron: '0 12 10 12 *' # Slot pertama FAQ, 10 Desember pukul 19.00 WIB
   workflow_dispatch:
     inputs:
       phase:
@@ -46,7 +47,7 @@ jobs:
           path: growth/agent-output/
           retention-days: 30
   scheduled:
-    if: github.event_name == 'schedule' && vars.DRACK_ENABLED == 'true'
+    if: github.event_name == 'schedule' && (vars.DRACK_ENABLED || 'true') == 'true'
     permissions:
       contents: write
       actions: write
@@ -62,13 +63,13 @@ jobs:
       - name: Jalankan slot kampanye
         env:
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
-          DRACK_START_DATE: ${{ vars.DRACK_START_DATE }}
-          DRACK_ENABLED: ${{ vars.DRACK_ENABLED }}
-          DRACK_CLAUDE_PUBLISH_PAUSED: ${{ vars.DRACK_CLAUDE_PUBLISH_PAUSED }}
+          DRACK_START_DATE: ${{ vars.DRACK_START_DATE || '2026-12-10' }}
+          DRACK_ENABLED: ${{ vars.DRACK_ENABLED || 'true' }}
+          DRACK_CLAUDE_PUBLISH_PAUSED: ${{ vars.DRACK_CLAUDE_PUBLISH_PAUSED || 'true' }}
           CRON: ${{ github.event.schedule }}
         run: |
           case "$CRON" in
-            '45 0 * * *') python3 social/master_agent.py morning --live ;;
+            '45 0 * * *'|'0 12 10 12 *') python3 social/master_agent.py morning --live ;;
             '30 10 * * *') python3 social/master_agent.py seo --live ;;
             *) exit 1 ;;
           esac
@@ -83,7 +84,7 @@ jobs:
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
-          DRACK_START_DATE: ${{ vars.DRACK_START_DATE }}
+          DRACK_START_DATE: ${{ vars.DRACK_START_DATE || '2026-12-10' }}
           CRON: ${{ github.event.schedule }}
         run: |
           if python3 - <<'PY_END'

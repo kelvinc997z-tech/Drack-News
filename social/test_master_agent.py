@@ -39,6 +39,18 @@ class MasterAgentTest(unittest.TestCase):
         with self.assertRaisesRegex(RuntimeError, 'safe_area'):
             validate_draft(self.manifest, self.now)
 
+    @patch('master_agent.prepare')
+    @patch('master_agent.hosted_asset')
+    def test_evening_slot_stays_queued_in_the_morning(self, hosted, prepare):
+        journal = Mock(data={'posts': {}})
+        self.manifest['publish_after'] = '2026-12-10T19:00:00+07:00'
+        entry, status = release(journal, self.manifest, self.today, self.start, self.now)
+        self.assertEqual(entry, {})
+        self.assertIn('19.00 WIB', status)
+        hosted.assert_not_called()
+        prepare.assert_not_called()
+        journal.save.assert_not_called()
+
     @patch('master_agent.publish')
     @patch('master_agent.prepare', return_value='container-1')
     @patch('master_agent.hosted_asset', return_value='https://example.org/artifact')

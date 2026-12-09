@@ -10,6 +10,8 @@ Target aktif V2 adalah 10.000 followers selama 30 hari dengan anggaran tambahan 
 
 Storyteller memilih angle, hook, dan alur naskah. Video Optimization mengatur tempo, retensi, dan keterbacaan animasi. Instagram Curator menyiapkan SEO, caption, dan cover. Growth Hacker membandingkan kinerja News dan FAQ dengan skor interaksi 24 jam, jangkauan, tayangan, simpan, bagikan, dan pertumbuhan followers. Master Agent menjalankan riset kandidat, memeriksa draft, menerbitkan dari antrean, dan membuat laporan. Pengembangan naskah final, model 3D baru, render, pemeriksaan sumber, dan hosting final masih memerlukan produser atau job produksi yang memasok antrean.
 
+Kampanye aktif dijadwalkan 10 Desember 2026 sampai 8 Januari 2027 WIB. Handoff publisher Claude dikonfirmasi oleh pemilik. Slot khusus Crypto FAQ #2 pada 10 Desember pukul 19.00 WIB memakai antrean yang sama dan tetap memeriksa riwayat Instagram. Jadwal reguler pagi berikutnya tetap pukul 07.45 WIB. Untuk menjeda kampanye, nonaktifkan workflow DRACK Master Agent atau atur `DRACK_ENABLED=false` pada variabel Actions.
+
 ## Kredensial dan uji baca
 
 Workflow memakai GitHub Actions environment `INSTAGRAM_ACCESS_TOKEN` yang sudah ada. Isi `INSTAGRAM_ACCESS_TOKEN` dan `ELEVENLABS_API_KEY` sebagai Actions Secrets. Instagram memakai bearer header dan ElevenLabs memakai `xi-api-key`. Script menghasilkan kode kesalahan yang aman dicatat. Gunakan `DRACK API preflight` untuk memeriksa akun, penggunaan kuota publikasi, Insights, suara Liam, model produksi dan kuota ElevenLabs. Semua permintaan preflight memakai GET. Untuk uji produksi lokal gunakan `tools/tts.py --offline` atau `--dry-run`. Penyusunan audio, Remotion, FFmpeg dan pemeriksaan Pages dapat diuji dengan cache lama.

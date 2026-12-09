@@ -113,6 +113,12 @@ def release(journal, draft, today, start, now):
     if any(entry['story_id'] == draft['story_id'] or entry['digest'] == draft['video_sha256'] for entry in posts.values()):
         raise RuntimeError('Cerita atau video sudah tercatat di jurnal V2.')
     caption, topic = validate_draft(draft, now)
+    if 'publish_after' in draft:
+        earliest = dt.datetime.fromisoformat(draft['publish_after'])
+        if earliest.tzinfo is None or earliest.astimezone(WIB).date() != today:
+            raise RuntimeError('Waktu publikasi perlu memakai zona waktu dan tanggal manifest WIB.')
+        if now < earliest:
+            return {}, f'Publikasi menunggu slot {earliest.astimezone(WIB):%H.%M} WIB.'
     video = hosted_asset(draft['video'], draft['video_sha256'], 'video/mp4')
     cover = hosted_asset(draft['cover'], draft['cover_sha256'], 'image/jpeg')
     query = dict(fields='id,timestamp,caption', limit=50)
@@ -210,7 +216,7 @@ def main():
             journal.data['reports'][str(today)] = observation(account, media, now)
     else:
         details = f'# DRACK News · {today} WIB\n\n- {account_error}\n'
-    details += f'\n## Slot pagi\n\n- {failure or status}\n'
+    details += f'\n## Slot publikasi\n\n- {failure or status}\n'
     if entry.get('video'):
         details += f'- Video {entry["video"]}\n'
     if entry.get('id'):
