@@ -1,0 +1,54 @@
+[
+  {
+    "id": "L01",
+    "text": "Stock trades could settle the same day."
+  },
+  {
+    "id": "L02",
+    "text": "Nasdaq tokenized stocks are behind that idea."
+  },
+  {
+    "id": "L03",
+    "text": "The proposed venue is called Latitude ATS.",
+    "say": "The proposed venue is called Latitude A T S."
+  },
+  {
+    "id": "L04",
+    "text": "Nasdaq is aiming for the second quarter of 2027, subject to regulatory approval.",
+    "say": "Nasdaq is aiming for the second quarter of twenty twenty-seven, subject to regulatory approval."
+  },
+  {
+    "id": "L05",
+    "text": "Think of a token as a digital version of an actual share."
+  },
+  {
+    "id": "L06",
+    "text": "The company decides whether and how its shares are tokenized."
+  },
+  {
+    "id": "L07",
+    "text": "When the token moves, the underlying share moves, and the official shareholder record stays with the company or its transfer agent."
+  },
+  {
+    "id": "L08",
+    "text": "Settlement is when the buyer gets the share and the seller gets the cash."
+  },
+  {
+    "id": "L09",
+    "text": "Nasdaq tested that flow on the Canton Network with BNY and Payward, Kraken’s parent company.",
+    "say": "Nasdaq tested that flow on the Canton Network with B N Y and Payward, Kraken’s parent company."
+  },
+  {
+    "id": "L10",
+    "text": "That was a simulation. The venue still needs approval, so watch for that next."
+  },
+  {
+    "id": "L11",
+    "text": "Not financial advice."
+  },
+  {
+    "id": "L12",
+    "text": "Follow DRACK News for one crypto story a day.",
+    "say": "Follow Drack News for one crypto story a day."
+  }
+]

@@ -1,0 +1,60 @@
+{
+  "title": "Nasdaq tokenized stocks",
+  "series": "DRACK Crypto News",
+  "language": "en",
+  "composition": "DrackExplainer",
+  "fps": 30,
+  "output": {
+    "video": "out/reel.mp4",
+    "srt": "out/nasdaq-latitude-en.srt",
+    "audio": "audio/episode_mix.flac",
+    "cover": "out/cover.png"
+  },
+  "cta": "Follow DRACK News for one crypto story a day.",
+  "disclaimer": "Not financial advice.",
+  "timing": {
+    "lead": 0.1,
+    "tail": 0.2,
+    "endHold": 1.6
+  },
+  "keywordProperNames": [
+    "Nasdaq",
+    "Latitude",
+    "ATS",
+    "BNY",
+    "Payward",
+    "Kraken",
+    "Canton",
+    "DRACK"
+  ],
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+    "voiceName": "Liam",
+    "model": "eleven_multilingual_v2",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "style": 0.1,
+      "use_speaker_boost": true
+    },
+    "seed": 20261211,
+    "cache": "episode/vo/cache"
+  },
+  "asr": {
+    "model": "small",
+    "prompt": "Nasdaq plans Latitude ATS for tokenized stocks. Nasdaq Equity Tokens, BNY, Payward, Kraken, Canton Network, same-day settlement, DRACK News."
+  },
+  "cover": {
+    "kicker": "DRACK NEWS · CRYPTO NEWS",
+    "headline": [
+      "Nasdaq",
+      "tokenized *stocks*"
+    ],
+    "headlineSize": 86,
+    "pill": "SAME-DAY SETTLEMENT?",
+    "model": "equity"
+  },
+  "episode_format": "Crypto News",
+  "target_duration_seconds": 60
+}
