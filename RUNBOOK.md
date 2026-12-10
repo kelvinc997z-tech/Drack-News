@@ -33,6 +33,8 @@ Workflow memakai GitHub Actions environment `INSTAGRAM_ACCESS_TOKEN` yang sudah 
 
 ## Antrean dan pengalihan scheduler
 
+Otomatisasi Codex **Cek dan pulihkan slot DRACK** memeriksa slot pagi dan laporan pada 08.10 WIB serta FAQ pada 19.10 WIB selama kampanye. Jika pemicu utama terlewat dan Reel hari itu siap, jalankan publisher GitHub yang sama dengan `phase=morning` dan `recover_morning=true`, atau `phase=faq` dan `recover_faq=true`. Tunggu run aktif dan rekonsiliasi status jurnal `pending` sebelum percobaan baru. Evaluasi yang terlewat bisa dibuat lewat `phase=evaluation` dalam mode baca. Catat hasil dan permalink Instagram setelah penerbitan terkonfirmasi.
+
 1. Jalankan pemeriksaan editorial, QA video, dan verifikasi hak cuplikan. Siapkan MP4 1080×1920 dan cover JPEG dari pipeline existing. Simpan hanya media final di repositori Pages yang sudah dipakai DRACK.
 2. Sediakan `growth/queue/YYYY-MM-DD-news.json` atau `growth/queue/YYYY-MM-DD-faq.json` dengan tanggal WIB. Contoh manifest ada di [growth/queue/README.md](growth/queue/README.md). V2 membaca ulang file dari Pages dan mencocokkan hash kedua media sebelum meminta container Instagram.
 3. Jeda publikasi Claude atau alihkan Claude menjadi produser draft. Periksa riwayat task Claude dan antreannya sebelum mengatur `DRACK_CLAUDE_PUBLISH_PAUSED=true`. Flag ini mencatat status handoff yang sudah dikonfirmasi. V2 juga mengecek media Instagram sebelum dan sesudah mencatat klaim slot.
