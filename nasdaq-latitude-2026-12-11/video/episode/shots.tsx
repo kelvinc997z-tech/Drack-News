@@ -14,7 +14,7 @@ const ShotCard = ({ t, d, dark, title, detail, visual, kicker }: ShotProps & {
   const sub = dark ? SUB_DARK : SUB_LIGHT;
   return <>
     <Stage dark={dark} cam={push(t, d, 8.8, 8.3)} target={[0, .55, 0]}>
-      <group position={[0, .67 + swing, 0]} rotation={[.04, -.26 + t * .13, -.15]}>
+      <group position={[0, .77 + swing, 0]} scale={.66} rotation={[.04, -.26 + t * .13, -.15]}>
         {visual !== 'token' && <group position={[visual === 'settlement' ? lerp(-.77, -.34, move) : -.10, 0, 0]}>
           <Slab size={.88} lines />
         </group>}
@@ -39,7 +39,8 @@ const S03: React.FC<ShotProps> = p => <ShotCard {...p} dark title="Latitude ATS"
 const S04: React.FC<ShotProps> = p => <ShotCard {...p} dark={false} title="Q2 2027 target" detail="Subject to regulatory approval" visual="stack" />;
 const S05: React.FC<ShotProps> = p => <ShotCard {...p} dark title="One share" detail="Represented as a digital token" visual="settlement" />;
 const S06: React.FC<ShotProps> = p => <ShotCard {...p} dark={false} title="Issuer control" detail="Companies decide whether and how" visual="share" />;
-const S07: React.FC<ShotProps> = p => <ShotCard {...p} dark title="The share moves" detail="Official records still apply" visual="stack" />;
+const S07: React.FC<ShotProps> = p => <ShotCard {...p} dark title="The share moves" detail="The token represents the share" visual="stack" />;
+const S07b: React.FC<ShotProps> = p => <ShotCard {...p} dark={false} title="Shareholder record" detail="Issuer or transfer agent" visual="share" />;
 const S08: React.FC<ShotProps> = p => <ShotCard {...p} dark={false} title="Share and cash" detail="What settlement completes" visual="settlement" />;
 const S09: React.FC<ShotProps> = p => <ShotCard {...p} dark title="Canton Network" detail="Pilot with BNY and Payward" visual="token" />;
 const S10: React.FC<ShotProps> = p => <ShotCard {...p} dark={false} title="Test completed" detail="Regulatory approval still needed" visual="stack" />;
@@ -66,6 +67,7 @@ export const SHOTS: Shot[] = [
   { id: 'S05', at: cut('L05'), dark: true, C: S05 },
   { id: 'S06', at: cut('L06'), dark: false, C: S06 },
   { id: 'S07', at: cut('L07'), dark: true, C: S07 },
+  { id: 'S07b', at: cut('L07', 'official'), dark: false, C: S07b },
   { id: 'S08', at: cut('L08'), dark: false, C: S08 },
   { id: 'S09', at: cut('L09'), dark: true, C: S09 },
   { id: 'S10', at: cut('L10'), dark: false, C: S10 },

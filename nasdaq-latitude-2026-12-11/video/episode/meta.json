@@ -14,8 +14,9 @@
   "disclaimer": "Not financial advice.",
   "timing": {
     "lead": 0.1,
-    "tail": 0.2,
-    "endHold": 1.6
+    "tail": 0.38,
+    "endHold": 1.6,
+    "narrationTempo": 0.9
   },
   "keywordProperNames": [
     "Nasdaq",
