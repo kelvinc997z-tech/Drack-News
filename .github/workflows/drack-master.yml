@@ -24,6 +24,10 @@ on:
         description: 'Publish today’s queued morning Reel if its scheduled run was missed'
         type: boolean
         default: false
+      recover_faq:
+        description: 'Publish today’s queued evening FAQ if its scheduled run was missed'
+        type: boolean
+        default: false
 permissions:
   contents: read
 env:
@@ -36,7 +40,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   preview:
-    if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && !inputs.recover_morning)
+    if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && !inputs.recover_morning && !inputs.recover_faq)
     runs-on: ubuntu-latest
     timeout-minutes: 5
     environment: INSTAGRAM_ACCESS_TOKEN
@@ -70,7 +74,8 @@ jobs:
       (vars.DRACK_ENABLED || 'true') == 'true' &&
       (github.event_name == 'schedule' ||
       (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' &&
-      inputs.recover_morning && inputs.phase == 'morning'))
+      ((inputs.recover_morning && !inputs.recover_faq && inputs.phase == 'morning') ||
+      (inputs.recover_faq && !inputs.recover_morning && inputs.phase == 'faq'))))
     permissions:
       contents: write
       actions: write
@@ -86,7 +91,7 @@ jobs:
       - name: Jalankan slot kampanye
         env:
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
-          CRON: ${{ github.event.schedule || '45 0 * * *' }}
+          CRON: ${{ github.event.schedule || (inputs.recover_faq && '0 12 * * *' || '45 0 * * *') }}
         run: |
           case "$CRON" in
             '45 0 * * *') python3 social/master_agent.py morning --live ;;
