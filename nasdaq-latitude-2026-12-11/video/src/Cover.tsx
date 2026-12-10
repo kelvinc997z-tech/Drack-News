@@ -33,6 +33,9 @@ export const Cover: React.FC = () => {
     <div style={{ position: 'absolute', top: 400, width: '100%', textAlign: 'center', ...F.sans(c.headlineSize ?? 104, 700), lineHeight: 1.02, letterSpacing: -1, color: INK }}>
       {c.headline.map((l: string, i: number) => <div key={i}>{rich(l)}</div>)}
     </div>
+    <Img src={staticFile('brand/nasdaq-press-logo.jpg')} style={{
+      position: 'absolute', top: 632, left: 423, width: 210, padding: 12, backgroundColor: '#fff',
+    }} />
     <div style={{ position: 'absolute', top: 1450, left: '50%', transform: 'translateX(-50%)', whiteSpace: 'nowrap', padding: '22px 46px', borderRadius: 999,
       color: '#fff', ...F.sans(46, 700), letterSpacing: 1, background: `linear-gradient(${PILL.hi} 0%, ${PILL.body} 45%, ${PILL.low} 100%)`, boxShadow: '0 10px 24px rgba(0,0,0,.18)' }}>{c.pill}</div>
     <Img src={staticFile('brand/drack-news-horizontal-light.svg')} style={{ position: 'absolute', top: 1570, left: 390, width: 300 }} />

@@ -34,7 +34,12 @@ const ShotCard = ({ t, d, dark, title, detail, visual, kicker }: ShotProps & {
 };
 
 const S01: React.FC<ShotProps> = p => <ShotCard {...p} dark title="Same-day settlement" detail="For tokenized stocks?" visual="settlement" kicker="DRACK CRYPTO NEWS" />;
-const S02: React.FC<ShotProps> = p => <ShotCard {...p} dark={false} title="Nasdaq tokenized stocks" detail="A proposed trading venue" visual="share" />;
+const S02: React.FC<ShotProps> = p => <>
+  <ShotCard {...p} dark={false} title="Nasdaq tokenized stocks" detail="A proposed trading venue" visual="share" />
+  <Img src={staticFile('brand/nasdaq-press-logo.jpg')} style={{
+    position: 'absolute', left: 397, top: 347, width: 210, padding: 12, backgroundColor: '#fff',
+  }} />
+</>;
 const S03: React.FC<ShotProps> = p => <ShotCard {...p} dark title="Latitude ATS" detail="Issuer-sponsored equities" visual="token" />;
 const S04: React.FC<ShotProps> = p => <ShotCard {...p} dark={false} title="Q2 2027 target" detail="Subject to regulatory approval" visual="stack" />;
 const S05: React.FC<ShotProps> = p => <ShotCard {...p} dark title="One share" detail="Represented as a digital token" visual="settlement" />;
