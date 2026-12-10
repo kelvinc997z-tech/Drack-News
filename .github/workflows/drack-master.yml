@@ -20,6 +20,10 @@ on:
         type: choice
         options: [morning, evaluation, faq, seo]
         default: morning
+      recover_morning:
+        description: 'Publish today’s queued morning Reel if its scheduled run was missed'
+        type: boolean
+        default: false
 permissions:
   contents: read
 env:
@@ -32,7 +36,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   preview:
-    if: github.event_name == 'workflow_dispatch' || github.event_name == 'push'
+    if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && !inputs.recover_morning)
     runs-on: ubuntu-latest
     timeout-minutes: 5
     environment: INSTAGRAM_ACCESS_TOKEN
@@ -62,7 +66,11 @@ jobs:
           path: growth/agent-output/
           retention-days: 30
   scheduled:
-    if: github.event_name == 'schedule' && (vars.DRACK_ENABLED || 'true') == 'true'
+    if: >-
+      (vars.DRACK_ENABLED || 'true') == 'true' &&
+      (github.event_name == 'schedule' ||
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' &&
+      inputs.recover_morning && inputs.phase == 'morning'))
     permissions:
       contents: write
       actions: write
@@ -78,7 +86,7 @@ jobs:
       - name: Jalankan slot kampanye
         env:
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
-          CRON: ${{ github.event.schedule }}
+          CRON: ${{ github.event.schedule || '45 0 * * *' }}
         run: |
           case "$CRON" in
             '45 0 * * *') python3 social/master_agent.py morning --live ;;
@@ -95,7 +103,7 @@ jobs:
           if-no-files-found: ignore
           retention-days: 30
       - name: Akhiri jadwal setelah kampanye
-        if: always()
+        if: always() && github.event_name == 'schedule'
         env:
           GH_TOKEN: ${{ github.token }}
           CRON: ${{ github.event.schedule }}
