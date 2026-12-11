@@ -1,0 +1,32 @@
+[
+  {
+    "id": "L01",
+    "text": "Why do Ethereum gas fees change?"
+  },
+  {
+    "id": "L02",
+    "text": "Gas measures the work a transaction needs. You pay for that work in ETH.",
+    "say": "Gas measures the work a transaction needs. You pay for that work in E T H."
+  },
+  {
+    "id": "L03",
+    "text": "Think of a simple transfer and a token swap. A swap can take more work."
+  },
+  {
+    "id": "L04",
+    "text": "Even the same transfer can cost more later. When blocks stay busy, the base fee can rise."
+  },
+  {
+    "id": "L05",
+    "text": "A tip can also encourage a validator to include your transaction."
+  },
+  {
+    "id": "L06",
+    "text": "Save this for the next time your wallet shows a gas estimate."
+  },
+  {
+    "id": "L07",
+    "text": "Follow DRACK News for simple crypto answers.",
+    "say": "Follow Drack News for simple crypto answers."
+  }
+]

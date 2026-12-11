@@ -1,0 +1,7 @@
+# Ethereum gas fees · 12 December 2026 WIB
+
+- [Ethereum developer documentation](https://ethereum.org/en/developers/docs/gas/) and [source in the official documentation repository](https://github.com/ethereum/ethereum-org-website/blob/dev/public/content/developers/docs/gas/index.md): gas measures computational effort. Fees are paid in ETH. A complex smart contract interaction can use more gas than a simple transfer. The fee is gas used multiplied by the sum of the base fee and priority fee.
+- [Ethereum EIP-1559 specification](https://eips.ethereum.org/EIPS/eip-1559): the base fee rises when the previous block uses more gas than its target. The priority fee provides an incentive to include a transaction. The current Ethereum documentation refers to validators.
+- Example: a simple ETH transfer versus a token swap on Ethereum mainnet. The comparison illustrates work, without treating either quote as a live price. The wallet fee estimate is recapped without promising a fixed charge.
+- Design: in-house DRACK assets and the original profile logo at `brand/logo/drack-news-icon.png`. Ethereum is named in type, with neutral DRACK blocks and documents as illustrations.
+- Experiment: question-first after an answer-first Seed Phrase episode. Test whether a concrete fee question improves watch percentage and saves per 1,000 reach at around 24 hours. Preserve the FAQ CTA and 19.00 WIB slot. Compare at least three Reels per variant before interpreting a pattern.

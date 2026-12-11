@@ -1,0 +1,54 @@
+{
+  "title": "What are Ethereum gas fees?",
+  "series": "DRACK Crypto FAQ",
+  "language": "en",
+  "composition": "DrackExplainer",
+  "fps": 30,
+  "output": {
+    "video": "out/reel.mp4",
+    "srt": "out/ethereum-gas-fees-en.srt",
+    "audio": "audio/episode_mix.flac",
+    "cover": "out/cover.png"
+  },
+  "cta": "Follow DRACK News for simple crypto answers.",
+  "disclaimer": "Not financial advice.",
+  "timing": {
+    "lead": 0.1,
+    "tail": 0.22,
+    "endHold": 1.8
+  },
+  "keywordProperNames": [
+    "Ethereum",
+    "ETH",
+    "DRACK"
+  ],
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+    "voiceName": "Liam",
+    "model": "eleven_multilingual_v2",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "style": 0.1,
+      "use_speaker_boost": true
+    },
+    "seed": 20261215,
+    "cache": "episode/vo/cache"
+  },
+  "asr": {
+    "model": "small",
+    "prompt": "Ethereum gas fees, ETH, network fees, transaction, swap, base fee, tip, validators, DRACK News."
+  },
+  "cover": {
+    "kicker": "DRACK NEWS \u00b7 CRYPTO FAQ",
+    "headline": [
+      "What are",
+      "*Ethereum gas fees*?"
+    ],
+    "headlineSize": 77,
+    "pill": "WHY THE FEE CHANGES",
+    "model": "block"
+  },
+  "episode_format": "Crypto FAQ"
+}
