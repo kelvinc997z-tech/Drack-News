@@ -24,6 +24,8 @@ SLOTS = {
     'news': ('Crypto News', dt.time(7, 45)),
     'faq': ('Crypto FAQ', dt.time(19)),
 }
+# Owner-requested exception for the December 11 FAQ-first release.
+FAQ_FIRST_DAY = dt.date(2026, 12, 11)
 HOOK_VARIANTS = {
     'Crypto News': ('impact-first', 'headline-first'),
     'Crypto FAQ': ('question-first', 'answer-first'),
@@ -42,8 +44,22 @@ def normalize(text):
     return ' '.join(text.casefold().split())
 
 
+def scheduled_slot(day, phase):
+    if day == FAQ_FIRST_DAY:
+        return 'faq' if phase == 'morning' else 'news'
+    return 'news' if phase == 'morning' else 'faq'
+
+
+def publication_opening(day, slot):
+    earlier_format = scheduled_slot(day, 'morning')
+    earlier, later = SLOTS['news'][1], SLOTS['faq'][1]
+    return earlier if slot == earlier_format else later
+
+
 def slot_at(timestamp):
-    return 'faq' if timestamp.astimezone(WIB).time() >= SLOTS['faq'][1] else 'news'
+    local = timestamp.astimezone(WIB)
+    phase = 'faq' if local.time() >= SLOTS['faq'][1] else 'morning'
+    return scheduled_slot(local.date(), phase)
 
 
 def duplicate(media, today, caption, topic, start, slot):
@@ -119,7 +135,8 @@ def hosted_asset(name, expected, mime):
 
 def release(journal, draft, today, start, now, slot, *, transition_day=False):
     key = f'{today}:{slot}'
-    expected_format, opening = SLOTS[slot]
+    expected_format = SLOTS[slot][0]
+    opening = publication_opening(today, slot)
     local_now = now.astimezone(WIB)
     if local_now.date() != today or local_now.time() < opening or slot_at(now) != slot:
         return {}, f'Slot {expected_format} belum dibuka atau sudah berakhir.'
@@ -136,6 +153,10 @@ def release(journal, draft, today, start, now, slot, *, transition_day=False):
         raise RuntimeError('Ada percobaan publikasi yang belum direkonsiliasi dengan Instagram.')
     if key in posts:
         return posts[key], 'Jurnal sudah mencatat slot hari ini.'
+    if today == FAQ_FIRST_DAY and slot == 'news':
+        earlier = posts.get(f'{today}:faq', {})
+        if earlier.get('status') != 'published':
+            raise RuntimeError('Crypto News malam ini menunggu FAQ hari ini terbit.')
     legacy = posts.get(str(today), {})
     if legacy.get('format') == expected_format:
         return legacy, 'Jurnal lama sudah mencatat format ini hari ini.'
@@ -240,8 +261,9 @@ def main():
             journal.save()
         return
 
-    slot = 'faq' if args.phase == 'faq' else 'news'
-    format_name, opening = SLOTS[slot]
+    slot = scheduled_slot(today, args.phase)
+    format_name = SLOTS[slot][0]
+    opening = publication_opening(today, slot)
     draft_path = QUEUE / (f'{today}.json' if legacy_day and slot == 'faq' else f'{today}-{slot}.json')
     draft = {}
     entry = {}
