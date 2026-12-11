@@ -1,0 +1,39 @@
+{
+  "story_id": "goldman-bitcoin-etf-2026-12-12",
+  "format": "Crypto News",
+  "language": "en",
+  "duration_seconds": 60.0,
+  "hook_variant": "headline-first",
+  "keyword": "Goldman Bitcoin ETF",
+  "caption": "Goldman Bitcoin ETF explained: Goldman Sachs requested withdrawal of its proposed Bitcoin Premium Income ETF before it launched.\n\nThe fund planned to use Bitcoin-linked products and covered calls for monthly distributions. The filing gave no public reason for the withdrawal. Goldman recently acquired NEOS, which already offers a separate Bitcoin income ETF.\n\nFollow @drack.news for one crypto story a day.\n\nSources: SEC EDGAR, CoinDesk and Cointelegraph. Not financial advice.\n\n#Bitcoin #BitcoinETF #GoldmanSachs #CryptoNews #CryptoExplained",
+  "video": "drack-goldman-bitcoin-etf-2026-12-12.mp4",
+  "video_sha256": "fc7a3aa07fe47f2b0d036447348470ba48656093b95e75f62358a53f95ffbee9",
+  "cover": "cover-goldman-bitcoin-etf-2026-12-12.jpg",
+  "cover_sha256": "9a820fc216821741e893bae16cddd52b55771231c769bfdf3fb574b8d0973d68",
+  "verified_at": "2026-12-12T04:48:30+07:00",
+  "source_domains": [
+    "sec.gov",
+    "coindesk.com",
+    "cointelegraph.com"
+  ],
+  "target_keywords": [
+    "Goldman Bitcoin ETF",
+    "Goldman Sachs Bitcoin Premium Income ETF",
+    "Bitcoin ETF withdrawal",
+    "SEC Form AW",
+    "Bitcoin covered call ETF",
+    "NEOS Bitcoin High Income ETF",
+    "Bitcoin income funds",
+    "Bitcoin ETF explained",
+    "covered calls for beginners",
+    "crypto ETF news"
+  ],
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  }
+}
