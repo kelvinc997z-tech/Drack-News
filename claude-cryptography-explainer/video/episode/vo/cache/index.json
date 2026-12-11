@@ -1,0 +1,74 @@
+{
+ "L01": {
+  "key": "e7f10337c6fd45df",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Claude cryptography rules changed. Anthropic restricted work aimed at breaking widely used cryptography."
+ },
+ "L02": {
+  "key": "9a99b7f94da415ae",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "The restrictions cover new or improved ways to break current standards and post-quantum alternatives."
+ },
+ "L03": {
+  "key": "e53a472907857239",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Adding encryption to an app and fixing bugs in cryptography code are still intended to be allowed."
+ },
+ "L04": {
+  "key": "f2460d03a993e4dd",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Bitcoin uses digital signatures to verify who can authorize spending."
+ },
+ "L05": {
+  "key": "6615a04dfe46a635",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Anthropic announced a policy change. It did not report that Bitcoin signatures had been broken."
+ },
+ "L06": {
+  "key": "43cca0e7c2f900b9",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Follow Drack News for simple crypto answers."
+ }
+}
