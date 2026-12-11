@@ -1,0 +1,98 @@
+{
+ "L01": {
+  "key": "ac5796c46eea3632",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Goldman Sachs withdrew its proposed Bitcoin income ETF."
+ },
+ "L02": {
+  "key": "62471ae5aa283ebe",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "The Goldman Bitcoin ETF was called the Bitcoin Premium Income ETF. The withdrawal filing says no shares in the proposed fund were sold."
+ },
+ "L03": {
+  "key": "a96ce2ba9cf62ed0",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "The plan was to get Bitcoin exposure through investment products that track the price, along with options."
+ },
+ "L04": {
+  "key": "d56588c552611ff8",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Those options were meant to collect premiums and help generate monthly distributions."
+ },
+ "L05": {
+  "key": "c26cdd87befc8fc9",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Here is the trade-off. A covered call earns a premium, but it can limit gains when the underlying investment rises."
+ },
+ "L06": {
+  "key": "1a611f17f1a62478",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "The withdrawal came after Goldman completed its acquisition of Neos Investments, which already offers a Bitcoin income E T F."
+ },
+ "L07": {
+  "key": "0a10559533b75372",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Those are two separate products. Goldman gave no public reason in the filing for dropping the proposed fund."
+ },
+ "L08": {
+  "key": "1631ba240d1036fd",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "The takeaway is that this particular Bitcoin income fund did not launch. Follow Drack News for one crypto story a day."
+ }
+}

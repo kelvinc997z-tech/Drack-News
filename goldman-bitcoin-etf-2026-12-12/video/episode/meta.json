@@ -14,9 +14,9 @@
   "disclaimer": "Not financial advice.",
   "timing": {
     "lead": 0.1,
-    "tail": 0.23,
+    "tail": 0.27,
     "endHold": 1.7,
-    "narrationTempo": 0.96
+    "narrationTempo": 0.93
   },
   "keywordProperNames": [
     "Goldman",
