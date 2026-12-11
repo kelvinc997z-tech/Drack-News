@@ -1,0 +1,27 @@
+[
+  {
+    "id": "L01",
+    "text": "Claude cryptography rules changed. Anthropic restricted work aimed at breaking widely used cryptography."
+  },
+  {
+    "id": "L02",
+    "text": "The restrictions cover new or improved ways to break current standards and post-quantum alternatives."
+  },
+  {
+    "id": "L03",
+    "text": "Adding encryption to an app and fixing bugs in cryptography code are still intended to be allowed."
+  },
+  {
+    "id": "L04",
+    "text": "Bitcoin uses digital signatures to verify who can authorize spending."
+  },
+  {
+    "id": "L05",
+    "text": "Anthropic announced a policy change. It did not report that Bitcoin signatures had been broken."
+  },
+  {
+    "id": "L06",
+    "text": "Follow DRACK News for simple crypto answers.",
+    "say": "Follow Drack News for simple crypto answers."
+  }
+]
