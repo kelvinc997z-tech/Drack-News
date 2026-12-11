@@ -1,0 +1,61 @@
+{
+  "title": "Goldman Bitcoin ETF withdrawn",
+  "series": "DRACK Crypto News",
+  "language": "en",
+  "composition": "DrackExplainer",
+  "fps": 30,
+  "output": {
+    "video": "out/reel.mp4",
+    "srt": "out/goldman-bitcoin-etf-en.srt",
+    "audio": "audio/episode_mix.flac",
+    "cover": "out/cover.png"
+  },
+  "cta": "Follow DRACK News for one crypto story a day.",
+  "disclaimer": "Not financial advice.",
+  "timing": {
+    "lead": 0.1,
+    "tail": 0.23,
+    "endHold": 1.7,
+    "narrationTempo": 0.96
+  },
+  "keywordProperNames": [
+    "Goldman",
+    "Sachs",
+    "Bitcoin",
+    "ETF",
+    "ETFs",
+    "NEOS",
+    "SEC",
+    "DRACK"
+  ],
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+    "voiceName": "Liam",
+    "model": "eleven_multilingual_v2",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "style": 0.1,
+      "use_speaker_boost": true
+    },
+    "seed": 20261214,
+    "cache": "episode/vo/cache"
+  },
+  "asr": {
+    "model": "small",
+    "prompt": "Goldman Sachs Bitcoin Premium Income ETF, SEC filing, NEOS Investments, covered calls, Bitcoin exposure, DRACK News."
+  },
+  "cover": {
+    "kicker": "DRACK NEWS · CRYPTO NEWS",
+    "headline": [
+      "Goldman Bitcoin ETF",
+      "*withdrawn*"
+    ],
+    "headlineSize": 75,
+    "pill": "WITHDRAWN BEFORE LAUNCH",
+    "model": "equity"
+  },
+  "episode_format": "Crypto News",
+  "target_duration_seconds": 60
+}
