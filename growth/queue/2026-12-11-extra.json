@@ -1,0 +1,33 @@
+{
+  "story_id": "claude-cryptography-explainer-2026-12-11",
+  "format": "Crypto FAQ",
+  "language": "en",
+  "duration_seconds": 32.966667,
+  "hook_variant": "answer-first",
+  "keyword": "Claude cryptography rules",
+  "caption": "Claude cryptography rules explained: on December 8, Anthropic tightened its policy on developing new or improved ways to break widely used cryptography.\n\nThe safeguards are live on Opus 5.5, Fable 5.2 and Mythos 5.2. Anthropic says adding encryption and fixing cryptography bugs are still intended to be allowed. The announcement did not report a break in Bitcoin’s digital signatures.\n\nFollow @drack.news for simple crypto answers.\n\nSources: Anthropic and Bitcoin Magazine.\n\n#ClaudeAI #Bitcoin #Cryptography #CryptoExplained",
+  "video": "drack-claude-cryptography-2026-12-11.mp4",
+  "video_sha256": "a59079eac8ceb8952c3efbe20ff1952681225cf84df1a92bf538591e8addb884",
+  "cover": "cover-claude-cryptography-2026-12-11.jpg",
+  "cover_sha256": "158424f296ff6271afa57dc810280fa4cb1fb98bed86c6ff998f213ac89dc1ad",
+  "target_keywords": [
+    "Claude cryptography rules",
+    "Anthropic usage policy",
+    "Bitcoin digital signatures",
+    "cryptanalysis explained",
+    "Claude safeguards",
+    "post-quantum cryptography",
+    "Bitcoin signature security",
+    "defensive cryptography",
+    "AI and crypto security",
+    "Claude Opus safeguards"
+  ],
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  }
+}
