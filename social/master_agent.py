@@ -26,6 +26,7 @@ SLOTS = {
 }
 # Owner-requested exception for the December 11 FAQ-first release.
 FAQ_FIRST_DAY = dt.date(2026, 12, 11)
+EXTRA_STORY = 'claude-cryptography-explainer-2026-12-11'
 HOOK_VARIANTS = {
     'Crypto News': ('impact-first', 'headline-first'),
     'Crypto FAQ': ('question-first', 'answer-first'),
@@ -135,10 +136,13 @@ def hosted_asset(name, expected, mime):
 
 def release(journal, draft, today, start, now, slot, *, transition_day=False):
     key = f'{today}:{slot}'
-    expected_format = SLOTS[slot][0]
+    extra = slot == 'extra'
+    if extra and (today != FAQ_FIRST_DAY or draft.get('story_id') != EXTRA_STORY):
+        raise RuntimeError('Publikasi tambahan hanya berlaku untuk explainer Claude yang disetujui pada 11 Desember.')
+    expected_format = SLOTS['faq' if extra else slot][0]
     opening = publication_opening(today, slot)
     local_now = now.astimezone(WIB)
-    if local_now.date() != today or local_now.time() < opening or slot_at(now) != slot:
+    if local_now.date() != today or local_now.time() < opening or (not extra and slot_at(now) != slot):
         return {}, f'Slot {expected_format} belum dibuka atau sudah berakhir.'
     if draft.get('format') != expected_format:
         raise RuntimeError(f'Slot ini hanya untuk {expected_format}.')
@@ -157,6 +161,8 @@ def release(journal, draft, today, start, now, slot, *, transition_day=False):
         earlier = posts.get(f'{today}:faq', {})
         if earlier.get('status') != 'published':
             raise RuntimeError('Crypto News malam ini menunggu FAQ hari ini terbit.')
+    if extra and any(posts.get(f'{today}:{kind}', {}).get('status') != 'published' for kind in SLOTS):
+        raise RuntimeError('Publikasi tambahan menunggu News dan FAQ rutin terbit.')
     legacy = posts.get(str(today), {})
     if legacy.get('format') == expected_format:
         return legacy, 'Jurnal lama sudah mencatat format ini hari ini.'
@@ -202,7 +208,7 @@ def save_output(name, text):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('phase', choices=['morning', 'faq', 'evaluation', 'seo'])
+    parser.add_argument('phase', choices=['morning', 'faq', 'evaluation', 'seo', 'extra'])
     parser.add_argument('--live', action='store_true')
     args = parser.parse_args()
     now = dt.datetime.now(dt.timezone.utc)
@@ -261,8 +267,8 @@ def main():
             journal.save()
         return
 
-    slot = scheduled_slot(today, args.phase)
-    format_name = SLOTS[slot][0]
+    slot = 'extra' if args.phase == 'extra' else scheduled_slot(today, args.phase)
+    format_name = 'Crypto Explainer Tambahan' if slot == 'extra' else SLOTS[slot][0]
     opening = publication_opening(today, slot)
     draft_path = QUEUE / (f'{today}.json' if legacy_day and slot == 'faq' else f'{today}-{slot}.json')
     draft = {}
