@@ -1,0 +1,36 @@
+[
+  {
+    "id": "L01",
+    "text": "A seed phrase is a backup for your crypto wallet."
+  },
+  {
+    "id": "L02",
+    "text": "It is a list of words, often 12 or 24, that can restore access.",
+    "say": "It is a list of words, often twelve or twenty-four, that can restore access."
+  },
+  {
+    "id": "L03",
+    "text": "Lost your phone? The phrase can restore your wallet in a compatible app."
+  },
+  {
+    "id": "L04",
+    "text": "Your crypto stays on the blockchain. The words recreate the keys that control it."
+  },
+  {
+    "id": "L05",
+    "text": "Anyone with that phrase can restore the wallet too."
+  },
+  {
+    "id": "L06",
+    "text": "Keep it offline. Never type it into a website or send it to support."
+  },
+  {
+    "id": "L07",
+    "text": "Not financial advice."
+  },
+  {
+    "id": "L08",
+    "text": "Follow DRACK News for simple crypto answers.",
+    "say": "Follow Drack News for simple crypto answers."
+  }
+]
