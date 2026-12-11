@@ -1,0 +1,33 @@
+{
+  "story_id": "seed-phrase-faq-2026-12-11",
+  "format": "Crypto FAQ",
+  "language": "en",
+  "duration_seconds": 32.533333,
+  "hook_variant": "answer-first",
+  "keyword": "seed phrase",
+  "caption": "Seed phrase explained: it is the backup that can restore access to a compatible crypto wallet.\n\nThe words recreate the wallet’s keys. Anyone who has the phrase can restore access too. Keep it offline and never share it with anyone claiming to be support.\n\nFollow @drack.news for simple crypto answers. What wallet term should we explain next?\n\nSources: Bitcoin BIP 39 and MetaMask Support. Not financial advice.\n\n#SeedPhrase #CryptoWallet #CryptoFAQ #CryptoSecurity #CryptoExplained",
+  "video": "drack-seed-phrase-faq-2026-12-11.mp4",
+  "video_sha256": "d3b032d92d0d6137123f3909d837a85c9adc7922ecd01d48e162612968dac666",
+  "cover": "cover-seed-phrase-faq-2026-12-11.jpg",
+  "cover_sha256": "0c83843bbc4c78c208a7715979eaf3d7a3933c77001a392749994a28549bd5ae",
+  "target_keywords": [
+    "seed phrase explained",
+    "crypto wallet recovery",
+    "secret recovery phrase",
+    "BIP 39 mnemonic",
+    "seed phrase vs private key",
+    "lost phone crypto wallet",
+    "offline seed phrase backup",
+    "crypto wallet for beginners",
+    "seed phrase phishing",
+    "self-custody basics"
+  ],
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  }
+}
