@@ -1,0 +1,33 @@
+{
+  "story_id": "faq-ethereum-gas-2026-12-12",
+  "format": "Crypto FAQ",
+  "language": "en",
+  "duration_seconds": 31.8,
+  "hook_variant": "question-first",
+  "keyword": "Ethereum gas fees",
+  "caption": "Ethereum gas fees explained: the price depends on how much work your transaction needs and what the network is charging.\n\nA simple transfer and a token swap can use different amounts of gas. The same transfer can also cost more when the network gets busy. Save this for the next time your wallet shows a gas estimate.\n\nFollow @drack.news for simple crypto answers.\n\nSources: Ethereum developer docs and EIP-1559.\n\n#Ethereum #GasFees #CryptoFAQ #CryptoExplained #CryptoForBeginners",
+  "video": "drack-faq-ethereum-gas-2026-12-12.mp4",
+  "video_sha256": "d5805121b9c972a41118e78445323cc0dc890ee49d2c96c755a28be478903005",
+  "cover": "cover-faq-ethereum-gas-2026-12-12.jpg",
+  "cover_sha256": "8fbc05a9f671637e8f140d57dddb43e5b3aeea0d018d74b81a0d866d4d117c0d",
+  "target_keywords": [
+    "Ethereum gas fees",
+    "why Ethereum gas fees change",
+    "Ethereum fees explained",
+    "what is gas on Ethereum",
+    "ETH transfer fee",
+    "token swap fees",
+    "Ethereum base fee",
+    "Ethereum priority fee",
+    "Ethereum mainnet fees",
+    "gas estimate in crypto wallet"
+  ],
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  }
+}
