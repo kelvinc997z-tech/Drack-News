@@ -14,8 +14,8 @@
   "disclaimer": "Not financial advice.",
   "timing": {
     "lead": 0.1,
-    "tail": 0.27,
-    "endHold": 2.46666667,
+    "tail": 0.39,
+    "endHold": 1.7,
     "narrationTempo": 0.93
   },
   "keywordProperNames": [
@@ -43,7 +43,7 @@
     "prompt": "Babylon Bitcoin staking, total value locked, BTC, Bitcoin blockchain, staking rewards, governance proposal, DRACK News."
   },
   "cover": {
-    "kicker": "DRACK NEWS \u00b7 CRYPTO NEWS",
+    "kicker": "DRACK NEWS · CRYPTO NEWS",
     "headline": [
       "Babylon Bitcoin",
       "*staking*"

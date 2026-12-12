@@ -1,0 +1,98 @@
+{
+ "L01": {
+  "key": "5ed9ffd958e3c454",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Ninety-two percent gone from Babylon Bitcoin staking value in seventeen days."
+ },
+ "L02": {
+  "key": "e0b9d595233afb66",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Public tracking data put its locked Bitcoin at about two point four eight billion dollars on November twenty-fifth, and around one hundred ninety-four million dollars on December twelfth."
+ },
+ "L03": {
+  "key": "6a3ac694aa531e8f",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Think of staking here as locking Bitcoin on its own chain to help secure other networks."
+ },
+ "L04": {
+  "key": "6023798c37b74d54",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "The dollar value can fall when Bitcoin gets cheaper. It also falls when people actually unlock and withdraw coins."
+ },
+ "L05": {
+  "key": "c9bc2855bb200807",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "This time the balance in Bitcoin fell sharply too. That tells us withdrawals were a big part of the story."
+ },
+ "L06": {
+  "key": "f4be65cbbb8416d6",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Babylon’s co-founder has proposed winding down Bitcoin staking so the team can focus on tools for borrowing against Bitcoin."
+ },
+ "L07": {
+  "key": "76b2f48b104693b1",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "That proposal still needs governance approval. The big question is where Bitcoin holders will look for yield next."
+ },
+ "L08": {
+  "key": "6a8635d7cba5297e",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Follow Drack News for one crypto story a day."
+ }
+}
