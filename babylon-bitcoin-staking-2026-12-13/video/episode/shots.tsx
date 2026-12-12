@@ -36,7 +36,7 @@ const ShotCard = ({ t, d, dark, title, detail, visual, kicker }: ShotProps & {
 const S01: React.FC<ShotProps> = p => <>
   <ShotCard {...p} dark={true} title="Babylon Bitcoin staking" detail="Locked dollar value down 92%" visual="settlement" kicker="DRACK CRYPTO NEWS" />
   <Img src={staticFile('brand/babylon-symbol-orange.svg')} style={{
-    position: 'absolute', left: 770, top: 347, width: 96, height: 96, objectFit: 'contain',
+    position: 'absolute', left: 802, top: 406, width: 96, height: 96, objectFit: 'contain',
   }} />
 </>;
 const S02: React.FC<ShotProps> = p => <ShotCard {...p} dark={false} title="$2.48B → $194M" detail="Nov. 25 to Dec. 12 • DefiLlama" visual="stack" />;
