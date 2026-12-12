@@ -1,0 +1,40 @@
+{
+  "story_id": "babylon-bitcoin-staking-2026-12-13",
+  "format": "Crypto News",
+  "language": "en",
+  "duration_seconds": 60.0,
+  "hook_variant": "impact-first",
+  "keyword": "Babylon Bitcoin staking",
+  "caption": "Babylon Bitcoin staking saw its locked dollar value drop about 92% in 17 days.\n\nPublic data put it at about $2.48B on Nov. 25 and $194M on Dec. 12. Its BTC balance shrank too, so the move went beyond the change in Bitcoin’s price. A proposal to wind down staking and focus on Bitcoin-backed borrowing still needs governance approval.\n\nFollow @drack.news for one crypto story a day.\n\nSources: CoinDesk, DefiLlama, TokenPost, and the Babylon governance forum.\n\n#Bitcoin #BitcoinStaking #Babylon #CryptoNews #DrackNews",
+  "video": "drack-babylon-bitcoin-staking-2026-12-13.mp4",
+  "video_sha256": "0b29705f7bcd89196bca9d6914039e1f08d00895c825f0df87efa8c8562c0f13",
+  "cover": "cover-babylon-bitcoin-staking-2026-12-13.jpg",
+  "cover_sha256": "96b519e583cfc5c89953a9251f224722b9db974b2912e23013066ddc13838de9",
+  "verified_at": "2026-12-13T04:51:00+07:00",
+  "source_domains": [
+    "coindesk.com",
+    "defillama.com",
+    "tokenpost.com",
+    "babylon.foundation"
+  ],
+  "target_keywords": [
+    "Babylon Bitcoin staking",
+    "Babylon TVL",
+    "Babylon Bitcoin deposits",
+    "Bitcoin staking withdrawals",
+    "Bitcoin staking explained",
+    "Bitcoin restaking",
+    "Bitcoin yield without wrapping",
+    "Babylon governance proposal",
+    "Bitcoin collateral lending",
+    "native Bitcoin vaults"
+  ],
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  }
+}
