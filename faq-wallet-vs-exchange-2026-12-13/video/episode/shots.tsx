@@ -21,8 +21,8 @@ const ShotCard = ({ t, d, dark, title, detail, visual, kicker }: ShotProps & {
         {visual === 'wallet' && <group rotation={[.1, .5 + t * .13, -.22]}><Key size={.92} glow={1} /></group>}
         {visual === 'transfer' && <>
           <group position={[-.85, 0, 0]}><Slab size={.72} lines /></group>
-          <group position={[.71, 0, .20]}><Block size={.69} glow={1} /></group>
-          <group position={[lerp(-.82, .71, move), .55, .55]} rotation={[.2, .5, -.24]}><Key size={.47} glow={1} /></group>
+          <group position={[.71, 0, .20]} rotation={[.2, .5, -.24]}><Key size={.62} glow={1} /></group>
+          <group position={[lerp(-.82, .71, move), .55, .55]}><Block size={.45} glow={1} /></group>
         </>}
         {['token', 'settlement'].includes(visual) && <group position={[visual === 'token' ? 0 : lerp(1.02, .54, move), -.12, .37]} rotation={[.35, .4 + t * .18, 0]}>
           <Block size={visual === 'token' ? 1.3 : .77} glow={1} />
