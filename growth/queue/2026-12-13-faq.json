@@ -1,0 +1,33 @@
+{
+  "story_id": "faq-wallet-vs-exchange-2026-12-13",
+  "format": "Crypto FAQ",
+  "language": "en",
+  "duration_seconds": 36.133333,
+  "hook_variant": "answer-first",
+  "keyword": "Crypto wallet vs exchange",
+  "caption": "Crypto wallet vs exchange: the difference is who holds the private keys.\n\nA self-custody wallet gives you control of the keys. A custodial exchange holds them for you. Withdraw to a wallet address you control, and your keys authorize the next transfer.\n\nSave this checklist: Who holds the keys? How would I recover access?\n\nFollow @drack.news for simple crypto answers.\n\nSources: Bitcoin Developer Guide and Ethereum.org wallet documentation.\n\n#CryptoWallet #SelfCustody #CryptoExchange #CryptoFAQ #CryptoForBeginners",
+  "video": "drack-faq-wallet-vs-exchange-2026-12-13.mp4",
+  "video_sha256": "89ceb14f125bb15ea2a2d9da44b4384bf181fd1486573832049e8c0b95c247db",
+  "cover": "cover-faq-wallet-vs-exchange-2026-12-13.jpg",
+  "cover_sha256": "561ae6c176db64aafba3225fe561f2d6239b8b4215ba6209885edaa3e7413b30",
+  "target_keywords": [
+    "crypto wallet vs exchange",
+    "self-custody wallet",
+    "crypto custody explained",
+    "who controls private keys",
+    "custodial crypto exchange",
+    "crypto wallet for beginners",
+    "crypto withdrawal to wallet",
+    "wallet recovery and custody",
+    "private keys and blockchain",
+    "wallet address explained"
+  ],
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  }
+}
