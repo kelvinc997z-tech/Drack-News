@@ -18,7 +18,7 @@ const ShotCard = ({ t, d, dark, title, detail, visual, kicker }: ShotProps & {
         {['share', 'settlement'].includes(visual) && <group position={[visual === 'settlement' ? lerp(-.77, -.34, move) : -.10, 0, 0]}>
           <Slab size={.88} lines />
         </group>}
-        {visual === 'wallet' && <group rotation={[.1, .5 + t * .13, -.22]}><Key size={.92} glow={1} /></group>}
+        {visual === 'wallet' && <group position={[-.26, .07, 0]} rotation={[.1, .5 + t * .13, -.22]}><Key size={.76} glow={1} /></group>}
         {visual === 'transfer' && <>
           <group position={[-.85, 0, 0]}><Slab size={.72} lines /></group>
           <group position={[.71, 0, .20]} rotation={[.2, .5, -.24]}><Key size={.62} glow={1} /></group>
