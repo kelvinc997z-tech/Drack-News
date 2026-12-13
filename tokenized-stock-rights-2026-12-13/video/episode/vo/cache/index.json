@@ -1,0 +1,74 @@
+{
+ "L01": {
+  "key": "bd470a1f8698dbc7",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Tokenized stocks can look alike and give you very different rights."
+ },
+ "L02": {
+  "key": "ce65c589b4b9026e",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "On December thirteenth, a public tracker put the value of tokenized stocks and E T Fs held on chain at about three point five three billion dollars."
+ },
+ "L03": {
+  "key": "fa7fd11f7fcad15d",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Tokenization puts a digital record of an asset or a claim on a blockchain."
+ },
+ "L04": {
+  "key": "56c8e73aa6e7aa65",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "One token can represent an interest in a share. A synthetic token might only follow its price, without giving you shareholder rights."
+ },
+ "L05": {
+  "key": "7a83d107fc96e14e",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "So check what backs the token, who holds it, and whether voting or dividends are included."
+ },
+ "L06": {
+  "key": "6a8635d7cba5297e",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Follow Drack News for one crypto story a day."
+ }
+}

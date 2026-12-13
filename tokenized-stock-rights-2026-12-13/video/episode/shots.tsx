@@ -20,7 +20,7 @@ const ShotCard = ({ t, d, dark, title, detail, visual, kicker }: ShotProps & {
   const sub = dark ? SUB_DARK : SUB_LIGHT;
   return <>
     <Stage dark={dark} cam={push(t, d, 9.3, 8.7)} target={[0, .55, 0]} dpr={.8}>
-      <group position={[0, .73, 0]} scale={.69} rotation={[.03, -.32 + t * .075, -.09]}>
+      <group position={[0, .73, 0]} scale={.54} rotation={[.03, -.32 + travel * .18, -.09]}>
         {(visual === 'comparison' || visual === 'rights') && <>
           <group position={[lerp(-.62, -.94, travel), 0, -.17]}><Slab size={.9} lines /></group>
           <group position={[lerp(.6, 1.02, travel), -.20, .10]}><Block size={.72} glow={1} /></group>
