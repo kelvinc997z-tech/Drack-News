@@ -14,7 +14,7 @@ const ShotCard = ({ t, d, dark, title, detail, visual, kicker }: ShotProps & {
   const sub = dark ? SUB_DARK : SUB_LIGHT;
   return <>
     <Stage dark={dark} cam={push(t, d, 8.8, 8.3)} target={[0, .55, 0]} dpr={.8}>
-      <group position={[0, .77 + swing, 0]} scale={.66} rotation={[.04, -.26 + t * .13, -.15]}>
+      <group position={[0, .77 + swing, 0]} scale={visual === 'transfer' ? .57 : .66} rotation={[.04, -.26 + t * .13, -.15]}>
         {['share', 'settlement'].includes(visual) && <group position={[visual === 'settlement' ? lerp(-.77, -.34, move) : -.10, 0, 0]}>
           <Slab size={.88} lines />
         </group>}
