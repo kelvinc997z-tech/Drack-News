@@ -1,0 +1,20 @@
+{
+  "events": [
+    {
+      "sound": "chime",
+      "at": [
+        "L01",
+        "rights"
+      ],
+      "gain": 0.045
+    },
+    {
+      "sound": "click",
+      "at": [
+        "L03",
+        "record"
+      ],
+      "gain": 0.035
+    }
+  ]
+}
