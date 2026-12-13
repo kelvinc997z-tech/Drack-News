@@ -1,0 +1,40 @@
+{
+  "story_id": "ethereum-staking-exit-2026-12-14",
+  "format": "Crypto News",
+  "language": "en",
+  "duration_seconds": 60.0,
+  "hook_variant": "headline-first",
+  "keyword": "Ethereum staking exit queue",
+  "caption": "Ethereum staking exit queue update: more ETH was waiting to leave than to enter on Dec. 13.\n\nSnapshots put the exit queue at about 1.47 million ETH, versus just over 400,000 ETH waiting to enter. The exit wait was estimated at about 25 days, before the separate withdrawal step. Queue figures change, and an exit request alone does not tell you whether the holder plans to sell.\n\nFollow @drack.news for one crypto story a day.\n\nSources: CoinDesk, Observatorio Blockchain, Cointribune, and Ethereum.org.\n\n#Ethereum #ETHStaking #CryptoNews #DrackNews #EthereumStaking",
+  "video": "drack-ethereum-staking-exit-2026-12-14.mp4",
+  "video_sha256": "4b05e596921f9b83c5d0ef11328f7ec28909abb93518b2666202b6a88a66b10c",
+  "cover": "cover-ethereum-staking-exit-2026-12-14.jpg",
+  "cover_sha256": "337fcd8c20520faf0c1c2cb9484a13f7487cea90619548f9cc52730c75889de1",
+  "verified_at": "2026-12-14T04:49:00+07:00",
+  "source_domains": [
+    "coindesk.com",
+    "observatorioblockchain.com",
+    "cointribune.com",
+    "ethereum.org"
+  ],
+  "target_keywords": [
+    "Ethereum staking exit queue",
+    "Ethereum validator exit",
+    "Ethereum staking entry queue",
+    "ETH unstaking wait",
+    "Ethereum validator withdrawals",
+    "ETH staking explained",
+    "Ethereum staking data",
+    "ETH exit estimate",
+    "Ethereum proof of stake",
+    "ETH withdrawal queue"
+  ],
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  }
+}
