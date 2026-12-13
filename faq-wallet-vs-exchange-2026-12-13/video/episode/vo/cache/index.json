@@ -1,0 +1,74 @@
+{
+ "L01": {
+  "key": "02b362d2ff1dc218",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "With self-custody, you hold the keys. On a custodial exchange, the exchange holds them."
+ },
+ "L02": {
+  "key": "1763567203c14feb",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "That is the core difference in a crypto wallet versus exchange comparison. Private keys authorize transfers."
+ },
+ "L03": {
+  "key": "2afb689011b90b47",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Imagine buying crypto on an exchange, then withdrawing it to an address your wallet controls."
+ },
+ "L04": {
+  "key": "024ef9ced6a8b138",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "After the transfer, your keys authorize the next move. The crypto itself stays on the blockchain."
+ },
+ "L05": {
+  "key": "b7a07577a210013f",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Before moving funds, ask who holds the keys and how you would recover access."
+ },
+ "L06": {
+  "key": "43cca0e7c2f900b9",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Follow Drack News for simple crypto answers."
+ }
+}
