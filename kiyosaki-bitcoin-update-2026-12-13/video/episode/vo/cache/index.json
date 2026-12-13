@@ -1,0 +1,74 @@
+{
+ "L01": {
+  "key": "9004ca8db9e5da45",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Kiyosaki says he sold all his crypto, including Bitcoin."
+ },
+ "L02": {
+  "key": "24ccae9611ea9d88",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "The Kiyosaki Bitcoin exit was announced on December fifth. The Rich Dad Poor Dad author said he was completely out."
+ },
+ "L03": {
+  "key": "24f1e703052d1f03",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "He cited fears about artificial intelligence and called the sale a precaution."
+ },
+ "L04": {
+  "key": "ee09e9a76ee46e97",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "His follow-up says he would buy again if the facts change."
+ },
+ "L05": {
+  "key": "bba2289c858ef2f6",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "The posts describe his personal holdings. He did not disclose the size or price of the sale."
+ },
+ "L06": {
+  "key": "6a8635d7cba5297e",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Follow Drack News for one crypto story a day."
+ }
+}

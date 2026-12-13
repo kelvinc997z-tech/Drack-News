@@ -47,7 +47,7 @@ const S01: React.FC<ShotProps> = ({ t }) => {
     </Svg>
   </>;
 };
-const S02: React.FC<ShotProps> = p => <ShotCard {...p} dark={false} title="Announced December 5" detail="His own statement on X" visual="share" />;
+const S02: React.FC<ShotProps> = p => <ShotCard {...p} dark={false} title="Announced Dec. 5" detail="His own statement on X" visual="share" />;
 const S03: React.FC<ShotProps> = p => <ShotCard {...p} dark={true} title="He cited AI fears" detail="Called the sale a precaution" visual="settlement" />;
 const S04: React.FC<ShotProps> = p => <ShotCard {...p} dark={false} title="Would he buy again?" detail="Yes, if the facts change" visual="stack" />;
 const S05: React.FC<ShotProps> = p => <ShotCard {...p} dark={true} title="His personal holdings" detail="Sale size and price undisclosed" visual="token" />;
