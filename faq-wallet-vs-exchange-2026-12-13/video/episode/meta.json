@@ -1,0 +1,52 @@
+{
+  "title": "Crypto wallet vs exchange",
+  "series": "DRACK Crypto FAQ",
+  "language": "en",
+  "composition": "DrackExplainer",
+  "fps": 30,
+  "output": {
+    "video": "out/reel.mp4",
+    "srt": "out/crypto-wallet-vs-exchange-en.srt",
+    "audio": "audio/episode_mix.flac",
+    "cover": "out/cover.png"
+  },
+  "cta": "Follow DRACK News for simple crypto answers.",
+  "disclaimer": "Not financial advice.",
+  "timing": {
+    "lead": 0.1,
+    "tail": 0.22,
+    "endHold": 1.8
+  },
+  "keywordProperNames": [
+    "DRACK"
+  ],
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+    "voiceName": "Liam",
+    "model": "eleven_multilingual_v2",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "style": 0.1,
+      "use_speaker_boost": true
+    },
+    "seed": 20261218,
+    "cache": "episode/vo/cache"
+  },
+  "asr": {
+    "model": "small",
+    "prompt": "Crypto wallet versus exchange, self-custody, private keys, on-chain, account recovery, DRACK News."
+  },
+  "cover": {
+    "kicker": "DRACK NEWS \u00b7 CRYPTO FAQ",
+    "headline": [
+      "Crypto wallet",
+      "*vs exchange*"
+    ],
+    "headlineSize": 90,
+    "pill": "WHO HOLDS THE KEYS?",
+    "model": "key"
+  },
+  "episode_format": "Crypto FAQ"
+}
