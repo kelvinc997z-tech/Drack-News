@@ -1,0 +1,34 @@
+[
+  {
+    "id": "L01",
+    "text": "The Ethereum staking exit queue has overtaken the entry queue."
+  },
+  {
+    "id": "L02",
+    "text": "On December 13, around 1.47 million ETH was queued to leave, versus just over 400,000 ETH waiting to enter.",
+    "say": "On December thirteenth, around one point four seven million ether was queued to leave, versus just over four hundred thousand ether waiting to enter."
+  },
+  {
+    "id": "L03",
+    "text": "That made the estimated exit wait about 25 days. Think of it as a line of validators waiting for the network to process their exit.",
+    "say": "That made the estimated exit wait about twenty-five days. Think of it as a line of validators waiting for the network to process their exit."
+  },
+  {
+    "id": "L04",
+    "text": "Ethereum limits how much stake can move through that exit line at once. When requests stack up, the estimated wait grows."
+  },
+  {
+    "id": "L05",
+    "text": "Once a validator exits, another step makes its balance eligible for withdrawal. The estimate for the exit line stops before that step."
+  },
+  {
+    "id": "L06",
+    "text": "Put simply, a longer queue means a longer wait to exit staking. It tells us nothing by itself about what those holders will do with their ETH.",
+    "say": "Put simply, a longer queue means a longer wait to exit staking. It tells us nothing by itself about what those holders will do with their ether."
+  },
+  {
+    "id": "L07",
+    "text": "Follow DRACK News for one crypto story a day.",
+    "say": "Follow Drack News for one crypto story a day."
+  }
+]
