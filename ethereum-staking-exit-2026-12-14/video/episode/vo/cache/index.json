@@ -1,0 +1,86 @@
+{
+ "L01": {
+  "key": "43a63badb7159410",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "The Ethereum staking exit queue has overtaken the entry queue."
+ },
+ "L02": {
+  "key": "37a7e2ff4c170d2d",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "On December thirteenth, around one point four seven million ether was queued to leave, versus just over four hundred thousand ether waiting to enter."
+ },
+ "L03": {
+  "key": "7cd2dea252bf9709",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "That made the estimated exit wait about twenty-five days. Think of it as a line of validators waiting for the network to process their exit."
+ },
+ "L04": {
+  "key": "1d44fd3b3f6019be",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Ethereum limits how much stake can move through that exit line at once. When requests stack up, the estimated wait grows."
+ },
+ "L05": {
+  "key": "cd03a86d177f7f3e",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Once a validator exits, another step makes its balance eligible for withdrawal. The estimate for the exit line stops before that step."
+ },
+ "L06": {
+  "key": "ae69421c345530be",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Put simply, a longer queue means a longer wait to exit staking. It tells us nothing by itself about what those holders will do with their ether."
+ },
+ "L07": {
+  "key": "6a8635d7cba5297e",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Follow Drack News for one crypto story a day."
+ }
+}

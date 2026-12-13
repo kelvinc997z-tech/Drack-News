@@ -63,6 +63,7 @@ const S02: React.FC<ShotProps> = p => <ShotCard {...p} dark={false} title="1.47M
 const S03: React.FC<ShotProps> = p => <ShotCard {...p} dark={true} title="About 25 days" detail="Estimated exit wait on Dec. 13" visual="gate" />;
 const S04: React.FC<ShotProps> = p => <ShotCard {...p} dark={false} title="The queue moves in steps" detail="Ethereum limits how much exits" visual="gate" />;
 const S05: React.FC<ShotProps> = p => <ShotCard {...p} dark={true} title="Exit → withdrawal" detail="A separate step follows the exit" visual="withdrawal" />;
+const S05B: React.FC<ShotProps> = p => <ShotCard {...p} dark={false} title="Staking through a service?" detail="Check its withdrawal process" visual="withdrawal" />;
 const S06: React.FC<ShotProps> = p => <ShotCard {...p} dark={false} title="A queue measures waiting" detail="It cannot tell you who will sell" visual="queues" />;
 const S07: React.FC<ShotProps> = ({ t }) => {
   const enter = eio(seg(t, 0, .5));
@@ -84,6 +85,7 @@ export const SHOTS: Shot[] = [
   { id: 'S03', at: cut('L03'), dark: true, C: S03 },
   { id: 'S04', at: cut('L04'), dark: false, C: S04 },
   { id: 'S05', at: cut('L05'), dark: true, C: S05 },
+  { id: 'S05B', at: cut('L05B'), dark: false, C: S05B },
   { id: 'S06', at: cut('L06'), dark: false, C: S06 },
   { id: 'S07', at: cut('L07'), dark: true, C: S07, mark: false },
 ];

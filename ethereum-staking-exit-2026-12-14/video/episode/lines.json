@@ -22,6 +22,10 @@
     "text": "Once a validator exits, another step makes its balance eligible for withdrawal. The estimate for the exit line stops before that step."
   },
   {
+    "id": "L05B",
+    "text": "If you stake through a service, requesting a withdrawal can work differently from running your own validator. Check that service's process and timing."
+  },
+  {
     "id": "L06",
     "text": "Put simply, a longer queue means a longer wait to exit staking. It tells us nothing by itself about what those holders will do with their ETH.",
     "say": "Put simply, a longer queue means a longer wait to exit staking. It tells us nothing by itself about what those holders will do with their ether."
