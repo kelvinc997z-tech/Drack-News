@@ -1,0 +1,41 @@
+{
+  "story_id": "kiyosaki-bitcoin-update-2026-12-13",
+  "format": "Crypto News",
+  "language": "en",
+  "duration_seconds": 30.266667,
+  "hook_variant": "headline-first",
+  "keyword": "Kiyosaki Bitcoin exit",
+  "caption": "Kiyosaki Bitcoin exit: Robert Kiyosaki says he sold all his crypto, including Bitcoin.\n\nHe announced the exit Dec. 5 U.S. time and called the sale a precaution tied to AI concerns. He has since said he would buy crypto again if the facts change. He did not disclose when he sold, how much he held, or the sale price.\n\nFollow @drack.news for one crypto story a day.\n\nFile photo: Gage Skidmore (2023), framed for video, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Robert_Kiyosaki_by_Gage_Skidmore_2.jpg\nSources: Kiyosaki on X, BeInCrypto, Bitcoin Magazine.\n\n#Bitcoin #RobertKiyosaki #CryptoNews #DrackNews",
+  "video": "drack-kiyosaki-bitcoin-update-2026-12-13.mp4",
+  "video_sha256": "99a7c369e6690302cfc82c7d6e21611fe2ff77ae40e02f192d535797d0d1201d",
+  "cover": "cover-kiyosaki-bitcoin-update-2026-12-13.jpg",
+  "cover_sha256": "4d640c284ec792a423cbbf6bdefbc832342fb56d3426ae186eabec768e6e86c8",
+  "verified_at": "2026-12-13T12:05:00+07:00",
+  "publish_after": "2026-12-13T12:00:00+07:00",
+  "source_domains": [
+    "beincrypto.com",
+    "bitcoinmagazine.com",
+    "stocktwits.com",
+    "x.com"
+  ],
+  "target_keywords": [
+    "Kiyosaki Bitcoin exit",
+    "Robert Kiyosaki Bitcoin",
+    "Rich Dad Poor Dad crypto",
+    "Kiyosaki crypto update",
+    "Kiyosaki crypto return",
+    "crypto investor news",
+    "Bitcoin market news",
+    "Bitcoin personal holdings",
+    "why Kiyosaki sold Bitcoin",
+    "crypto portfolio news"
+  ],
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  }
+}

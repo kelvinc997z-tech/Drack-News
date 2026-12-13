@@ -26,7 +26,10 @@ SLOTS = {
 }
 # Owner-requested exception for the December 11 FAQ-first release.
 FAQ_FIRST_DAY = dt.date(2026, 12, 11)
-EXTRA_STORY = 'claude-cryptography-explainer-2026-12-11'
+EXTRA_STORIES = {
+    FAQ_FIRST_DAY: ('claude-cryptography-explainer-2026-12-11', 'Crypto FAQ', dt.time(19), ('news', 'faq')),
+    dt.date(2026, 12, 13): ('kiyosaki-bitcoin-update-2026-12-13', 'Crypto News', dt.time(12), ('news',)),
+}
 HOOK_VARIANTS = {
     'Crypto News': ('impact-first', 'headline-first'),
     'Crypto FAQ': ('question-first', 'answer-first'),
@@ -52,6 +55,8 @@ def scheduled_slot(day, phase):
 
 
 def publication_opening(day, slot):
+    if slot == 'extra' and day in EXTRA_STORIES:
+        return EXTRA_STORIES[day][2]
     earlier_format = scheduled_slot(day, 'morning')
     earlier, later = SLOTS['news'][1], SLOTS['faq'][1]
     return earlier if slot == earlier_format else later
@@ -137,9 +142,10 @@ def hosted_asset(name, expected, mime):
 def release(journal, draft, today, start, now, slot, *, transition_day=False):
     key = f'{today}:{slot}'
     extra = slot == 'extra'
-    if extra and (today != FAQ_FIRST_DAY or draft.get('story_id') != EXTRA_STORY):
-        raise RuntimeError('Publikasi tambahan hanya berlaku untuk explainer Claude yang disetujui pada 11 Desember.')
-    expected_format = SLOTS['faq' if extra else slot][0]
+    authorization = EXTRA_STORIES.get(today) if extra else None
+    if extra and (authorization is None or draft.get('story_id') != authorization[0]):
+        raise RuntimeError('Cerita ini tidak disetujui untuk publikasi tambahan hari ini.')
+    expected_format = authorization[1] if authorization else SLOTS[slot][0]
     opening = publication_opening(today, slot)
     local_now = now.astimezone(WIB)
     if local_now.date() != today or local_now.time() < opening or (not extra and slot_at(now) != slot):
@@ -161,8 +167,12 @@ def release(journal, draft, today, start, now, slot, *, transition_day=False):
         earlier = posts.get(f'{today}:faq', {})
         if earlier.get('status') != 'published':
             raise RuntimeError('Crypto News malam ini menunggu FAQ hari ini terbit.')
-    if extra and any(posts.get(f'{today}:{kind}', {}).get('status') != 'published' for kind in SLOTS):
-        raise RuntimeError('Publikasi tambahan menunggu News dan FAQ rutin terbit.')
+    if authorization:
+        prerequisites = authorization[3]
+        if local_now.time() >= SLOTS['faq'][1] and 'faq' not in prerequisites:
+            prerequisites += ('faq',)
+        if any(posts.get(f'{today}:{kind}', {}).get('status') != 'published' for kind in prerequisites):
+            raise RuntimeError('Publikasi tambahan menunggu slot rutin yang dipersyaratkan.')
     legacy = posts.get(str(today), {})
     if legacy.get('format') == expected_format:
         return legacy, 'Jurnal lama sudah mencatat format ini hari ini.'
@@ -268,7 +278,10 @@ def main():
         return
 
     slot = 'extra' if args.phase == 'extra' else scheduled_slot(today, args.phase)
-    format_name = 'Crypto Explainer Tambahan' if slot == 'extra' else SLOTS[slot][0]
+    if slot == 'extra':
+        format_name = EXTRA_STORIES[today][1] + ' Tambahan' if today in EXTRA_STORIES else 'Reel Tambahan'
+    else:
+        format_name = SLOTS[slot][0]
     opening = publication_opening(today, slot)
     draft_path = QUEUE / (f'{today}.json' if legacy_day and slot == 'faq' else f'{today}-{slot}.json')
     draft = {}
