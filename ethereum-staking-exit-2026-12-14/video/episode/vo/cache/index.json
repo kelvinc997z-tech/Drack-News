@@ -82,5 +82,17 @@
    "use_speaker_boost": true
   },
   "say": "Follow Drack News for one crypto story a day."
+ },
+ "L05B": {
+  "key": "51e61ec0beb20675",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "If you stake through a service, requesting a withdrawal can work differently from running your own validator. Check that service's process and timing."
  }
 }

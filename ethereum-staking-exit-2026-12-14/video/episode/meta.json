@@ -15,7 +15,8 @@
   "timing": {
     "lead": 0.1,
     "tail": 0.24,
-    "endHold": 1.8
+    "endHold": 2.23333333,
+    "narrationTempo": 0.9715
   },
   "keywordProperNames": [
     "Ethereum",
@@ -41,7 +42,7 @@
     "prompt": "Ethereum staking exit queue, stake, entry queue, validator, withdrawal, estimate, DRACK News."
   },
   "cover": {
-    "kicker": "DRACK NEWS \u00b7 CRYPTO NEWS",
+    "kicker": "DRACK NEWS · CRYPTO NEWS",
     "headline": [
       "Ethereum staking",
       "*exit queue*"

@@ -76,7 +76,7 @@ jobs:
         if: inputs.mode == 'cached' || inputs.mode == 'smoke'
         run: python3 "$EPISODE/video/tools/tts.py" --offline
       - name: Render dan periksa Reel
-        if: inputs.mode != 'preview' && !(inputs.mode == 'narration' && inputs.episode == 'ethereum-staking-exit-2026-12-14')
+        if: inputs.mode != 'preview'
         run: |
           cd "$EPISODE/video"
           if [ "$MODE" = narration ] || [ ! -f episode/build/words.json ]; then
