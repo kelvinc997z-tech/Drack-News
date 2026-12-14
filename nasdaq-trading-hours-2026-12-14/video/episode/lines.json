@@ -1,0 +1,33 @@
+[
+  {
+    "id": "L01",
+    "text": "Nasdaq trading hours already extend into the night. Weekend trading is a separate question."
+  },
+  {
+    "id": "L02",
+    "text": "On its stock market, Nasdaq now lists trading for 23 hours a day, five days a week. There is still a daily break.",
+    "say": "On its stock market, Nasdaq now lists trading for twenty-three hours a day, five days a week. There is still a daily break."
+  },
+  {
+    "id": "L03",
+    "text": "Here is where tokenization comes in. Nasdaq is proposing a separate venue called Latitude for tokenized shares sponsored by the companies that issue them."
+  },
+  {
+    "id": "L04",
+    "text": "Picture the weekday clock and a second track for Latitude. A company first has to choose whether and how to tokenize its own shares."
+  },
+  {
+    "id": "L05",
+    "text": "Nasdaq is targeting Q2 2027 for Latitude, subject to regulatory approval. Trade publications report weekend plans, but Nasdaq has not announced final trading hours in its launch release.",
+    "say": "Nasdaq is targeting the second quarter of twenty twenty-seven for Latitude, subject to regulatory approval. Trade publications report weekend plans, but Nasdaq has not announced final trading hours in its launch release."
+  },
+  {
+    "id": "L06",
+    "text": "So the weekend question is about a proposed venue for participating stocks. Watch for approval and the final trading schedule."
+  },
+  {
+    "id": "L07",
+    "text": "Follow DRACK News for one crypto story a day.",
+    "say": "Follow Drack News for one crypto story a day."
+  }
+]
