@@ -58,7 +58,12 @@ const ShotCard = ({ t, d, dark, title, detail, visual, kicker }: ShotProps & {
   </>;
 };
 
-const S01: React.FC<ShotProps> = p => <ShotCard {...p} dark={true} title="Ethereum staking exit queue" detail="Bigger than the entry queue" visual="queues" kicker="DRACK CRYPTO NEWS" />;
+const S01: React.FC<ShotProps> = p => <>
+  <ShotCard {...p} dark={true} title="Ethereum staking exit queue" detail="Bigger than the entry queue" visual="queues" kicker="DRACK CRYPTO NEWS" />
+  <Img src={staticFile('brand/eth-diamond-purple.svg')} style={{
+    position: 'absolute', left: 430, top: 412, width: 168, height: 168, objectFit: 'contain',
+  }} />
+</>;
 const S02: React.FC<ShotProps> = p => <ShotCard {...p} dark={false} title="1.47M ETH vs. 400K+" detail="Waiting to exit vs. enter · Dec. 13" visual="queues" />;
 const S03: React.FC<ShotProps> = p => <ShotCard {...p} dark={true} title="About 25 days" detail="Estimated exit wait on Dec. 13" visual="gate" />;
 const S04: React.FC<ShotProps> = p => <ShotCard {...p} dark={false} title="The queue moves in steps" detail="Ethereum limits how much exits" visual="gate" />;

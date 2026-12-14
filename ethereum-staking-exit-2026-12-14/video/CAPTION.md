@@ -7,5 +7,6 @@ Snapshots put the exit queue at about 1.47 million ETH, versus just over 400,000
 Follow @drack.news for one crypto story a day.
 
 Sources: CoinDesk, Observatorio Blockchain, Cointribune, and Ethereum.org.
+ETH diamond: ethereum.org/assets (CC BY 4.0, creativecommons.org/licenses/by/4.0/).
 
 #Ethereum #ETHStaking #CryptoNews #DrackNews #EthereumStaking
