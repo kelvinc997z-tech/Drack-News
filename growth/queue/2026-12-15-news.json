@@ -1,0 +1,40 @@
+{
+  "story_id": "strategy-bitcoin-buybacks-2026-12-15",
+  "format": "Crypto News",
+  "language": "en",
+  "duration_seconds": 60.0,
+  "hook_variant": "impact-first",
+  "keyword": "Bitcoin buys",
+  "caption": "Bitcoin buys vs. buybacks: Strategy used $23.8M to acquire 500 BTC and $307.2M to repurchase preferred stock during Dec. 7–13. That is nearly 13 times as much for buybacks. The SEC filing traces both to proceeds from common stock sales.\n\nFollow @drack.news for one crypto story a day.\n\nSources: Strategy SEC filing, Decrypt, Cointelegraph, and The Block.\n\n#Bitcoin #Strategy #StockBuybacks #CryptoNews #DrackNews",
+  "video": "drack-strategy-bitcoin-buybacks-2026-12-15.mp4",
+  "video_sha256": "9e0254d2b6ad231d93acf2465a18d53c70d18b146a08c464effe6a102d45abef",
+  "cover": "cover-strategy-bitcoin-buybacks-2026-12-15.jpg",
+  "cover_sha256": "db4beace4801343240a051ff4364d9662a76c246d0a93879c7a975fe800ce9ca",
+  "verified_at": "2026-12-15T04:49:00+07:00",
+  "source_domains": [
+    "sec.gov",
+    "decrypt.co",
+    "cointelegraph.com",
+    "theblock.co"
+  ],
+  "target_keywords": [
+    "Strategy Bitcoin purchase",
+    "Strategy preferred stock buybacks",
+    "Strategy 500 BTC",
+    "Bitcoin treasury strategy",
+    "STRC repurchases",
+    "MSTR common stock issuance",
+    "Strategy December SEC filing",
+    "Bitcoin buys vs buybacks",
+    "corporate Bitcoin holdings",
+    "Strategy equity funding"
+  ],
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  }
+}
