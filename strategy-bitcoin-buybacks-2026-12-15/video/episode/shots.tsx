@@ -35,6 +35,7 @@ const S01: React.FC<ShotProps> = p => <LedgerCard {...p} dark opening title="$30
 const S02: React.FC<ShotProps> = p => <LedgerCard {...p} dark={false} title="Two uses of cash" detail="Strategy’s December 14 filing" side="both" />;
 const S03: React.FC<ShotProps> = p => <LedgerCard {...p} dark title="Preferred buybacks" detail="Funded by common stock sales" side="shares" />;
 const S04: React.FC<ShotProps> = p => <LedgerCard {...p} dark={false} title="500 BTC added" detail="Also funded by common stock sales" side="bitcoin" />;
+const S04B: React.FC<ShotProps> = p => <LedgerCard {...p} dark={false} title="853,500 BTC held" detail="Reported holdings on December 13" side="bitcoin" />;
 const S05: React.FC<ShotProps> = p => <LedgerCard {...p} dark title="Nearly 13× as much" detail="Preferred buybacks vs. Bitcoin buys" side="both" />;
 const S06: React.FC<ShotProps> = p => <LedgerCard {...p} dark={false} title="Track where cash goes" detail="Check the next filing" side="both" />;
 const S07: React.FC<ShotProps> = ({t}) => {
@@ -55,6 +56,7 @@ export const SHOTS: Shot[] = [
   { id: 'S02', at: cut('L02'), dark: false, C: S02 },
   { id: 'S03', at: cut('L03'), dark: true, C: S03 },
   { id: 'S04', at: cut('L04'), dark: false, C: S04 },
+  { id: 'S04B', at: cut('L04B'), dark: false, C: S04B },
   { id: 'S05', at: cut('L05'), dark: true, C: S05 },
   { id: 'S06', at: cut('L06'), dark: false, C: S06 },
   { id: 'S07', at: cut('L07'), dark: true, C: S07, mark: false },

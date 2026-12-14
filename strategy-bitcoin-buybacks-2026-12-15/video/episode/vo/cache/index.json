@@ -10,5 +10,77 @@
    "use_speaker_boost": true
   },
   "say": "Follow Drack News for one crypto story a day."
+ },
+ "L01": {
+  "key": "f0301ad3f132530d",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Buybacks outpaced Bitcoin buys."
+ },
+ "L02": {
+  "key": "9109d16b2b003871",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Strategy spent three hundred seven point two million dollars buying back preferred stock and twenty-three point eight million dollars buying Bitcoin last week."
+ },
+ "L03": {
+  "key": "d1751a9e49bc1aab",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Picture two ledgers. On the first, the company used proceeds from selling common shares to repurchase its own preferred shares."
+ },
+ "L04": {
+  "key": "c433f6cab69ef6be",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "On the second, it used proceeds from common share sales to buy five hundred Bitcoin. The same filing records both uses of that cash."
+ },
+ "L05": {
+  "key": "f21d7b1442af43bd",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "The stock buyback cost nearly thirteen times as much as the Bitcoin purchase. For every dollar spent buying Bitcoin, think roughly thirteen dollars spent on preferred shares."
+ },
+ "L06": {
+  "key": "4e6e27dd31dec8fe",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "That is why tracking the Bitcoin count alone can miss a bigger move. The next filing will show where the company sends its cash next."
  }
 }
