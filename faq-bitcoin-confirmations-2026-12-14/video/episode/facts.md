@@ -1,0 +1,6 @@
+# What are Bitcoin confirmations? · 14 December 2026 WIB
+
+- The [Bitcoin Developer Guide on verifying payment](https://developer.bitcoin.org/devguide/payment_processing.html#verifying-payment) defines 0, 1 and 2 confirmations. The inclusion block earns the first confirmation; every block added above it increases depth and reduces reversal risk. The 3D illustration follows one payment through inclusion and the arrival of a subsequent block.
+- The [Bitcoin Core gettransaction RPC](https://bitcoincore.org/en/doc/30.0.0/rpc/wallet/gettransaction/) exposes transaction confirmations. A recipient or service can set its own acceptance threshold. The practical rule is to check the recipient's policy; the Reel doesn't prescribe a universal number or guarantee finality.
+- Bitcoin is the network in this explainer. The geometric blocks, motion, music and original DRACK profile logo are in-house assets. No external brand logo is used.
+- Experiment beginning December 14. Variant B, answer-first. “Bitcoin confirmations count blocks.” Hypothesis: showing the answer on frame one and moving its transaction tile immediately improves watch time relative to Reel duration and preserves saves per 1,000 reached at 24 hours ±2. Keep the same Liam voice, CTA, timing, music, and visual treatment for both variants.

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "L01",
+    "text": "Bitcoin confirmations count blocks."
+  },
+  {
+    "id": "L02",
+    "text": "Your payment gets its first confirmation when it lands in a block."
+  },
+  {
+    "id": "L03",
+    "text": "Picture sending Bitcoin. Once a block includes your payment, the count shows one. That block stays in view as the chain grows."
+  },
+  {
+    "id": "L04",
+    "text": "When another block is added on top, the count rises to two. Each additional block makes the payment harder to reverse."
+  },
+  {
+    "id": "L05",
+    "text": "If you are waiting for a deposit, check how many confirmations the recipient requires before treating it as complete."
+  },
+  {
+    "id": "L06",
+    "text": "Follow DRACK News for simple crypto answers.",
+    "say": "Follow Drack News for simple crypto answers."
+  }
+]
