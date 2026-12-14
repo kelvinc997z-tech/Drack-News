@@ -15,8 +15,8 @@
   "timing": {
     "lead": 0.1,
     "tail": 0.24,
-    "endHold": 2.1,
-    "narrationTempo": 1
+    "endHold": 1.16666667,
+    "narrationTempo": 1.0
   },
   "keywordProperNames": [
     "Nasdaq",

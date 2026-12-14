@@ -10,5 +10,77 @@
    "use_speaker_boost": true
   },
   "say": "Follow Drack News for one crypto story a day."
+ },
+ "L01": {
+  "key": "46fad1731b9a7adb",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Nasdaq trading hours already extend into the night. Weekend trading is a separate question."
+ },
+ "L02": {
+  "key": "5018707e391c84b1",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "On its stock market, Nasdaq now lists trading for twenty-three hours a day, five days a week. There is still a daily break."
+ },
+ "L03": {
+  "key": "63511f04f44f1830",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Here is where tokenization comes in. Nasdaq is proposing a separate venue called Latitude for tokenized shares sponsored by the companies that issue them."
+ },
+ "L04": {
+  "key": "c1ba03e0158c69c0",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Picture the weekday clock and a second track for Latitude. A company first has to choose whether and how to tokenize its own shares."
+ },
+ "L05": {
+  "key": "ce2d27d0c2647680",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Nasdaq is targeting the second quarter of twenty twenty-seven for Latitude, subject to regulatory approval. Trade publications report weekend plans, but Nasdaq has not announced final trading hours in its launch release."
+ },
+ "L06": {
+  "key": "db0bb78a26149bf6",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "So the weekend question is about a proposed venue for participating stocks. Watch for approval and the final trading schedule."
  }
 }

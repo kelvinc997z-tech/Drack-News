@@ -37,7 +37,7 @@ const Card = ({ t, d, dark, title, detail, visual, opening }: ShotProps & {
     {opening && <Logo />}
   </>;
 };
-const S01: React.FC<ShotProps> = p => <Card {...p} dark opening title="Nasdaq trading hours" detail="Weekdays now. Weekends next?" visual="week" />;
+const S01: React.FC<ShotProps> = p => <Card {...p} dark opening title="Nasdaq trading hours" detail="23 hours a day · 5 days a week" visual="week" />;
 const S02: React.FC<ShotProps> = p => <Card {...p} dark={false} title="23 hours × 5 days" detail="Nasdaq's regular stock market" visual="week" />;
 const S03: React.FC<ShotProps> = p => <Card {...p} dark title="Latitude ATS" detail="A separate venue for stock tokens" visual="latitude" />;
 const S04: React.FC<ShotProps> = p => <Card {...p} dark={false} title="Two trading venues" detail="Stock market and proposed Latitude" visual="parallel" />;
