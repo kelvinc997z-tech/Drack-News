@@ -2,7 +2,7 @@ import datetime as dt
 import unittest
 from unittest.mock import Mock, patch
 
-from master_agent import campaign, duplicate, release, validate_draft
+from master_agent import active_publication_slot, campaign, duplicate, main, release, validate_draft
 from ig_report import WIB
 
 
@@ -24,6 +24,33 @@ class MasterAgentTest(unittest.TestCase):
         self.assertTrue(campaign(self.start, self.start))
         self.assertTrue(campaign(self.start + dt.timedelta(days=29), self.start))
         self.assertFalse(campaign(self.start + dt.timedelta(days=30), self.start))
+
+    def test_scheduled_publication_uses_actual_wib_window(self):
+        day = dt.datetime(2026, 12, 14, tzinfo=WIB)
+        for hour, minute, expected in (
+            (0, 0, None), (7, 44, None), (7, 45, 'news'),
+            (10, 7, 'news'), (18, 59, 'news'), (19, 0, 'faq'), (23, 59, 'faq'),
+        ):
+            with self.subTest(hour=hour, minute=minute):
+                now = day.replace(hour=hour, minute=minute).astimezone(dt.timezone.utc)
+                self.assertEqual(active_publication_slot(now), expected)
+
+    def test_local_slot_respects_december_11_faq_first(self):
+        morning = dt.datetime(2026, 12, 11, 7, 45, tzinfo=WIB)
+        self.assertEqual(active_publication_slot(morning), 'faq')
+        self.assertEqual(active_publication_slot(morning.replace(hour=19, minute=0)), 'news')
+
+    @patch('master_agent.snapshot')
+    @patch('master_agent.Journal')
+    @patch('master_agent.dt.datetime', wraps=dt.datetime)
+    @patch.dict('master_agent.os.environ', {'DRACK_START_DATE': '2026-12-10', 'DRACK_ENABLED': 'true'})
+    @patch('sys.argv', ['master_agent.py', 'scheduled-publish', '--live'])
+    def test_scheduled_recheck_of_published_slot_skips_instagram(self, clock, journal, snapshot):
+        clock.now.return_value = dt.datetime(2026, 12, 14, 10, 7, tzinfo=WIB)
+        journal.return_value.data = {'posts': {'2026-12-14:news': {'status': 'published'}}}
+        main()
+        snapshot.assert_not_called()
+        journal.return_value.save.assert_not_called()
 
     def test_existing_slot_blocks_even_if_caption_differs(self):
         media = [{'timestamp': '2026-12-09T18:00:00+0000', 'caption': 'Different story'}]

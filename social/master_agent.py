@@ -68,6 +68,14 @@ def slot_at(timestamp):
     return scheduled_slot(local.date(), phase)
 
 
+def active_publication_slot(now):
+    local = now.astimezone(WIB)
+    slot = slot_at(now)
+    if local.time() >= publication_opening(local.date(), slot):
+        return slot
+    return None
+
+
 def duplicate(media, today, caption, topic, start, slot):
     for item in media:
         timestamp = dt.datetime.fromisoformat(item['timestamp'])
@@ -218,9 +226,11 @@ def save_output(name, text):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('phase', choices=['morning', 'faq', 'evaluation', 'seo', 'extra'])
+    parser.add_argument('phase', choices=['morning', 'faq', 'evaluation', 'seo', 'extra', 'scheduled-publish'])
     parser.add_argument('--live', action='store_true')
     args = parser.parse_args()
+    if args.phase == 'scheduled-publish' and not args.live:
+        parser.error('scheduled-publish memerlukan --live')
     now = dt.datetime.now(dt.timezone.utc)
     today = now.astimezone(WIB).date()
     start_value = os.environ.get('DRACK_START_DATE', '')
@@ -234,6 +244,18 @@ def main():
         print('Slot laporan ini berada di luar tanggal jadwalnya.')
         return
 
+    journal = None
+    if args.phase == 'scheduled-publish':
+        slot = active_publication_slot(now)
+        if slot is None:
+            print('Belum ada slot publikasi yang dibuka hari ini (WIB).')
+            return
+        print(f'Pemicu publikasi GitHub pada {now.astimezone(WIB):%d/%m %H.%M} WIB memilih slot {slot}.')
+        journal = Journal()
+        if journal.data['posts'].get(f'{today}:{slot}', {}).get('status') == 'published':
+            print('Jurnal sudah mencatat slot hari ini sebagai published.')
+            return
+
     try:
         account, media = snapshot()
     except APIError as error:
@@ -242,7 +264,8 @@ def main():
             sys.exit(1)
         return
 
-    journal = Journal() if args.live else None
+    if journal is None and args.live:
+        journal = Journal()
     if journal:
         capture_24h_scores(media, now, journal.data['posts'])
 
@@ -277,7 +300,8 @@ def main():
             journal.save()
         return
 
-    slot = 'extra' if args.phase == 'extra' else scheduled_slot(today, args.phase)
+    if args.phase != 'scheduled-publish':
+        slot = 'extra' if args.phase == 'extra' else scheduled_slot(today, args.phase)
     if slot == 'extra':
         format_name = EXTRA_STORIES[today][1] + ' Tambahan' if today in EXTRA_STORIES else 'Reel Tambahan'
     else:

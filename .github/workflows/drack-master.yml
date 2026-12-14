@@ -92,16 +92,17 @@ jobs:
       - name: Jalankan slot kampanye
         env:
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
-          CRON: ${{ github.event.schedule || (inputs.phase == 'extra' && 'extra' || inputs.recover_faq && '0 12 * * *' || '45 0 * * *') }}
+          CRON: ${{ github.event.schedule }}
+          PHASE: ${{ inputs.phase }}
         run: |
           case "$CRON" in
-            '45 0 * * *') python3 social/master_agent.py morning --live ;;
-            '0 1 * * *') python3 social/master_agent.py evaluation --live ;;
-            '0 12 * * *') python3 social/master_agent.py faq --live ;;
-            '30 10 10 12 *') python3 social/master_agent.py seo --live ;;
-            'extra') python3 social/master_agent.py extra --live ;;
+            '45 0 * * *'|'0 12 * * *') phase=scheduled-publish ;;
+            '0 1 * * *') phase=evaluation ;;
+            '30 10 10 12 *') phase=seo ;;
+            '') phase="$PHASE" ;;
             *) exit 1 ;;
           esac
+          python3 social/master_agent.py "$phase" --live
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -113,7 +114,6 @@ jobs:
         if: always() && github.event_name == 'schedule'
         env:
           GH_TOKEN: ${{ github.token }}
-          CRON: ${{ github.event.schedule }}
         run: |
           if python3 - <<'PY_END'
           from datetime import date, datetime
@@ -124,8 +124,8 @@ jobs:
               raise SystemExit(1)
           today = datetime.now(ZoneInfo('Asia/Jakarta')).date()
           day = (today - date.fromisoformat(value)).days + 1
-          evening = os.environ['CRON'] == '0 12 * * *'
-          raise SystemExit(0 if day > 30 or day == 30 and evening else 1)
+          # A mis-timed evening trigger must not disable the last campaign day.
+          raise SystemExit(0 if day > 30 else 1)
           PY_END
           then
             gh api --method PUT "repos/$GITHUB_REPOSITORY/actions/workflows/drack-master.yml/disable" --silent
