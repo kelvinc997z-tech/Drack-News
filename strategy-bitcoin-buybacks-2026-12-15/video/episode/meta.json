@@ -15,8 +15,8 @@
   "timing": {
     "lead": 0.1,
     "tail": 0.24,
-    "endHold": 2.0,
-    "narrationTempo": 1
+    "endHold": 2.1,
+    "narrationTempo": 0.9681
   },
   "keywordProperNames": [
     "STRC",

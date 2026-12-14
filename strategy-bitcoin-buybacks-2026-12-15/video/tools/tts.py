@@ -118,7 +118,7 @@ def main():
             y = y[max(0, nz[0] - int(.03 * sr)): nz[-1] + int(.12 * sr)]
         wav_path = os.path.join(WAV, L['id'] + '.wav')
         sf.write(wav_path, y, sr, subtype='PCM_16')
-        tempo = META.get('timing', {}).get('narrationTempo', 1.0)
+        tempo = META.get('timing', {}).get('narrationTempo', 1.0) * L.get('rate', 1.0)
         if tempo != 1.0:
             adjusted = subprocess.check_output([
                 'ffmpeg', '-v', 'error', '-i', wav_path, '-af', f'atempo={tempo}', '-f', 'wav', '-',

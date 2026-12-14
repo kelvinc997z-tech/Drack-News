@@ -82,5 +82,17 @@
    "use_speaker_boost": true
   },
   "say": "That is why tracking the Bitcoin count alone can miss a bigger move. The next filing will show where the company sends its cash next."
+ },
+ "L04B": {
+  "key": "d1d494bbfb89ca8a",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "With that purchase, Strategy reported holding eight hundred fifty-three thousand five hundred Bitcoin as of December thirteenth."
  }
 }
