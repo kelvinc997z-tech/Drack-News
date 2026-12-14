@@ -26,10 +26,14 @@ SLOTS = {
 }
 # Owner-requested exception for the December 11 FAQ-first release.
 FAQ_FIRST_DAY = dt.date(2026, 12, 11)
+EXTRA_SLOTS = ('extra', 'extra-followup')
 EXTRA_STORIES = {
-    FAQ_FIRST_DAY: ('claude-cryptography-explainer-2026-12-11', 'Crypto FAQ', dt.time(19), ('news', 'faq'), (30, 45)),
-    dt.date(2026, 12, 13): ('kiyosaki-bitcoin-update-2026-12-13', 'Crypto News', dt.time(12), ('news',), (30, 45)),
-    dt.date(2026, 12, 14): ('ethereum-staking-exit-2026-12-14', 'Crypto News', dt.time(19), ('faq',), (59.99, 60.01)),
+    (FAQ_FIRST_DAY, 'extra'): ('claude-cryptography-explainer-2026-12-11', 'Crypto FAQ', dt.time(19), ('news', 'faq'), (30, 45)),
+    (dt.date(2026, 12, 13), 'extra'): ('kiyosaki-bitcoin-update-2026-12-13', 'Crypto News', dt.time(12), ('news',), (30, 45)),
+    (dt.date(2026, 12, 14), 'extra'): ('ethereum-staking-exit-2026-12-14', 'Crypto News', dt.time(19), ('faq',), (59.99, 60.01)),
+    (dt.date(2026, 12, 14), 'extra-followup'): (
+        'nasdaq-trading-hours-2026-12-14', 'Crypto News', dt.time(19), ('faq', 'extra'), (59.99, 60.01),
+    ),
 }
 HOOK_VARIANTS = {
     'Crypto News': ('impact-first', 'headline-first'),
@@ -56,8 +60,8 @@ def scheduled_slot(day, phase):
 
 
 def publication_opening(day, slot):
-    if slot == 'extra' and day in EXTRA_STORIES:
-        return EXTRA_STORIES[day][2]
+    if (day, slot) in EXTRA_STORIES:
+        return EXTRA_STORIES[day, slot][2]
     earlier_format = scheduled_slot(day, 'morning')
     earlier, later = SLOTS['news'][1], SLOTS['faq'][1]
     return earlier if slot == earlier_format else later
@@ -150,8 +154,8 @@ def hosted_asset(name, expected, mime):
 
 def release(journal, draft, today, start, now, slot, *, transition_day=False):
     key = f'{today}:{slot}'
-    extra = slot == 'extra'
-    authorization = EXTRA_STORIES.get(today) if extra else None
+    extra = slot in EXTRA_SLOTS
+    authorization = EXTRA_STORIES.get((today, slot))
     if extra and (authorization is None or draft.get('story_id') != authorization[0]):
         raise RuntimeError('Cerita ini tidak disetujui untuk publikasi tambahan hari ini.')
     expected_format = authorization[1] if authorization else SLOTS[slot][0]
@@ -228,7 +232,7 @@ def save_output(name, text):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('phase', choices=['morning', 'faq', 'evaluation', 'seo', 'extra', 'scheduled-publish'])
+    parser.add_argument('phase', choices=('morning', 'faq', 'evaluation', 'seo', 'scheduled-publish', *EXTRA_SLOTS))
     parser.add_argument('--live', action='store_true')
     args = parser.parse_args()
     if args.phase == 'scheduled-publish' and not args.live:
@@ -303,9 +307,10 @@ def main():
         return
 
     if args.phase != 'scheduled-publish':
-        slot = 'extra' if args.phase == 'extra' else scheduled_slot(today, args.phase)
-    if slot == 'extra':
-        format_name = EXTRA_STORIES[today][1] + ' Tambahan' if today in EXTRA_STORIES else 'Reel Tambahan'
+        slot = args.phase if args.phase in EXTRA_SLOTS else scheduled_slot(today, args.phase)
+    if slot in EXTRA_SLOTS:
+        authorization = EXTRA_STORIES.get((today, slot))
+        format_name = f'{authorization[1]} Tambahan' if authorization else 'Reel Tambahan'
     else:
         format_name = SLOTS[slot][0]
     opening = publication_opening(today, slot)

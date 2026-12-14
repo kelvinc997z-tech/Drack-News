@@ -1,0 +1,42 @@
+{
+  "story_id": "nasdaq-trading-hours-2026-12-14",
+  "format": "Crypto News",
+  "language": "en",
+  "duration_seconds": 60.0,
+  "hook_variant": "headline-first",
+  "keyword": "Nasdaq trading hours",
+  "caption": "Nasdaq trading hours already run 23 hours a day, five days a week. Latitude is a separate proposed venue for issuer-sponsored tokenized stocks, targeting Q2 2027 subject to regulatory approval. Trade publications have reported weekend plans. Nasdaq's launch announcement leaves the exact hours open.\n\nFollow @drack.news for one crypto story a day.\n\nSources: Nasdaq Market Hours, Nasdaq IR, CoinDesk, Blockhead and Crypto News Flash.\n\n#Nasdaq #TokenizedStocks #MarketHours #Tokenization #CryptoNews",
+  "video": "drack-nasdaq-trading-hours-2026-12-14.mp4",
+  "video_sha256": "1178827c2633e04756dd5d90ed9c20c861cf5da2062132e817e9d049e3b1df28",
+  "cover": "cover-nasdaq-trading-hours-2026-12-14.jpg",
+  "cover_sha256": "e94e076656041d0b6928aaa84f18d93e1b829eceeb8b840d4662e1d18549c6c9",
+  "verified_at": "2026-12-14T22:23:00+07:00",
+  "source_domains": [
+    "nasdaq.com",
+    "blockhead.co",
+    "coindesk.com",
+    "livemint.com",
+    "crypto-news-flash.com"
+  ],
+  "target_keywords": [
+    "Nasdaq trading hours",
+    "Nasdaq 23 hour trading",
+    "US overnight stock trading",
+    "Nasdaq Latitude hours",
+    "tokenized shares weekend trading",
+    "Nasdaq tokenized equities",
+    "after hours Nasdaq stocks",
+    "stock market daily trading break",
+    "Nasdaq Latitude regulatory approval",
+    "issuer sponsored stock tokens"
+  ],
+  "publish_after": "2026-12-14T19:00:00+07:00",
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  }
+}

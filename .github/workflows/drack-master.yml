@@ -16,9 +16,9 @@ on:
   workflow_dispatch:
     inputs:
       phase:
-        description: 'Read-only test phase'
+        description: 'Phase to preview or publish an authorized Reel'
         type: choice
-        options: [morning, evaluation, faq, seo, extra]
+        options: [morning, evaluation, faq, seo, extra, extra-followup]
         default: morning
       recover_morning:
         description: 'Publish today’s queued morning Reel if its scheduled run was missed'
@@ -40,7 +40,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   preview:
-    if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && !inputs.recover_morning && !inputs.recover_faq && inputs.phase != 'extra')
+    if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && !inputs.recover_morning && !inputs.recover_faq && inputs.phase != 'extra' && inputs.phase != 'extra-followup')
     runs-on: ubuntu-latest
     timeout-minutes: 5
     environment: INSTAGRAM_ACCESS_TOKEN
@@ -76,7 +76,7 @@ jobs:
       (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' &&
       ((inputs.recover_morning && !inputs.recover_faq && inputs.phase == 'morning') ||
       (inputs.recover_faq && !inputs.recover_morning && inputs.phase == 'faq') ||
-      (!inputs.recover_morning && !inputs.recover_faq && inputs.phase == 'extra'))))
+      (!inputs.recover_morning && !inputs.recover_faq && (inputs.phase == 'extra' || inputs.phase == 'extra-followup')))))
     permissions:
       contents: write
       actions: write
