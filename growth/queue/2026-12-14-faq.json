@@ -1,0 +1,38 @@
+{
+  "story_id": "faq-bitcoin-confirmations-2026-12-14",
+  "format": "Crypto FAQ",
+  "language": "en",
+  "duration_seconds": 36.366667,
+  "hook_variant": "answer-first",
+  "keyword": "Bitcoin confirmations",
+  "caption": "Bitcoin confirmations tell you how deep a payment is in the chain. Its first confirmation comes when a block includes the transaction. As new blocks are added, the confirmation count grows.\n\nSave this for your next Bitcoin transfer. Follow @drack.news for simple crypto answers.\n\n#Bitcoin #BitcoinConfirmations #Blockchain #CryptoFAQ #DrackNews",
+  "video": "drack-faq-bitcoin-confirmations-2026-12-14.mp4",
+  "video_sha256": "d1be6873ea5422dc34ece9a3cc40d14084a6d62fcf9b61ed8c682f7bec4462cb",
+  "cover": "cover-faq-bitcoin-confirmations-2026-12-14.jpg",
+  "cover_sha256": "01ea3ef73caf9d00cdc875d5c5c9e936f3ee702aade6c8b1c1039ed1ff1a610f",
+  "verified_at": "2026-12-14T15:59:00+07:00",
+  "source_domains": [
+    "developer.bitcoin.org",
+    "bitcoincore.org"
+  ],
+  "target_keywords": [
+    "Bitcoin confirmations",
+    "Bitcoin transaction confirmations",
+    "BTC payment confirmation",
+    "Bitcoin deposit pending",
+    "Bitcoin block confirmations",
+    "Bitcoin transaction status",
+    "Bitcoin block explorer transaction",
+    "Bitcoin first confirmation",
+    "BTC confirmations explained",
+    "Bitcoin transfer confirmation count"
+  ],
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  }
+}
