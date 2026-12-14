@@ -27,8 +27,9 @@ SLOTS = {
 # Owner-requested exception for the December 11 FAQ-first release.
 FAQ_FIRST_DAY = dt.date(2026, 12, 11)
 EXTRA_STORIES = {
-    FAQ_FIRST_DAY: ('claude-cryptography-explainer-2026-12-11', 'Crypto FAQ', dt.time(19), ('news', 'faq')),
-    dt.date(2026, 12, 13): ('kiyosaki-bitcoin-update-2026-12-13', 'Crypto News', dt.time(12), ('news',)),
+    FAQ_FIRST_DAY: ('claude-cryptography-explainer-2026-12-11', 'Crypto FAQ', dt.time(19), ('news', 'faq'), (30, 45)),
+    dt.date(2026, 12, 13): ('kiyosaki-bitcoin-update-2026-12-13', 'Crypto News', dt.time(12), ('news',), (30, 45)),
+    dt.date(2026, 12, 14): ('ethereum-staking-exit-2026-12-14', 'Crypto News', dt.time(19), ('faq',), (59.99, 60.01)),
 }
 HOOK_VARIANTS = {
     'Crypto News': ('impact-first', 'headline-first'),
@@ -161,8 +162,9 @@ def release(journal, draft, today, start, now, slot, *, transition_day=False):
     if draft.get('format') != expected_format:
         raise RuntimeError(f'Slot ini hanya untuk {expected_format}.')
     duration = draft.get('duration_seconds')
-    bounds = (35, 55) if transition_day else (59.99, 60.01)
-    minimum, maximum = bounds if slot == 'news' else (30, 45)
+    news_bounds = (35, 55) if transition_day else (59.99, 60.01)
+    bounds = news_bounds if slot == 'news' else (30, 45)
+    minimum, maximum = authorization[4] if authorization else bounds
     if type(duration) not in (int, float) or not minimum <= duration <= maximum:
         raise RuntimeError(f'Durasi {expected_format} tidak sesuai slot.')
 
