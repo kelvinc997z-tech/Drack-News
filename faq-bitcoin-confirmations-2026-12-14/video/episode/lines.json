@@ -1,11 +1,14 @@
 [
   {
     "id": "L01",
-    "text": "Bitcoin confirmations count blocks."
+    "text": "Bitcoin confirmations count blocks.",
+    "tempo": 1.18
   },
   {
     "id": "L02",
-    "text": "Your payment gets its first confirmation when it lands in a block."
+    "text": "Your payment gets its first confirmation when it lands in a block.",
+    "tempo": 0.89,
+    "hold": 1.0
   },
   {
     "id": "L03",
@@ -13,11 +16,14 @@
   },
   {
     "id": "L04",
-    "text": "When another block is added on top, the count rises to two. Each additional block makes the payment harder to reverse."
+    "text": "When another block is added on top, the count rises to two. Each additional block makes the payment harder to reverse.",
+    "tempo": 0.91,
+    "hold": 0.55
   },
   {
     "id": "L05",
-    "text": "If you are waiting for a deposit, check how many confirmations the recipient requires before treating it as complete."
+    "text": "If you are waiting for a deposit, check how many confirmations the recipient requires before treating it as complete.",
+    "hold": 0.5
   },
   {
     "id": "L06",

@@ -116,7 +116,16 @@ def main():
             c0, c1 = L['clip']; y = y[int(c0 * sr): int(c1 * sr) if c1 else None]
             nz = np.where(np.abs(y) > np.abs(y).max() * .02)[0]
             y = y[max(0, nz[0] - int(.03 * sr)): nz[-1] + int(.12 * sr)]
-        sf.write(os.path.join(WAV, L['id'] + '.wav'), y, sr, subtype='PCM_16'); dur[L['id']] = round(len(y) / sr, 3)
+        wav_path = os.path.join(WAV, L['id'] + '.wav')
+        sf.write(wav_path, y, sr, subtype='PCM_16')
+        tempo = L.get('tempo', 1.0)
+        if tempo != 1.0:
+            adjusted = subprocess.check_output([
+                'ffmpeg', '-v', 'error', '-i', wav_path, '-af', f'atempo={tempo}', '-f', 'wav', '-',
+            ])
+            y, sr = sf.read(io.BytesIO(adjusted), dtype='float32')
+            sf.write(wav_path, y, sr, subtype='PCM_16')
+        dur[L['id']] = round(len(y) / sr, 3)
         print(L['id'], dur[L['id']], L['text'])
     dur = {L['id']: dur[L['id']] for L in lines if L['id'] in dur}
     json.dump(dur, open(dpath, 'w'), indent=1)

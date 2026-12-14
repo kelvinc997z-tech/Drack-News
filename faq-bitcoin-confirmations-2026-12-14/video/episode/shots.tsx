@@ -3,15 +3,15 @@ import { Img, staticFile } from 'remotion';
 import { Stage, Block, Shadow, push } from '../src/three';
 import { F, INK, PAPER, SUB_DARK, SUB_LIGHT, Pill, Svg, Txt, cut, eio, lerp, seg, type Shot, type ShotProps } from '../src/kit';
 
-type Beat = 'arrival' | 'included' | 'next';
+type Beat = 'arrival' | 'included' | 'next' | 'settled';
 
 const ConfirmationCard = ({ t, d, dark, beat, title, detail, kicker }: ShotProps & {
   dark: boolean; beat: Beat; title: string; detail: string; kicker?: boolean;
 }) => {
   const glide = eio(seg(t, 0, 1.68));
   const included = beat !== 'arrival';
-  const next = beat === 'next';
-  const span = next ? glide : 0;
+  const next = beat === 'next' || beat === 'settled';
+  const span = beat === 'settled' ? 1 : glide;
   const fg = dark ? PAPER : INK;
   const sub = dark ? SUB_DARK : SUB_LIGHT;
   return <>
@@ -45,8 +45,8 @@ const ConfirmationCard = ({ t, d, dark, beat, title, detail, kicker }: ShotProps
 const S01: React.FC<ShotProps> = p => <ConfirmationCard {...p} beat="arrival" dark title="Bitcoin confirmations" detail="Confirmations count blocks" kicker />;
 const S02: React.FC<ShotProps> = p => <ConfirmationCard {...p} beat="included" dark={false} title="First confirmation" detail="A block includes the payment" />;
 const S03: React.FC<ShotProps> = p => <ConfirmationCard {...p} beat="included" dark title="1 confirmation" detail="Your payment is in this block" />;
-const S04: React.FC<ShotProps> = p => <ConfirmationCard {...p} beat="next" dark={false} title="2 confirmations" detail="A new block adds one confirmation" />;
-const S05: React.FC<ShotProps> = p => <ConfirmationCard {...p} beat="next" dark title="Check the recipient" detail="How many confirmations do they need?" />;
+const S04: React.FC<ShotProps> = p => <ConfirmationCard {...p} beat="next" dark={false} title={p.t < 1.55 ? "A new block arrives" : "2 confirmations"} detail="A new block adds one confirmation" />;
+const S05: React.FC<ShotProps> = p => <ConfirmationCard {...p} beat="settled" dark title="Check the recipient" detail="How many confirmations do they need?" />;
 const S06: React.FC<ShotProps> = ({ t }) => {
   const enter = eio(seg(t, 0, .5));
   return <>

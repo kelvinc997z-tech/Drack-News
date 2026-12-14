@@ -4,15 +4,15 @@
       "sound": "chime",
       "at": [
         "L01",
-        "keys"
+        "confirmations"
       ],
       "gain": 0.045
     },
     {
       "sound": "click",
       "at": [
-        "L03",
-        "withdrawing"
+        "L04",
+        "added"
       ],
       "gain": 0.035
     }

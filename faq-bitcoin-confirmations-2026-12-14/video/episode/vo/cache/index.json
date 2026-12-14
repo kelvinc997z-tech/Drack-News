@@ -10,5 +10,65 @@
    "use_speaker_boost": true
   },
   "say": "Follow Drack News for simple crypto answers."
+ },
+ "L01": {
+  "key": "41a510f5f97d3855",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Bitcoin confirmations count blocks."
+ },
+ "L02": {
+  "key": "a3bdd2fe085ab257",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Your payment gets its first confirmation when it lands in a block."
+ },
+ "L03": {
+  "key": "45ed3fc284388d94",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Picture sending Bitcoin. Once a block includes your payment, the count shows one. That block stays in view as the chain grows."
+ },
+ "L04": {
+  "key": "a776f43fd6f76761",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "When another block is added on top, the count rises to two. Each additional block makes the payment harder to reverse."
+ },
+ "L05": {
+  "key": "df6532674f172582",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "If you are waiting for a deposit, check how many confirmations the recipient requires before treating it as complete."
  }
 }
