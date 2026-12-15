@@ -1,0 +1,74 @@
+{
+ "L01": {
+  "key": "b8456f604931c227",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Indonesia’s sharia crypto fatwa covers backed assets."
+ },
+ "L02": {
+  "key": "8398978af2121ab5",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "The Indonesian Ulema Council says its national sharia council approved guidance for that specific category of crypto."
+ },
+ "L03": {
+  "key": "50e6ec5e1387129c",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "The two kinds of backing named are commodities and sharia-compliant securities. Commodity backing needs to be halal and approved by the council."
+ },
+ "L04": {
+  "key": "8fe0e92ab16a19b6",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Picture a token sitting above a real asset. The asset underneath is the backing. A label on the token tells you what the issuer claims."
+ },
+ "L05": {
+  "key": "55ddce8ac95b4f7a",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "The council says the fatwa can guide Indonesia’s financial regulator. For any particular token, check the backing and look for official confirmation before relying on a sharia claim."
+ },
+ "L06": {
+  "key": "024756405900bc70",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Follow Drack News for one crypto story a day."
+ }
+}
