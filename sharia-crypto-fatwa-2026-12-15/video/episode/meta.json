@@ -1,58 +1,58 @@
 {
- "title": "Indonesia's sharia crypto fatwa is not out yet",
- "series": "DRACK News Crypto News extra, English",
- "language": "en",
- "composition": "DrackExplainer",
- "fps": 30,
- "output": {
-  "video": "out/reel.mp4",
-  "srt": "out/reel.srt",
-  "audio": "audio/episode_mix.flac",
-  "cover": "out/cover.png"
- },
- "cta": "Follow DRACK News for one crypto story a day.",
- "disclaimer": "Not financial or religious advice.",
- "timing": {
-  "lead": 0.1,
-  "tail": 0.2,
-  "endHold": 1.6
- },
- "keywordProperNames": [
-  "Indonesia",
-  "Indonesia's",
-  "OJK",
-  "DSN-MUI",
-  "Islamic",
-  "December",
-  "November",
-  "DRACK"
- ],
- "voice": {
-  "provider": "elevenlabs",
-  "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
-  "voiceName": "Liam",
-  "model": "eleven_v4",
-  "settings": {
-   "stability": 0.5,
-   "similarity_boost": 0.75,
-   "style": 0.1,
-   "use_speaker_boost": true
+  "title": "Indonesia's sharia crypto fatwa covers backed assets",
+  "series": "DRACK News Crypto News extra, English",
+  "language": "en",
+  "composition": "DrackExplainer",
+  "fps": 30,
+  "output": {
+    "video": "out/reel.mp4",
+    "srt": "out/sharia-crypto-fatwa-en.srt",
+    "audio": "audio/episode_mix.flac",
+    "cover": "out/cover.png"
   },
-  "seed": 20261215,
-  "cache": "episode/vo/cache"
- },
- "asr": {
-  "model": "small",
-  "prompt": "Crypto news: Indonesia, sharia-compliant crypto, a fatwa, OJK, the financial regulator, DSN-MUI, the national sharia council, sukuk, DRACK News."
- },
- "cover": {
-  "kicker": "DRACK NEWS · CRYPTO",
-  "headline": [
-   "Sharia crypto",
-   "fatwa: *not yet*"
+  "cta": "Follow DRACK News for one crypto story a day.",
+  "disclaimer": "Not financial or religious advice.",
+  "timing": {
+    "lead": 0.1,
+    "tail": 0.2,
+    "endHold": 1.95
+  },
+  "keywordProperNames": [
+    "Indonesia",
+    "Indonesia's",
+    "OJK",
+    "DSN-MUI",
+    "Islamic",
+    "December",
+    "November",
+    "DRACK"
   ],
-  "headlineSize": 100,
-  "pill": "Still being drafted",
-  "model": "scale"
- }
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+    "voiceName": "Liam",
+    "model": "eleven_v4",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "style": 0.1,
+      "use_speaker_boost": true
+    },
+    "seed": 20261215,
+    "cache": "episode/vo/cache"
+  },
+  "asr": {
+    "model": "small",
+    "prompt": "Indonesia, sharia crypto fatwa, Indonesia’s national sharia council, backed crypto, sharia-compliant securities, commodity, regulator, DRACK News."
+  },
+  "cover": {
+    "kicker": "DRACK NEWS · CRYPTO NEWS",
+    "headline": [
+      "Sharia crypto",
+      "*fatwa*"
+    ],
+    "headlineSize": 102,
+    "pill": "BACKED ASSETS ONLY",
+    "model": "scale"
+  }
 }
