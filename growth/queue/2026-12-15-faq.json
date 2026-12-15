@@ -1,0 +1,38 @@
+{
+  "story_id": "faq-swap-slippage-2026-12-15",
+  "format": "Crypto FAQ",
+  "language": "en",
+  "duration_seconds": 36.0,
+  "hook_variant": "question-first",
+  "keyword": "Swap slippage",
+  "caption": "Swap slippage is the gap between the quote and the price your swap actually gets. Another trade can move the pool before yours executes.\n\nCheck “minimum received” before confirming a swap. Save this for the next time a quote moves. Follow @drack.news for simple crypto answers.\n\n#SwapSlippage #DeFi #CryptoFAQ #CryptoEducation #DrackNews",
+  "video": "drack-faq-swap-slippage-2026-12-15.mp4",
+  "video_sha256": "2e9d368fe814a336860a0a4370adeaf89e6e17eff8b2efb026c9d9e06b11f154",
+  "cover": "cover-faq-swap-slippage-2026-12-15.jpg",
+  "cover_sha256": "509fa205fee89041c1636ce95012bf52b9c72715313adaf74bd8ef95ebdf8673",
+  "verified_at": "2026-12-15T08:36:00+07:00",
+  "source_domains": [
+    "developers.uniswap.org",
+    "support.uniswap.org"
+  ],
+  "target_keywords": [
+    "swap slippage",
+    "why swap price changes",
+    "minimum received in crypto swap",
+    "DeFi liquidity pool",
+    "swap quote vs executed price",
+    "crypto swap failed",
+    "slippage tolerance explained",
+    "exact input swap",
+    "token swap minimum output",
+    "price impact vs slippage"
+  ],
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  }
+}
