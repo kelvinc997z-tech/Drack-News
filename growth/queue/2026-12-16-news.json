@@ -1,0 +1,39 @@
+{
+  "story_id": "uk-sterling-stablecoins-2026-12-16",
+  "format": "Crypto News",
+  "language": "en",
+  "duration_seconds": 60.0,
+  "hook_variant": "headline-first",
+  "keyword": "UK stablecoin rules",
+  "caption": "UK stablecoin rules are final. The Bank of England kept a temporary £40 billion cap on the outstanding value of each systemic sterling stablecoin. A token can change wallets without increasing outstanding supply. Issuers generally have 24 hours after a complete redemption request to initiate payment at face value.\n\nFollow @drack.news for one crypto story a day.\n\nSources: Bank of England, The Block and Cointelegraph.\n\n#Stablecoin #UKCrypto #CryptoRegulation #CryptoNews #DrackNews",
+  "video": "drack-uk-stablecoin-rules-2026-12-16.mp4",
+  "video_sha256": "6929c77d063b544fd01510a94d3d5fd8ce6e3d146314403e56b5d65ab5b4ca02",
+  "cover": "cover-uk-stablecoin-rules-2026-12-16.jpg",
+  "cover_sha256": "f069bbf60ea55fbeb3ed28babc8a2faf09fa970c83972f4059d40a4934f3e0a2",
+  "verified_at": "2026-12-16T04:46:00+07:00",
+  "source_domains": [
+    "bankofengland.co.uk",
+    "theblock.co",
+    "cointelegraph.com"
+  ],
+  "target_keywords": [
+    "UK stablecoin rules",
+    "Bank of England stablecoins",
+    "sterling stablecoins",
+    "systemic stablecoins",
+    "stablecoin issuance cap",
+    "outstanding token supply",
+    "stablecoin redemption",
+    "UK crypto regulation",
+    "payment stablecoins",
+    "stablecoin payments"
+  ],
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  }
+}
