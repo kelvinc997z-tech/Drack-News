@@ -11,7 +11,7 @@ import META from '../episode/meta.json';
 const BG = 'radial-gradient(ellipse 70% 55% at 50% 48%, #EFEFEF 0%, #E6E6E4 55%, #D0D0CD 100%)';
 // one hero object per cover; add a case when a new model should be available as a cover
 const HERO: Record<string, React.ReactNode> = {
-  'issuance-tray': <group position={[0, .55, 0]} scale={.82}><IssuanceTray /></group>,
+  'issuance-tray': <group position={[0, .55, 0]} scale={.57}><IssuanceTray /></group>,
   padlock: <group position={[0, .22, 0]} rotation={[0, .25, 0]}><Padlock size={.46} /></group>,
   coin: <group position={[0, .62, 0]}><Coin size={.42} rot={.5} tilt={.15} /></group>,
   key: <group position={[-.35, .62, 0]} rotation={[0, .3, -.4]}><Key size={.5} /></group>,
@@ -28,7 +28,7 @@ export const Cover: React.FC = () => {
   return <AbsoluteFill style={{ background: BG }}>
     <div style={{ position: 'absolute', top: 690, left: 260, width: 560, height: 762, WebkitMaskImage: 'radial-gradient(ellipse 48% 50% at 50% 50%, #000 70%, transparent 100%)' }}>
       <div style={{ position: 'absolute', left: -260, top: -690, width: 1080, height: 1920 }}>
-        <Stage cam={[0, 1.2, 8.6]} target={[0, .55, 0]}>{HERO[c.model] ?? HERO.padlock}</Stage>
+        <Stage cam={c.model === 'issuance-tray' ? [3.4, 4.5, 7.9] : [0, 1.2, 8.6]} target={[0, .55, 0]}>{HERO[c.model] ?? HERO.padlock}</Stage>
       </div>
     </div>
     <div style={{ position: 'absolute', top: 330, width: '100%', textAlign: 'center', ...F.sans(40, 500), letterSpacing: 10, color: SUB_LIGHT }}>{c.kicker}</div>
