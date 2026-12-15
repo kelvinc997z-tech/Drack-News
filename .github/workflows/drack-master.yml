@@ -31,6 +31,7 @@ on:
 permissions:
   contents: read
 env:
+  DRACK_V3_ENABLED: ${{ vars.DRACK_V3_ENABLED || 'true' }}
   DRACK_START_DATE: ${{ vars.DRACK_START_DATE || '2026-12-10' }}
   DRACK_TWO_SLOT_START: '2026-12-11'
   DRACK_ENABLED: ${{ vars.DRACK_ENABLED || 'true' }}

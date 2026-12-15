@@ -27,6 +27,8 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
 
 
 def request(service, url, secret, header, prefix='', query=None, form=None):
+    if os.environ.get('DRACK_OFFLINE', '').lower() == 'true':
+        raise APIError(f'{service} dinonaktifkan dalam pengujian offline')
     value = os.environ.get(secret)
     if not value:
         raise APIError(f'GitHub Secret {secret} belum tersedia')

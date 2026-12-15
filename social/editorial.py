@@ -1,6 +1,7 @@
 """Find recent crypto coverage and generate the next day's English SEO inputs."""
 import datetime as dt
 from email.utils import parsedate_to_datetime
+import os
 import re
 import urllib.error
 import urllib.request
@@ -26,6 +27,8 @@ KEYWORDS = {
 
 
 def discover(now):
+    if os.environ.get('DRACK_OFFLINE', '').lower() == 'true':
+        return [], list(FEEDS)
     articles = []
     unavailable = []
     for source, url in FEEDS.items():
@@ -65,13 +68,21 @@ def plan(articles, unavailable, recent=()):
             bucket.append(article)
             seen.add(source)
         sources = diverse + extras
-        line = f'{keyword} explained: what happened and why it matters for crypto.'
+        topic = keyword
+        headline = sources[0][1].strip()
+        # An event-specific phrase avoids repeating broad caption leads such
+        # as "Bitcoin" across unrelated stories. This is still an unverified
+        # research candidate, never a publishable or fact-checked draft.
+        keyword = ' '.join(headline.split()[:9]).rstrip('.,;:!?') or topic
+        line = headline if headline else f'{topic}: verify the latest development before writing the script.'
         kind = 'Crypto News'
     else:
         keyword, sources, line, kind = 'Bitcoin transaction fees', [], 'Bitcoin transaction fees explained: what are you paying for?', 'Crypto FAQ'
-    tag = '#' + ''.join(keyword.split())
+        topic = keyword
+    tag = '#' + re.sub(r'[^A-Za-z0-9_]', '', topic)
     return {
-        'format': kind, 'keyword': keyword, 'caption_first_line': line, 'screen_keyword': keyword,
+        'format': kind, 'topic': topic, 'keyword': keyword, 'caption_first_line': line, 'screen_keyword': keyword,
+        'status': 'research-candidate', 'facts_checked': False,
         'hashtags': [tag, '#CryptoNews' if sources else '#CryptoEducation', '#DrackNews'],
         'target_keywords': [
             keyword, f'{keyword} explained', f'{keyword} {kind}', f'{keyword} discussion',

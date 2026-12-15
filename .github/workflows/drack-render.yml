@@ -99,30 +99,7 @@ jobs:
           ffmpeg -v error -y -i out/reel-cover.png -q:v 2 out/reel-cover.jpg
           ffmpeg -v error -y -i out/reel-cover.png -vf crop=1080:1440:0:240 -q:v 2 out/reel-cover-grid.jpg
           python3 tools/checks.py all --video out/reel.mp4
-          python3 - <<'PY'
-          import json
-          import subprocess
-          from pathlib import Path
-          result = subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'v:0',
-                                            '-show_entries', 'stream=width,height,r_frame_rate,nb_frames:format=duration',
-                                            '-of', 'json', 'out/reel.mp4'])
-          info = json.loads(result)
-          video = info['streams'][0]
-          if (video['width'], video['height'], video['r_frame_rate']) != (1080, 1920, '30/1'):
-              raise SystemExit('Reel perlu format 1080×1920 pada 30 fps')
-          meta = json.loads(Path('episode/meta.json').read_text())
-          if meta.get('episode_format') == 'Crypto FAQ' and meta.get('target_duration_seconds') is not None:
-              raise SystemExit('Crypto FAQ memakai durasi 30–45 detik')
-          if meta.get('target_duration_seconds') == 60:
-              if int(video['nb_frames']) != 1800:
-                  raise SystemExit('Reel 60 detik perlu tepat 1.800 frame')
-          elif meta.get('episode_format') == 'Crypto News':
-              raise SystemExit('Crypto News perlu target_duration_seconds 60')
-          else:
-              minimum, maximum = (30, 45) if meta.get('episode_format') == 'Crypto FAQ' else (35, 55)
-              if not minimum * 30 <= int(video['nb_frames']) <= maximum * 30:
-                  raise SystemExit(f'Reel perlu durasi {minimum}–{maximum} detik')
-          PY
+          python3 "$GITHUB_WORKSPACE/social/render_policy.py" episode/meta.json --video out/reel.mp4
       - uses: actions/upload-artifact@v4
         if: always() && steps.validate.conclusion == 'success' && (inputs.mode == 'cached' || inputs.mode == 'narration')
         with:

@@ -1,11 +1,15 @@
 """Persist the publishing journal on a private GitHub branch using non-forced Git pushes."""
 import json
+import os
 import subprocess
 
 REF = 'refs/heads/drack-v2-state'
 
 
 def git(*args, input=None):
+    if os.environ.get('DRACK_OFFLINE', '').lower() == 'true' and any(
+            argument in ('ls-remote', 'fetch', 'push') for argument in args):
+        raise RuntimeError('Akses jurnal GitHub dinonaktifkan dalam pengujian offline')
     result = subprocess.run(['git', *args], input=input, text=True, capture_output=True)
     if result.returncode:
         raise RuntimeError(f'Git {args[0]} gagal untuk jurnal publikasi')
