@@ -32,3 +32,19 @@ Isi `duration_seconds` dari track video akhir, 60 detik untuk News rutin dan 30�
 Untuk slot khusus, `publish_after` dapat berisi timestamp dengan zona waktu pada tanggal yang sama. Jadwal GitHub perlu memiliki slot yang memicu publisher pada atau setelah waktu tersebut.
 
 Untuk eksperimen hook, isi `hook_variant` dengan `headline-first` atau `impact-first` pada Crypto News, dan `question-first` atau `answer-first` pada Crypto FAQ. Kolom bersifat opsional untuk manifest terdahulu.
+
+## Profil V3
+
+Manifest produksi V3 menambahkan `production_profile: "v3"`, `duration_variant`,
+`target_duration_seconds`, `experiment_id`, `experiment_variant`, dan
+`distribution_mode: "regular"`. FAQ `short` memakai 18–22 detik (target rencana 20),
+sedangkan FAQ/News `standard` memakai 30–35 detik (target rencana 32). Isi
+`duration_seconds` dari video final; durasi harus cocok dengan target pada 30 fps.
+Slot, hash media, pemeriksaan sumber, dan semua QA tetap wajib.
+
+Hasil `growth_engine.py` adalah brief dengan `status: "draft"`, `publish_ready: false`,
+dan semua pemeriksaan `false`, disimpan di luar antrean ini. Selesaikan produksi
+dengan narasi Liam, tinjau sumber dan video final, lalu buat manifest produksi
+berdasarkan hasil pemeriksaan yang sebenarnya. Preview bersuara hening ditandai
+`preview_only`/`audio_mode: "silent-preview"` dan ditolak publisher. Jangan memakai
+file preview sebagai media final. Lihat [V3.md](../V3.md) untuk contoh perintah.

@@ -1,0 +1,20 @@
+{
+  "schema_version": 3,
+  "experiment_id": "drack-v3-growth",
+  "mode": "production-compatible",
+  "days": 7,
+  "timezone": "Asia/Jakarta",
+  "slots": {"news": "07:45", "faq": "19:00"},
+  "checkpoint": "24h",
+  "min_samples_per_hook": 3,
+  "faq_sequence": ["A", "B", "C", "D", "A", "B", "C"],
+  "variants": {
+    "A": {"format": "Crypto FAQ", "hook_variant": "question-first", "duration_variant": "short", "target_duration_seconds": 20},
+    "B": {"format": "Crypto FAQ", "hook_variant": "answer-first", "duration_variant": "short", "target_duration_seconds": 20},
+    "C": {"format": "Crypto FAQ", "hook_variant": "question-first", "duration_variant": "standard", "target_duration_seconds": 32},
+    "D": {"format": "Crypto FAQ", "hook_variant": "answer-first", "duration_variant": "standard", "target_duration_seconds": 32},
+    "E": {"format": "Crypto News", "hook_variant": "impact-first", "duration_variant": "standard", "target_duration_seconds": 32}
+  },
+  "publication": "draft-only",
+  "audio_testing": "offline-only"
+}

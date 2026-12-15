@@ -14,7 +14,6 @@ e.g. one sentence of it, without a new request. A line is fetched at most once p
 Auth: set ELEVENLABS_API_KEY from GitHub Secrets for requests that need new audio.
 Exit codes: 0 ok · 1 bad input / missing cache in --offline · 2 network or API refusal (e.g. 401/402 plan limits)."""
 import sys, io, os, json, hashlib, subprocess, argparse, ssl, urllib.request, urllib.error
-import numpy as np, soundfile as sf
 
 API = 'https://api.elevenlabs.io/v1/text-to-speech/{voice}?output_format=mp3_44100_128'
 
@@ -32,6 +31,8 @@ def ctx():
 
 
 def fetch(voice, body, path):
+    if os.environ.get('DRACK_OFFLINE', '').casefold() == 'true':
+        sys.exit('DRACK_OFFLINE=true blocks all new ElevenLabs audio requests')
     key = os.environ.get('ELEVENLABS_API_KEY')
     if not key:
         sys.exit('ELEVENLABS_API_KEY is required for new audio')
@@ -60,6 +61,7 @@ def fetch(voice, body, path):
 
 
 def decode(mp3):
+    import numpy as np, soundfile as sf
     try: r = subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', mp3, '-ac', '1', '-f', 'wav', '-'], capture_output=True, check=True)
     except FileNotFoundError: sys.exit('tts.py: ffmpeg is needed on PATH')
     except subprocess.CalledProcessError: return None
@@ -74,6 +76,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--only', default=''); ap.add_argument('--offline', action='store_true'); ap.add_argument('--dry-run', action='store_true')
     a = ap.parse_args()
+    a.offline = a.offline or os.environ.get('DRACK_OFFLINE', '').casefold() == 'true'
     v = META['voice']; voice, model, settings, seed = v['voiceId'], v['model'], v['settings'], v.get('seed')
     lines = LINES
     cdir = path(v.get('cache', 'episode/vo/cache')); os.makedirs(cdir, exist_ok=True); os.makedirs(WAV, exist_ok=True)
@@ -89,6 +92,7 @@ def main():
             key = hashlib.sha1(json.dumps([voice, model, settings, says[i]], ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:16]
             if (not only or L['id'] in only) and not os.path.exists(os.path.join(cdir, key + '.mp3')): print('would fetch', L['id'], len(says[i]), 'chars'); n += len(says[i])
         print('total', n, 'characters'); return
+    import numpy as np, soundfile as sf
     for i, L in enumerate(lines):
         if only and L['id'] not in only: continue
         if a.offline:

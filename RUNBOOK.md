@@ -1,4 +1,13 @@
-# DRACK News Agent V2
+# DRACK News Agent V3
+
+V3 berlaku sebagai tambahan pada alur publikasi existing. Jadwal 07.45 News, 08.00
+evaluasi, dan 19.00 FAQ WIB tetap sama. Manifest tanpa `production_profile` tetap
+memakai aturan durasi legacy di bawah; manifest V3 memakai profil eksplisit pada
+[panduan V3](growth/V3.md). Jurnal tetap di branch `drack-v2-state` agar riwayat
+publikasi dan pencegahan duplikasi tidak terputus. `DRACK_V3_ENABLED=false` hanya
+menonaktifkan pengambilan Insights tambahan dan perencanaan V3; publikasi tetap berjalan.
+
+## Kontrak produksi existing
 
 Target aktif V2 adalah 10.000 followers selama 30 hari dengan anggaran tambahan Rp0. Video dan caption memakai bahasa Inggris. Laporan memakai bahasa Indonesia. Format 3D, Remotion, branding, dan suara Liam mengikuti episode yang sudah ada.
 

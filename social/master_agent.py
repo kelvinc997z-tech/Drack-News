@@ -1,5 +1,6 @@
 """Run the scheduled DRACK editorial, publication and reporting tasks."""
 import argparse
+import copy
 import datetime as dt
 import hashlib
 import json
@@ -15,7 +16,9 @@ from agent_state import Journal
 from api import APIError, IG, graph
 from editorial import discover, format_plan, plan
 from ig_publish import check_caption, prepare, publish
-from ig_report import ROOT, WIB, capture_24h_scores, load_history, observation, report, snapshot
+from ig_report import ROOT, WIB, capture_24h_scores, capture_insight_snapshots, load_history, observation, report, snapshot
+from growth_engine import build_experiment, daily_recommendation
+from render_policy import duration_bounds, validate_duration
 
 MEDIA = 'https://kelvinc997z-tech.github.io/drack-news-media'
 QUEUE = ROOT / 'growth/queue'
@@ -47,6 +50,61 @@ def campaign(today, start):
 
 def flag(name):
     return os.environ.get(name) == 'true'
+
+
+def growth_enabled():
+    return os.environ.get('DRACK_V3_ENABLED', 'true').lower() == 'true'
+
+
+def collect_growth(media, now, journal, fetcher=None):
+    """Optional measurements never prevent a scheduled publication from completing."""
+    if not journal or not growth_enabled():
+        return {}
+    try:
+        return capture_insight_snapshots(media, now, journal.data['posts'], fetcher=fetcher)
+    except (RuntimeError, OSError, ValueError, KeyError, TypeError) as error:
+        print(f'Insights V3 ditunda ({type(error).__name__}); jurnal publikasi tetap dipertahankan.')
+        return {}
+
+
+def growth_plan(journal, research, today, now):
+    """Write producer drafts and recommendations, never approved publishing manifests."""
+    if not growth_enabled():
+        return
+    ledger = journal.data['posts'] if journal else {}
+    saved = journal.data.setdefault('growth_v3', {}) if journal else {}
+    start_value = saved.get('experiment_start')
+    experiment_start = dt.date.fromisoformat(start_value) if start_value else today + dt.timedelta(days=1)
+    if today >= experiment_start + dt.timedelta(days=7):
+        experiment_start = today + dt.timedelta(days=1)
+    recommendation = daily_recommendation(ledger)
+    experiment = build_experiment(experiment_start, ledger=ledger, research=research)
+    OUTPUT.mkdir(parents=True, exist_ok=True)
+    for name, data in [('v3-experiment.json', experiment), ('v3-recommendation.json', recommendation)]:
+        (OUTPUT / name).write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    saved.update(experiment_start=experiment_start.isoformat(), updated_at=now.isoformat(),
+                 recommendation=recommendation)
+    research['growth_v3'] = {'experiment_start': experiment_start.isoformat(),
+                            'recommendation': recommendation,
+                            'draft_artifact': 'v3-experiment.json'}
+    save_output('growth-v3.md', '# DRACK Growth V3\n\n'
+                f'- Eksperimen dimulai {experiment_start} WIB.\n'
+                '- Rencana produser: v3-experiment.json. Rekomendasi: v3-recommendation.json.\n'
+                '- Jadwal tetap 07.45 News dan 19.00 FAQ; draft melewati QA produksi sebelum masuk antrean.\n')
+
+
+class OfflineJournal:
+    """An isolated fixture journal; it has no GitHub client or remote write path."""
+
+    def __init__(self, state):
+        self.data = copy.deepcopy(state)
+        self.data.setdefault('posts', {})
+        self.data.setdefault('reports', {})
+
+    def save(self):
+        OUTPUT.mkdir(parents=True, exist_ok=True)
+        (OUTPUT / 'offline-state.json').write_text(
+            json.dumps(self.data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 
 
 def normalize(text):
@@ -110,6 +168,13 @@ def recent_media(first_page, start):
 
 
 def validate_draft(raw, now):
+    if (('preview_only' in raw and raw['preview_only'] is not False)
+            or raw.get('audio_mode') == 'silent-preview'
+            or raw.get('status') in ('draft', 'candidate', 'preview')
+            or ('publish_ready' in raw and raw['publish_ready'] is not True)):
+        raise RuntimeError('Draft atau preview belum menjadi manifest produksi yang telah diperiksa.')
+    if raw.get('production_profile', 'legacy') not in ('legacy', 'v3'):
+        raise RuntimeError('Profil produksi tidak dikenal.')
     if raw.get('format') not in ('Crypto News', 'Crypto FAQ') or raw.get('language') != 'en':
         raise RuntimeError('Format atau bahasa draft belum valid.')
     if 'hook_variant' in raw and raw['hook_variant'] not in HOOK_VARIANTS[raw['format']]:
@@ -168,9 +233,13 @@ def release(journal, draft, today, start, now, slot, *, transition_day=False):
     duration = draft.get('duration_seconds')
     news_bounds = (35, 55) if transition_day else (59.99, 60.01)
     bounds = news_bounds if slot == 'news' else (30, 45)
+    if draft.get('production_profile') == 'v3' and not authorization:
+        bounds = duration_bounds(draft, transition_day=transition_day)
     minimum, maximum = authorization[4] if authorization else bounds
     if type(duration) not in (int, float) or not minimum <= duration <= maximum:
         raise RuntimeError(f'Durasi {expected_format} tidak sesuai slot.')
+    if draft.get('production_profile') == 'v3':
+        validate_duration(draft, duration)
 
     posts = journal.data['posts']
     if any(entry['status'] == 'pending' for entry in posts.values()):
@@ -208,6 +277,10 @@ def release(journal, draft, today, start, now, slot, *, transition_day=False):
     # Claim the slot durably before Instagram can receive a publish request.
     entry = dict(story_id=draft['story_id'], digest=draft['video_sha256'], status='pending', container=container,
                  video=video, format=draft['format'], duration_seconds=duration, hook_variant=draft.get('hook_variant'))
+    for field in ('keyword', 'topic', 'production_profile', 'duration_variant', 'experiment_id',
+                  'experiment_variant', 'distribution_mode'):
+        if field in draft:
+            entry[field] = draft[field]
     posts[key] = entry
     journal.save()
     if duplicate(recent_media(graph(f'{IG}/media', **query), start), today, caption, topic, start, slot):
@@ -216,6 +289,7 @@ def release(journal, draft, today, start, now, slot, *, transition_day=False):
         return entry, 'Instagram menerima unggahan lain sebelum publikasi V2.'
     entry['id'] = publish(container)
     entry['status'] = 'published'
+    entry['published_at'] = now.isoformat()
     journal.save()
     return entry, 'Reel diterbitkan.'
 
@@ -231,13 +305,30 @@ def save_output(name, text):
 
 
 def main():
+    global OUTPUT
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('phase', choices=('morning', 'faq', 'evaluation', 'seo', 'scheduled-publish', *EXTRA_SLOTS))
     parser.add_argument('--live', action='store_true')
+    parser.add_argument('--offline-fixture', type=Path, help='JSON fixture for evaluation/SEO without any API or GitHub calls')
+    parser.add_argument('--output-dir', type=Path, help='Local report and draft output directory')
     args = parser.parse_args()
+    if args.offline_fixture and (args.live or args.phase not in ('evaluation', 'seo')):
+        parser.error('--offline-fixture hanya untuk evaluation/seo tanpa --live')
+    if args.output_dir:
+        destination = args.output_dir.resolve()
+        if destination == QUEUE.resolve() or QUEUE.resolve() in destination.parents:
+            parser.error('Output draft dan laporan harus berada di luar antrean produksi')
+        OUTPUT = destination
     if args.phase == 'scheduled-publish' and not args.live:
         parser.error('scheduled-publish memerlukan --live')
     now = dt.datetime.now(dt.timezone.utc)
+    fixture = None
+    if args.offline_fixture:
+        os.environ['DRACK_OFFLINE'] = 'true'
+        fixture = json.loads(args.offline_fixture.read_text(encoding='utf-8'))
+        now = dt.datetime.fromisoformat(fixture['now'])
+        if now.tzinfo is None:
+            parser.error('Timestamp fixture perlu zona waktu')
     today = now.astimezone(WIB).date()
     start_value = os.environ.get('DRACK_START_DATE', '')
     start = dt.date.fromisoformat(start_value) if start_value else None
@@ -250,7 +341,8 @@ def main():
         print('Slot laporan ini berada di luar tanggal jadwalnya.')
         return
 
-    journal = None
+    journal = OfflineJournal(fixture.get('state', {})) if fixture is not None else None
+    fetcher = (lambda item: (fixture.get('insights', {}).get(item['id'], {}), '')) if fixture is not None else None
     if args.phase == 'scheduled-publish':
         slot = active_publication_slot(now)
         if slot is None:
@@ -263,7 +355,7 @@ def main():
             return
 
     try:
-        account, media = snapshot()
+        account, media = (fixture['account'], fixture['media']) if fixture is not None else snapshot()
     except APIError as error:
         save_output('daily.md', f'# DRACK News · {today} WIB\n\n- Gagal membaca akun Instagram. {error}\n')
         if args.live:
@@ -276,13 +368,16 @@ def main():
         capture_24h_scores(media, now, journal.data['posts'])
 
     if args.phase in ('evaluation', 'seo'):
+        insight_cache = collect_growth(media, now, journal, fetcher)
         history = load_history(ROOT / 'growth/daily-log.csv')
         if journal:
             history += list(journal.data['reports'].values())
         if args.phase == 'evaluation':
             yesterday = today - dt.timedelta(days=1)
             save_output('daily.md', report(account, media, history, now, start,
-                                           journal.data['posts'] if journal else None, reel_day=yesterday))
+                                           journal.data['posts'] if journal else None, reel_day=yesterday,
+                                           insight_cache=insight_cache if journal and growth_enabled() else None,
+                                           fetch_insights=fixture is None and not (journal and growth_enabled())))
         else:
             recent = [
                 item for item in media
@@ -297,9 +392,15 @@ def main():
             if not recent:
                 review += '- Belum ada Reel untuk slot hari ini.\n'
             save_output('seo-review.md', review)
-        research = plan(*discover(now), recent=[item.get('caption') or '' for item in media[:3]])
+        articles, unavailable = discover(now) if fixture is None else ([], [])
+        research = plan(articles, unavailable, recent=[item.get('caption') or '' for item in media[:3]])
         plan_day = today + dt.timedelta(days=1)
+        research['for_date'] = plan_day.isoformat()
         save_output('seo.md', format_plan(research, plan_day))
+        try:
+            growth_plan(journal, research, today, now)
+        except (RuntimeError, OSError, ValueError, KeyError, TypeError) as error:
+            print(f'Rencana V3 ditunda ({type(error).__name__}); jadwal produksi tidak berubah.')
         if journal:
             journal.data['reports'][str(today)] = observation(account, media, now)
             journal.data.setdefault('seo', {})[str(plan_day)] = research
@@ -346,6 +447,8 @@ def main():
         details += '\n'.join(f'- {term}' for term in targets) + '\n'
     save_output('publication.md', details)
     if journal:
+        if not failure:
+            collect_growth(media, dt.datetime.now(dt.timezone.utc), journal, fetcher)
         journal.save()
     if failure:
         sys.exit(1)
