@@ -1,6 +1,6 @@
 # Instagram caption: DRACK News extra, sharia crypto fatwa
 
-# English (for reel.mp4)
+# English
 
 Indonesia's fatwa on sharia-compliant crypto is not out yet.
 
