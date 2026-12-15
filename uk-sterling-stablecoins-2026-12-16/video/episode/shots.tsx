@@ -2,17 +2,23 @@ import React from 'react';
 import { Img, staticFile } from 'remotion';
 import { Stage, Shadow, push, Scroll } from '../src/three';
 import { IssuanceTray } from '../src/three/models/IssuanceTray';
-import { Svg, Pill, F, Txt, INK, PAPER, SUB_DARK, SUB_LIGHT, cut, eio, lerp, seg, type Shot, type ShotProps } from '../src/kit';
+import { Svg, Pill, F, Txt, INK, PAPER, SUB_DARK, SUB_LIGHT, cut, W, eio, lerp, seg, type Shot, type ShotProps } from '../src/kit';
 
 type Visual = 'opening' | 'policy' | 'issuance' | 'transfer' | 'redemption';
-const Card = ({t,d,dark,title,detail,visual,kicker}: ShotProps & {
+const Card = ({T,t,d,dark,title,detail,visual,kicker}: ShotProps & {
   dark: boolean; title: string; detail: string; visual: Visual; kicker?: boolean;
 }) => {
   const opening = eio(seg(t, 0, 1.5));
-  const issuing = eio(seg(t, d * .18, d * .45));
-  const redeeming = eio(seg(t, d * .62, d * .84));
-  const fill = visual === 'opening' ? .72 + .28 * opening : visual === 'issuance' ? .37 + .63 * issuing - .24 * redeeming : visual === 'redemption' ? 1 - .24 * redeeming : 1;
-  const flight = visual === 'transfer' ? eio(seg(t, d * .19, d * .78)) : 0;
+  const beat = (line: string, word: string, duration: number) => {
+    const start = W(line, word);
+    return eio(seg(T, start - .25, start + duration));
+  };
+  let fill = 1;
+  let flight = 0;
+  if (visual === 'opening') fill = .72 + .28 * opening;
+  if (visual === 'issuance') fill = .53 + .47 * beat('L03', 'creates', 1.6) - .26 * beat('L03', 'removes', 1.5);
+  if (visual === 'transfer') flight = beat('L04', 'move', 1.65);
+  if (visual === 'redemption') fill = 1 - .26 * beat('L05', 'redeem', 1.5);
   return <>
     <Stage dark={dark} cam={push(t,d,8.9,8.45)} target={[0,.63,0]} dpr={.76}>
       <group position={[0,.68,0]} scale={.71} rotation={[.12,-.21+opening*.16,0]}>

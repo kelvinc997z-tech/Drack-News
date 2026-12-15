@@ -1,7 +1,8 @@
 [
   {
     "id": "L01",
-    "text": "UK stablecoin rules are final."
+    "text": "UK stablecoin rules are final.",
+    "tempo": 1.16
   },
   {
     "id": "L02",
@@ -9,15 +10,21 @@
   },
   {
     "id": "L03",
-    "text": "Picture a tray that holds every token an issuer has put into circulation. When the issuer creates a token, the tray fills. When a holder redeems one and the issuer removes it, space opens up. That is what the cap measures: how much can be outstanding at once."
+    "text": "Picture a tray that holds every token an issuer has put into circulation. When the issuer creates a token, the tray fills. When a holder redeems one and the issuer removes it, space opens up. That is what the cap measures: how much can be outstanding at once.",
+    "tempo": 0.88,
+    "visualHold": 0.85
   },
   {
     "id": "L04",
-    "text": "The same token can move between wallets many times without filling another space. So a busy payment day does not use up the cap just because more transactions happen."
+    "text": "The same token can move between wallets many times without filling another space. So a busy payment day does not use up the cap just because more transactions happen.",
+    "tempo": 0.88,
+    "visualHold": 1.1
   },
   {
     "id": "L05",
-    "text": "If you redeem directly with a covered issuer, it generally has twenty four hours after a complete request to initiate payment at face value. Your bank may take longer to make the money available."
+    "text": "If you redeem directly with a covered issuer, it generally has twenty four hours after a complete request to initiate payment at face value. Your bank may take longer to make the money available.",
+    "tempo": 0.92,
+    "visualHold": 1.05
   },
   {
     "id": "L06",

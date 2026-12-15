@@ -2,7 +2,7 @@
     python tools/tts.py [--offline] [--only L05,L13] [--dry-run]
 Writes episode/build/wav/<id>.wav (mono, leading/trailing silence trimmed, 44.1 kHz) and episode/build/dur.json.
 Each line sends "say" (default "text") with previous_text / next_text = the neighbouring lines' "say", so the
-intonation runs on across the cuts. No speed change, ever.
+intonation runs on across the cuts. A line may set a pitch-preserving tempo for the edit.
 
 Cache: <cache>/<key>.mp3, key = sha1(voice, model, settings, say); the neighbours' text is not part of the key, so
 editing one line re-generates only that line. <cache>/index.json records which key each line used.
@@ -120,7 +120,16 @@ def main():
             c0, c1 = L['clip']; y = y[int(c0 * sr): int(c1 * sr) if c1 else None]
             nz = np.where(np.abs(y) > np.abs(y).max() * .02)[0]
             y = y[max(0, nz[0] - int(.03 * sr)): nz[-1] + int(.12 * sr)]
-        sf.write(os.path.join(WAV, L['id'] + '.wav'), y, sr, subtype='PCM_16'); dur[L['id']] = round(len(y) / sr, 3)
+        if 'tempo' in L:
+            audio = io.BytesIO()
+            sf.write(audio, y, sr, format='WAV', subtype='PCM_16')
+            adjusted = subprocess.run(
+                ['ffmpeg', '-loglevel', 'error', '-i', 'pipe:0', '-af', f"atempo={L['tempo']}", '-f', 'wav', 'pipe:1'],
+                input=audio.getvalue(), capture_output=True, check=True,
+            )
+            y, sr = sf.read(io.BytesIO(adjusted.stdout), dtype='float32')
+        sf.write(os.path.join(WAV, L['id'] + '.wav'), y, sr, subtype='PCM_16')
+        dur[L['id']] = round(len(y) / sr, 3)
         print(L['id'], dur[L['id']], L['text'])
     dur = {L['id']: dur[L['id']] for L in lines if L['id'] in dur}
     json.dump(dur, open(dpath, 'w'), indent=1)
