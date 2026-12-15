@@ -1,25 +1,32 @@
 [
   {
     "id": "L01",
-    "text": "Why did my swap price change?"
+    "text": "Why did my swap price change?",
+    "tempo": 0.9191
   },
   {
     "id": "L02",
-    "text": "That is swap slippage. Your final swap price can differ from the quote."
+    "text": "That is swap slippage. Your final swap price can differ from the quote.",
+    "tempo": 1.0233
   },
   {
     "id": "L03",
     "text": "Imagine a quote for 10 tokens. Another trade reaches the pool first and changes how many tokens are available.",
-    "say": "Imagine a quote for ten tokens. Another trade reaches the pool first and changes how many tokens are available."
+    "say": "Imagine a quote for ten tokens. Another trade reaches the pool first and changes how many tokens are available.",
+    "tempo": 0.89,
+    "hold": 0.946
   },
   {
     "id": "L04",
     "text": "Your trade arrives later and returns 9 tokens. The swap goes through if it meets the minimum you agreed to.",
-    "say": "Your trade arrives later and returns nine tokens. The swap goes through if it meets the minimum you agreed to."
+    "say": "Your trade arrives later and returns nine tokens. The swap goes through if it meets the minimum you agreed to.",
+    "tempo": 0.89,
+    "hold": 1.007
   },
   {
     "id": "L05",
-    "text": "Before confirming a swap, check minimum received. If the trade would return less than that amount, it can revert."
+    "text": "Before confirming a swap, check minimum received. If the trade would return less than that amount, it can revert.",
+    "tempo": 1.0115
   },
   {
     "id": "L06",

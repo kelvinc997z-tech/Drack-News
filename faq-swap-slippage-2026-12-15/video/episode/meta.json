@@ -15,7 +15,7 @@
   "timing": {
     "lead": 0.1,
     "tail": 0.22,
-    "endHold": 1.8
+    "endHold": 1.16666667
   },
   "keywordProperNames": [
     "DRACK"

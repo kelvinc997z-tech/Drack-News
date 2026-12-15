@@ -10,5 +10,65 @@
    "use_speaker_boost": true
   },
   "say": "Follow Drack News for simple crypto answers."
+ },
+ "L01": {
+  "key": "1055a4e168d5e137",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Why did my swap price change?"
+ },
+ "L02": {
+  "key": "6a2e44d881d954b9",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "That is swap slippage. Your final swap price can differ from the quote."
+ },
+ "L03": {
+  "key": "11568dba74624bc1",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Imagine a quote for ten tokens. Another trade reaches the pool first and changes how many tokens are available."
+ },
+ "L04": {
+  "key": "b848f1f1d721ab80",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Your trade arrives later and returns nine tokens. The swap goes through if it meets the minimum you agreed to."
+ },
+ "L05": {
+  "key": "a114b3976893b535",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Before confirming a swap, check minimum received. If the trade would return less than that amount, it can revert."
  }
 }
