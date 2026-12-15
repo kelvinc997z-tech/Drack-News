@@ -2,12 +2,16 @@ import React from 'react';
 
 const slots = [-.88, -.29, .29, .88];
 
-export function IssuanceTray({fill = 1, flight = 0}: {fill?: number; flight?: number}) {
+export function IssuanceTray({fill = 1, flight = 0, receiver = false}: {fill?: number; flight?: number; receiver?: boolean}) {
   return <group rotation={[-.05, -.23, 0]}>
     <mesh>
       <boxGeometry args={[2.66, .18, 1.12]} />
       <meshStandardMaterial color="#697176" metalness={.35} roughness={.32} />
     </mesh>
+    {receiver && <mesh position={[1.62, 0, 0]}>
+      <boxGeometry args={[.49, .21, .79]} />
+      <meshStandardMaterial color="#48515C" metalness={.32} roughness={.48} />
+    </mesh>}
     {slots.map((x, index) => {
       const progress = Math.max(0, Math.min(1, 4 * fill - index));
       const last = index === slots.length - 1;

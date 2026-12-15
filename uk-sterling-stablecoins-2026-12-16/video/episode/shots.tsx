@@ -21,8 +21,8 @@ const Card = ({T,t,d,dark,title,detail,visual,kicker}: ShotProps & {
   if (visual === 'redemption') fill = 1 - .26 * beat('L05', 'redeem', 1.5);
   return <>
     <Stage dark={dark} cam={push(t,d,8.9,8.45)} target={[0,.63,0]} dpr={.76}>
-      <group position={[0,.68,0]} scale={.71} rotation={[.12,-.21+opening*.16,0]}>
-        {visual === 'policy' ? <Scroll size={.92} progress={.14+.60*opening} /> : <IssuanceTray fill={fill} flight={flight} />}
+      <group position={[visual === 'transfer' ? -.11 : 0,.72,0]} scale={visual === 'transfer' ? .50 : .56} rotation={[.12,-.21+opening*.16,0]}>
+        {visual === 'policy' ? <Scroll size={.92} progress={.14+.60*opening} /> : <IssuanceTray fill={fill} flight={flight} receiver={visual === 'transfer'} />}
       </group>
       <Shadow y={-.38} w={2.65} d={1.4} opacity={.5} />
     </Stage>
