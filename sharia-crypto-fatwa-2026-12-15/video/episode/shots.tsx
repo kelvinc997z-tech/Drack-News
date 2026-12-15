@@ -46,7 +46,7 @@ const S04: React.FC<P> = ({ T, t, d }) => {
   const w = W('L03', 'working');
   return <>
     <Studio cam={[0, 1.5, lerp(9.4, 8.8, eio(seg(t, 0, d)))]} target={[0, .55, 0]}>
-      <group position={[0, .8, 0]} rotation={[0, .35, 0]}><Scale size={.62} progress={.35 + .5 * eio(seg(T, w, w + 1.6))} /></group>
+      <group position={[0, .8, 0]} rotation={[0, .35, 0]}><Scale size={.52} progress={.35 + .5 * eio(seg(T, w, w + 1.6))} /></group>
       <Shadow y={-.1} w={1.6} d={.8} opacity={.5} />
     </Studio>
     <Svg>
@@ -123,7 +123,7 @@ const S10: React.FC<P> = ({ T, t, d }) => <>
 // 11 dark: check the claim, scale level
 const S11: React.FC<P> = ({ T, t, d }) => <>
   <Studio dark cam={[0, 1.5, lerp(9.4, 8.8, eio(seg(t, 0, d)))]} target={[0, .55, 0]}>
-    <group position={[0, .8, 0]} rotation={[0, .35, 0]}><Scale material="white" size={.62} progress={eio(seg(t, 0, 1.2))} glow={seg(T, W('L07', 'check'), W('L07', 'check') + .3)} /></group>
+    <group position={[0, .8, 0]} rotation={[0, .35, 0]}><Scale material="white" size={.52} progress={eio(seg(t, 0, 1.2))} glow={seg(T, W('L07', 'check'), W('L07', 'check') + .3)} /></group>
   </Studio>
   <Svg>
     <Say T={T} words={['Check', 'who', 'makes', 'the', 'claim']} at={ws('L07', ['check', 'who', 'is', 'making', 'any'])} y={1360} size={64} fill={PAPER} />

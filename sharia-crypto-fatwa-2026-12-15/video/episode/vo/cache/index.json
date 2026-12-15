@@ -1,0 +1,110 @@
+{
+ "L01": {
+  "key": "1637cd436abab3f5",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Indonesia's fatwa on sharia-compliant crypto is not out yet."
+ },
+ "L02": {
+  "key": "e6f5157b71744a0c",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "About twenty-three point six nine million people in Indonesia invest in crypto, according to O.J.K., the financial regulator."
+ },
+ "L03": {
+  "key": "3f323b91d85512ae",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "The national sharia council, D.S.N. M.U.I., has been working on when a crypto asset can meet Islamic rules."
+ },
+ "L04": {
+  "key": "f29fb21a2ca27587",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Two types are reported as most likely: tokens backed by real assets, like gold, and tokenized Islamic instruments, like government sukuk."
+ },
+ "L05": {
+  "key": "b8c529870d8fb20c",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "In November, reports said the detailed fatwa was waiting for a written request from O.J.K."
+ },
+ "L06": {
+  "key": "2c20b3ce7e4688a5",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "On December eighth and ninth, O.J.K. and D.S.N. M.U.I. took part in talks on it. No result has been reported."
+ },
+ "L07": {
+  "key": "3c874ec94d93652c",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Until a fatwa is published, check who is making any sharia-compliant claim about a token."
+ },
+ "L08": {
+  "key": "84e0dee1d41968e1",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "This is not financial or religious advice."
+ },
+ "L09": {
+  "key": "68482006ad03c7f5",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Follow DRACK News."
+ }
+}
