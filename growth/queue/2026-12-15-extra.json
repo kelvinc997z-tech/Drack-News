@@ -1,0 +1,40 @@
+{
+  "story_id": "sharia-crypto-fatwa-2026-12-15",
+  "format": "Crypto News",
+  "language": "en",
+  "duration_seconds": 45.766667,
+  "hook_variant": "headline-first",
+  "keyword": "sharia crypto fatwa",
+  "caption": "Indonesia’s sharia crypto fatwa covers backed crypto assets. MUI Digital reports that DSN-MUI approved guidance covering assets backed by commodities or sharia-compliant securities. The council says the fatwa can guide the financial regulator. Check the backing and look for official confirmation before relying on a specific token’s sharia claim.\n\nFollow @drack.news for one crypto story a day.\n\nSources: MUI Digital, Media Asuransi, and Coin Edition.\n\n#ShariaCrypto #Indonesia #CryptoNews #DigitalAssets #DrackNews",
+  "video": "drack-sharia-crypto-fatwa-approval-2026-12-15.mp4",
+  "video_sha256": "70e46a06955c1ed43ea8c019bfe93a62c1eb972f9f9317480647d94b25fc48b4",
+  "cover": "cover-sharia-crypto-fatwa-approval-2026-12-15.jpg",
+  "cover_sha256": "07d42a8a4399d540f4c578539d2b21c777199cbc677994e75b0f64bee15cf229",
+  "verified_at": "2026-12-15T21:53:00+07:00",
+  "source_domains": [
+    "mui.or.id",
+    "mediaasuransinews.co.id",
+    "coinedition.com"
+  ],
+  "target_keywords": [
+    "Indonesia sharia crypto fatwa",
+    "DSN-MUI aset kripto terdukung",
+    "backed crypto assets",
+    "crypto komoditas syariah",
+    "surat berharga syariah",
+    "OJK crypto regulation",
+    "underlying aset kripto",
+    "fatwa kripto 170",
+    "tokenized sharia securities",
+    "digital asset sharia backing"
+  ],
+  "publish_after": "2026-12-15T19:00:00+07:00",
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  }
+}

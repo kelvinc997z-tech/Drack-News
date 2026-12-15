@@ -1,42 +1,29 @@
 [
- {
-  "id": "L01",
-  "text": "Indonesia's fatwa on sharia-compliant crypto is not out yet."
- },
- {
-  "id": "L02",
-  "text": "About 23.69 million people in Indonesia invest in crypto, according to OJK, the financial regulator.",
-  "say": "About twenty-three point six nine million people in Indonesia invest in crypto, according to O.J.K., the financial regulator."
- },
- {
-  "id": "L03",
-  "text": "The national sharia council, DSN-MUI, has been working on when a crypto asset can meet Islamic rules.",
-  "say": "The national sharia council, D.S.N. M.U.I., has been working on when a crypto asset can meet Islamic rules."
- },
- {
-  "id": "L04",
-  "text": "Two types are reported as most likely: tokens backed by real assets, like gold, and tokenized Islamic instruments, like government sukuk."
- },
- {
-  "id": "L05",
-  "text": "In November, reports said the detailed fatwa was waiting for a written request from OJK.",
-  "say": "In November, reports said the detailed fatwa was waiting for a written request from O.J.K."
- },
- {
-  "id": "L06",
-  "text": "On December 8 and 9, OJK and DSN-MUI took part in talks on it. No result has been reported.",
-  "say": "On December eighth and ninth, O.J.K. and D.S.N. M.U.I. took part in talks on it. No result has been reported."
- },
- {
-  "id": "L07",
-  "text": "Until a fatwa is published, check who is making any sharia-compliant claim about a token."
- },
- {
-  "id": "L08",
-  "text": "This is not financial or religious advice."
- },
- {
-  "id": "L09",
-  "text": "Follow DRACK News."
- }
+  {
+    "id": "L01",
+    "text": "Indonesia’s sharia crypto fatwa covers backed assets.",
+    "asr": "Indonesia's sharia crypto fatwa covers backed assets."
+  },
+  {
+    "id": "L02",
+    "text": "The Indonesian Ulema Council says its national sharia council approved guidance for that specific category of crypto."
+  },
+  {
+    "id": "L03",
+    "text": "The two kinds of backing named are commodities and sharia-compliant securities. Commodity backing needs to be halal and approved by the council."
+  },
+  {
+    "id": "L04",
+    "text": "Picture a token sitting above a real asset. The asset underneath is the backing. A label on the token tells you what the issuer claims."
+  },
+  {
+    "id": "L05",
+    "text": "The council says the fatwa can guide Indonesia’s financial regulator. For any particular token, check the backing and look for official confirmation before relying on a sharia claim.",
+    "asr": "The council says the fatwa can guide Indonesia's financial regulator. For any particular token, check the backing and look for official confirmation before relying on a sharia claim."
+  },
+  {
+    "id": "L06",
+    "text": "Follow DRACK News for one crypto story a day.",
+    "say": "Follow Drack News for one crypto story a day."
+  }
 ]

@@ -37,6 +37,9 @@ EXTRA_STORIES = {
     (dt.date(2026, 12, 14), 'extra-followup'): (
         'nasdaq-trading-hours-2026-12-14', 'Crypto News', dt.time(19), ('faq', 'extra'), (59.99, 60.01),
     ),
+    (dt.date(2026, 12, 15), 'extra'): (
+        'sharia-crypto-fatwa-2026-12-15', 'Crypto News', dt.time(19), ('news', 'faq'), (35, 55),
+    ),
 }
 HOOK_VARIANTS = {
     'Crypto News': ('impact-first', 'headline-first'),
