@@ -1,0 +1,27 @@
+[
+  {
+    "id": "L01",
+    "text": "UK stablecoin rules are final."
+  },
+  {
+    "id": "L02",
+    "text": "The Bank of England kept a cap of forty billion pounds for each systemic sterling stablecoin."
+  },
+  {
+    "id": "L03",
+    "text": "Picture a tray that holds every token an issuer has put into circulation. When the issuer creates a token, the tray fills. When a holder redeems one and the issuer removes it, space opens up. That is what the cap measures: how much can be outstanding at once."
+  },
+  {
+    "id": "L04",
+    "text": "The same token can move between wallets many times without filling another space. So a busy payment day does not use up the cap just because more transactions happen."
+  },
+  {
+    "id": "L05",
+    "text": "If you redeem directly with a covered issuer, it generally has twenty four hours after a complete request to initiate payment at face value. Your bank may take longer to make the money available."
+  },
+  {
+    "id": "L06",
+    "text": "Follow DRACK News for one crypto story a day.",
+    "say": "Follow Drack News for one crypto story a day."
+  }
+]
