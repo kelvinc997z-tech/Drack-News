@@ -1,0 +1,17 @@
+{
+ "_doc": "Sound events on the voice's words, applied in this order after a soft whoosh on every cut (order matters: the noise generator is seeded). Same format as the template.",
+ "events": [
+  {"sound": "thump", "at": ["L01", "not"], "offset": 0.1, "gain": 0.14},
+  {"sound": "thump", "at": ["L02", "about"], "offset": 0.8, "gain": 0.12},
+  {"sound": "tick", "args": [2400], "at": ["L02", "according"], "gain": 0.06},
+  {"sound": "hum", "args": [2.2, 110], "at": ["L03", "working"], "gain": 0.04},
+  {"sound": "tick", "args": [2200], "at": ["L04", "reported"], "gain": 0.06},
+  {"sound": "chime", "at": ["L04", "gold"], "gain": 0.05},
+  {"sound": "shimmer", "args": [1.4], "at": ["L04", "government"], "gain": 0.035},
+  {"sound": "tick", "args": [2400], "at": ["L05", "november"], "gain": 0.07},
+  {"sound": "tick", "args": [2400], "at": ["L06", "december"], "gain": 0.07},
+  {"sound": "flip_tile", "at": ["L06", "8"], "offset": 0.1, "gain": 0.10},
+  {"sound": "click", "at": ["L07", "check"], "offset": 0.1, "gain": 0.07},
+  {"sound": "chime", "at": ["L09", "follow"], "gain": 0.06}
+ ]
+}
