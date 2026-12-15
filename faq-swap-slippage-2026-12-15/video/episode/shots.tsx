@@ -26,7 +26,7 @@ const S01: React.FC<ShotProps> = p => <PoolCard {...p} dark kicker title="Why di
 const S02: React.FC<ShotProps> = p => <PoolCard {...p} dark={false} title="Swap slippage" detail="Quoted price vs. executed price" exchanging />;
 const S03: React.FC<ShotProps> = p => <PoolCard {...p} dark title="Quote: 10 tokens" detail="Another trade moves the pool first" exchanging />;
 const S04: React.FC<ShotProps> = p => <PoolCard {...p} dark={false} title="Received: 9 tokens" detail="Your swap reaches the pool later" depleted />;
-const S05: React.FC<ShotProps> = p => <PoolCard {...p} dark title="Check minimum received" detail="Your minimum sets the floor" depleted />;
+const S05: React.FC<ShotProps> = p => <PoolCard {...p} dark title="Minimum received" detail="Check it before you swap" depleted />;
 const S06: React.FC<ShotProps> = ({t}) => {
   const enter=eio(seg(t,0,.5));
   return <>
