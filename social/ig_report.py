@@ -98,6 +98,7 @@ def report(account, media, history, now, start=None, ledger=None, reel_day=None)
             lines.append(f'- Rata-rata yang dibutuhkan {max(0, TARGET - followers) / remaining:,.1f} followers per hari tersisa.')
     by_id = capture_24h_scores(media, now, ledger or {})
     scores = {}
+    cohorts = {}
     lines += ['', f'## Reel {reel_day:%d/%m/%Y} WIB' if reel_day else '## Reel terbaru', '']
     selected = [
         item for item in media
@@ -127,9 +128,17 @@ def report(account, media, history, now, start=None, ledger=None, reel_day=None)
     for entry in by_id.values():
         if 'score_24h' in entry and entry.get('format'):
             scores.setdefault(entry['format'], []).append(entry['score_24h'])
+            duration = entry.get('duration_seconds')
+            band = 'unknown' if not duration else 'up to 22s' if duration <= 22 else '23-35s' if duration <= 35 else 'over 35s'
+            key = (entry['format'], entry.get('hook_variant') or 'unknown', band)
+            cohorts.setdefault(key, []).append(entry['score_24h'])
     lines += ['', '## Evaluasi format', '', '- Skor interaksi sekitar 24 jam = likes + 3 × komentar.']
     for kind, values in sorted(scores.items()):
         lines.append(f'- {kind} memiliki median {median(values):g} dari {len(values)} Reel.')
+    lines += ['', '## Evaluasi hook dan durasi V3']
+    for (kind, hook, band), values in sorted(cohorts.items()):
+        status = 'sampel cukup untuk eksplorasi' if len(values) >= 3 else 'sampel belum cukup'
+        lines.append(f'- {kind} / {hook} / {band}: median {median(values):g}, n={len(values)} ({status}).')
     lines.append('- Bandingkan dua varian hook dalam format yang sama pada umur Reel yang sebanding.')
     lines.append('- Tunggu minimal tiga Reel per varian. Nilai follow, bagikan dan simpan per 1.000 jangkauan serta persentase waktu tonton.')
     return '\n'.join(lines) + '\n'
