@@ -14,7 +14,7 @@ const Card = ({T,t,d,dark,scene}: ShotProps & {dark:boolean; scene:Scene}) => {
   const detail={hook:'locked tokens',schedule:'Tokens become transferable',example:exampleDetail,check:'Date  ·  Amount  ·  Recipient'}[scene];
   return <>
     <Stage dark={dark} cam={push(t,d,9.8,9.25)} target={[0,.62,0]} dpr={.76}>
-      <group position={[0,.74,0]} scale={.56} rotation={[.19,-.29+opening*.15,0]}>
+      <group position={[scene==='hook'||scene === 'example' ? .10 : 0,.74,0]} scale={scene==='hook'||scene === 'example' ? .44 : .56} rotation={[.19,-.29+opening*.15,0]}>
         {scene==='schedule'||scene==='check' ? <Scroll size={.75} progress={.16+.60*opening} />
           : <VestingVault open={scene==='hook' ? opening : 1} transfer={transfer} />}
       </group>
