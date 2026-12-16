@@ -1,0 +1,51 @@
+{
+  "title": "What is a token unlock?",
+  "series": "DRACK Crypto FAQ, English",
+  "language": "en",
+  "composition": "DrackExplainer",
+  "fps": 30,
+  "output": {
+    "video": "out/reel.mp4",
+    "srt": "out/token-unlock-en.srt",
+    "audio": "audio/episode_mix.flac",
+    "cover": "out/cover.png"
+  },
+  "cta": "Follow DRACK News for simple crypto answers.",
+  "disclaimer": "Not financial advice.",
+  "timing": {
+    "lead": 0.1,
+    "tail": 0.2,
+    "endHold": 1.95
+  },
+  "keywordProperNames": [
+    "DRACK"
+  ],
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+    "voiceName": "Liam",
+    "model": "eleven_v4",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "style": 0.1,
+      "use_speaker_boost": true
+    },
+    "seed": 20261216,
+    "cache": "episode/vo/cache"
+  },
+  "asr": {
+    "model": "small",
+    "prompt": "Token unlock, vesting, contract, token, wallet, DRACK News."
+  },
+  "cover": {
+    "kicker": "DRACK NEWS · CRYPTO FAQ",
+    "headline": [
+      "Token *Unlock*"
+    ],
+    "headlineSize": 99,
+    "pill": "WHEN TOKENS CAN MOVE",
+    "model": "padlock"
+  },
+  "episode_format": "Crypto FAQ"
+}
