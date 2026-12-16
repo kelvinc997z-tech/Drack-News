@@ -1,0 +1,33 @@
+{
+  "story_id": "faq-token-unlock-2026-12-16",
+  "format": "Crypto FAQ",
+  "language": "en",
+  "duration_seconds": 36.133333,
+  "hook_variant": "answer-first",
+  "keyword": "token unlock",
+  "caption": "Token unlocks make previously locked tokens transferable. A vesting schedule tells you when tokens can be released. Check the date, the amount, and who receives them.\n\nSave this for the next unlock on your calendar. Follow @drack.news for simple crypto answers.\n\n#TokenUnlock #Tokenomics #Vesting #CryptoFAQ #DrackNews",
+  "video": "drack-faq-token-unlock-2026-12-16.mp4",
+  "video_sha256": "d20863023c3b97f4a475a8a12881e1608bc9c9bfe14e6edb1e75d8ed3202b375",
+  "cover": "cover-faq-token-unlock-2026-12-16.jpg",
+  "cover_sha256": "ff0f8eccbd01d9ccd0a5a27dab40e8055199b69f5cb8facbb42ed415266a76cb",
+  "target_keywords": [
+    "token unlock",
+    "crypto vesting",
+    "vesting schedule",
+    "tokenomics",
+    "token allocation",
+    "cliff vesting",
+    "token release schedule",
+    "locked tokens",
+    "circulating supply",
+    "unlock calendar"
+  ],
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  }
+}
