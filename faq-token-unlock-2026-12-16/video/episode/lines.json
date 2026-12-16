@@ -1,19 +1,25 @@
 [
   {
     "id": "L01",
-    "text": "Token unlocks free locked tokens."
+    "text": "Token unlocks free locked tokens.",
+    "tempo": 1.27
   },
   {
     "id": "L02",
-    "text": "When the schedule allows it, a holder can move them."
+    "text": "When the schedule allows it, a holder can move them.",
+    "visualHold": 1.63
   },
   {
     "id": "L03",
-    "text": "Imagine a team has a hundred tokens locked. Today, twenty become available. The team can claim those twenty and move them to a wallet. The other eighty stay locked for later."
+    "text": "Imagine a team has 100 tokens locked. Today, 20 become available. The team can claim those 20 and move them to a wallet. The other 80 stay locked for later.",
+    "say": "Imagine a team has a hundred tokens locked. Today, twenty become available. The team can claim those twenty and move them to a wallet. The other eighty stay locked for later.",
+    "tempo": 0.85,
+    "visualHold": 4.15
   },
   {
     "id": "L04",
-    "text": "Before an unlock, check the date, the amount, and who gets the tokens. The schedule cannot tell you what holders will do."
+    "text": "Before an unlock, check the date, the amount, and who gets the tokens. The schedule cannot tell you what holders will do.",
+    "visualHold": 0.17
   },
   {
     "id": "L05",

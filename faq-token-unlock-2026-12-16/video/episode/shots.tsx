@@ -10,7 +10,8 @@ const Card = ({T,t,d,dark,scene}: ShotProps & {dark:boolean; scene:Scene}) => {
   const claim=scene==='example' ? W('L03','claim') : 0;
   const transfer=scene==='example' ? eio(seg(T,claim-.18,claim+2.1)) : 0;
   const title={hook:'Token unlocks free',schedule:'Vesting schedule',example:'20 of 100 unlock',check:'Check the schedule'}[scene];
-  const detail={hook:'locked tokens',schedule:'Tokens become transferable',example:'Illustrative example',check:'Date  ·  Amount  ·  Recipient'}[scene];
+  const exampleDetail=transfer>.99 ? '80 stay locked' : 'Illustrative example';
+  const detail={hook:'locked tokens',schedule:'Tokens become transferable',example:exampleDetail,check:'Date  ·  Amount  ·  Recipient'}[scene];
   return <>
     <Stage dark={dark} cam={push(t,d,9.8,9.25)} target={[0,.62,0]} dpr={.76}>
       <group position={[0,.74,0]} scale={.56} rotation={[.19,-.29+opening*.15,0]}>

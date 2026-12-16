@@ -31,7 +31,7 @@ def case(w): return w if re.sub(r'[^\w]', '', w) in PROPER or (w.isupper() and l
 scenes, t = [], 0.0
 for i, l in enumerate(L):
     d = D[l['id']]; A = t; v0 = A + LEAD
-    B = snap(v0 + d + TAIL) + (END_HOLD if i == len(L) - 1 else 0)
+    B = snap(v0 + d + TAIL + l.get('visualHold', 0)) + (END_HOLD if i == len(L) - 1 else 0)
     st, aw = toks_script(l['text']), merge_asr(W[l['id']])
     sm = difflib.SequenceMatcher(None, [nz(x) for x in st], [nz(x['w']) for x in aw])
     words = [None] * len(st)
