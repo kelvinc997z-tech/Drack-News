@@ -4,5 +4,5 @@
 - ETF creations and redemptions are fund-level transactions by authorized participants. Secondary trades move shares between investors without directly creating or redeeming those shares. The 3D gate and three example cards are illustrative only.
 - Flow table: https://farside.co.uk/btc/
 - Independent reporting: https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803
-- ETF mechanics: https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-funds-etfs
+- ETF mechanics: https://www.sec.gov/investor/alerts/etfs.pdf
 - Editorial rights: Original DRACK assets (redemption gate, share cards and profile mark), fonts and music from the existing kit. No external footage or issuer logo.
