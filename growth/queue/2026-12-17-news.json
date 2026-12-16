@@ -1,0 +1,39 @@
+{
+  "story_id": "bitcoin-etf-outflows-2026-12-17",
+  "format": "Crypto News",
+  "language": "en",
+  "hook_variant": "impact-first",
+  "duration_seconds": 60.0,
+  "keyword": "Bitcoin ETF outflows",
+  "caption": "Bitcoin ETF outflows reached $250.8 million across U.S. spot funds on December 15. Net flows measure the dollar-value difference between share creations and redemptions at the fund level. Check several sessions to see whether the trend persists.\n\nFollow @drack.news for one crypto story a day.\n\nSources: Farside Investors and The Block.\n\n#BitcoinETF #ETFFlows #Bitcoin #CryptoNews #DrackNews",
+  "video": "drack-bitcoin-etf-outflows-2026-12-17.mp4",
+  "video_sha256": "dde054fff7ff82806e064dc25ce78ca4e09ff7bfa0b8e2c49e24ae380fab22e6",
+  "cover": "cover-bitcoin-etf-outflows-2026-12-17.jpg",
+  "cover_sha256": "f606f0c3128dbd950cdd47c5bd687a437c01f26cd0bd0e8a09064e8ad4d38a84",
+  "verified_at": "2026-12-17T04:50:00+07:00",
+  "source_domains": [
+    "farside.co.uk",
+    "theblock.co",
+    "sec.gov"
+  ],
+  "target_keywords": [
+    "Bitcoin ETF outflows",
+    "spot Bitcoin ETF flows",
+    "Bitcoin ETF net flows",
+    "ETF creations",
+    "ETF redemptions",
+    "Bitcoin ETF flow data",
+    "ETF authorized participants",
+    "US spot Bitcoin funds",
+    "Bitcoin ETF trading volume",
+    "December Bitcoin ETF flows"
+  ],
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  }
+}
