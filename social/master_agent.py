@@ -220,7 +220,7 @@ def hosted_asset(name, expected, mime):
     return url
 
 
-def release(journal, draft, today, start, now, slot, *, transition_day=False):
+def release(journal, draft, today, start, now, slot, *, transition_day=False, manual_morning=False):
     key = f'{today}:{slot}'
     extra = slot in EXTRA_SLOTS
     authorization = EXTRA_STORIES.get((today, slot))
@@ -228,6 +228,11 @@ def release(journal, draft, today, start, now, slot, *, transition_day=False):
         raise RuntimeError('Cerita ini tidak disetujui untuk publikasi tambahan hari ini.')
     expected_format = authorization[1] if authorization else SLOTS[slot][0]
     opening = publication_opening(today, slot)
+    # Owner approved an early manual release for this exact, reviewed News Reel.
+    if (manual_morning and slot == 'news' and today == dt.date(2026, 12, 16)
+            and draft.get('story_id') == 'uk-sterling-stablecoins-2026-12-16'
+            and draft.get('video_sha256') == '6929c77d063b544fd01510a94d3d5fd8ce6e3d146314403e56b5d65ab5b4ca02'):
+        opening = dt.time(7, 18)
     local_now = now.astimezone(WIB)
     if local_now.date() != today or local_now.time() < opening or (not extra and slot_at(now) != slot):
         return {}, f'Slot {expected_format} belum dibuka atau sudah berakhir.'
@@ -431,7 +436,10 @@ def main():
         else:
             try:
                 draft = json.loads(draft_path.read_text(encoding='utf-8'))
-                entry, status = release(journal, draft, today, start, now, slot, transition_day=legacy_day)
+                entry, status = release(
+                    journal, draft, today, start, now, slot,
+                    transition_day=legacy_day, manual_morning=args.phase == 'morning',
+                )
             except (APIError, RuntimeError, OSError, ValueError, KeyError) as error:
                 failure = str(error)
     details = (f'# DRACK News · {today} WIB\n\n'
