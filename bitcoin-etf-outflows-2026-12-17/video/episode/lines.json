@@ -2,25 +2,34 @@
   {
     "id": "L01",
     "text": "About $251 million flowed out.",
-    "say": "About two hundred fifty-one million dollars flowed out."
+    "say": "About two hundred fifty-one million dollars flowed out.",
+    "tempo": 1.2
   },
   {
     "id": "L02",
     "text": "Bitcoin ETF outflows hit that mark across US spot funds on December 15.",
-    "say": "Bitcoin ETF outflows hit that mark across U.S. spot funds on December fifteenth."
+    "say": "Bitcoin ETF outflows hit that mark across U.S. spot funds on December fifteenth.",
+    "tempo": 1.1,
+    "visualHold": 0.1
   },
   {
     "id": "L03",
-    "text": "Think of a fund as a tray of shares. When authorized firms create new shares, the tray gets fuller. When they redeem shares, the tray gets emptier. Net flow shows the dollar value of that difference across the funds."
+    "text": "Think of a fund as a tray of shares. When authorized firms create new shares, the tray gets fuller. When they redeem shares, the tray gets emptier. Net flow shows the dollar value of that difference across the funds.",
+    "tempo": 0.86,
+    "visualHold": 0.6
   },
   {
     "id": "L04",
-    "text": "Shares can also change hands between investors on an exchange. Picture one share sliding from one trader to the next. That trade adds volume, while the share is still out there. The flow number tracks shares created or redeemed at the fund level."
+    "text": "Shares can also change hands between investors on an exchange. Picture one share sliding from one trader to the next. That trade adds volume, while the share is still out there. The flow number tracks shares created or redeemed at the fund level.",
+    "tempo": 0.9,
+    "visualHold": 0.35
   },
   {
     "id": "L05",
     "text": "So the session tells us redemptions outweighed creations by about $251 million. Read it alongside other sessions to see whether the trend persists.",
-    "say": "So the session tells us redemptions outweighed creations by about two hundred fifty-one million dollars. Read it alongside other sessions to see whether the trend persists."
+    "say": "So the session tells us redemptions outweighed creations by about two hundred fifty-one million dollars. Read it alongside other sessions to see whether the trend persists.",
+    "tempo": 0.86,
+    "visualHold": 0.5
   },
   {
     "id": "L06",
