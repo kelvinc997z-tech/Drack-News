@@ -1,0 +1,33 @@
+{
+  "story_id": "faq-stablecoin-depeg-2026-12-17",
+  "format": "Crypto FAQ",
+  "language": "en",
+  "duration_seconds": 36.066667,
+  "hook_variant": "question-first",
+  "keyword": "stablecoin depeg",
+  "caption": "A stablecoin depeg happens when its market price moves away from the target. If buyers at $1 are scarce, a seller might trade at $0.98. In this example, the target still stays at $1.\n\nCheck market depth and the issuer’s redemption terms before you swap. Save this for the next time a stablecoin drops below its target. Follow @drack.news for simple crypto answers.\n\n#Stablecoin #StablecoinDepeg #CryptoFAQ #CryptoEducation #DrackNews",
+  "video": "drack-faq-stablecoin-depeg-2026-12-17.mp4",
+  "video_sha256": "034abafe51eb5473114469c1dda12135e2cec128eab183e8366674303dbaf051",
+  "cover": "cover-faq-stablecoin-depeg-2026-12-17.jpg",
+  "cover_sha256": "3743bfcc0d1af0db806fc011836a605b194bac59d05ccd8e06e9beaa23f63bde",
+  "target_keywords": [
+    "stablecoin depeg",
+    "stablecoin peg",
+    "stablecoin price below one dollar",
+    "stablecoin market depth",
+    "stablecoin redemption",
+    "stablecoin liquidity",
+    "stablecoin market price",
+    "what causes a depeg",
+    "stablecoin slippage",
+    "stablecoin reserve disclosures"
+  ],
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  }
+}
