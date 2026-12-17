@@ -1,0 +1,39 @@
+{
+  "story_id": "zcash-nu8-2026-12-18",
+  "format": "Crypto News",
+  "language": "en",
+  "hook_variant": "headline-first",
+  "duration_seconds": 60.0,
+  "keyword": "Zcash NU8",
+  "caption": "Zcash NU8 is live. The upgrade adds an option for public addresses secured by Bonsai, a signature scheme designed for the post-quantum era. This option applies to transparent payments. Shielded payments are a separate part of the network.\n\nFollow @drack.news for one crypto story a day.\n\nSources: Zcash Foundation, Unchained and ForkLog.\n\n#Zcash #NU8 #BlockchainUpgrade #CryptoNews #DrackNews",
+  "video": "drack-zcash-nu8-2026-12-18.mp4",
+  "video_sha256": "2f8eb5da32c15ec436860f0d62bcfa2153f1f42b9cdfad6b11e274793c24d2c6",
+  "cover": "cover-zcash-nu8-2026-12-18.jpg",
+  "cover_sha256": "a2de7075d8ad0cbc545bb2e922dea1fad0b8cc4a26b3c6f3cefa7c1f47aacb5a",
+  "verified_at": "2026-12-18T04:51:00+07:00",
+  "source_domains": [
+    "zfnd.org",
+    "unchainedcrypto.com",
+    "forklog.com"
+  ],
+  "target_keywords": [
+    "Zcash NU8",
+    "Zcash upgrade",
+    "Zcash public addresses",
+    "Bonsai signatures",
+    "Zcash transparent payments",
+    "Zcash shielded payments",
+    "Zcash network upgrade",
+    "Zcash wallet support",
+    "post-quantum signatures",
+    "blockchain network upgrades"
+  ],
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  }
+}
