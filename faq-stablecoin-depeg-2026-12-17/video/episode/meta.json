@@ -1,0 +1,52 @@
+{
+  "title": "Why did my stablecoin fall below $1?",
+  "series": "DRACK Crypto FAQ, English",
+  "language": "en",
+  "composition": "DrackExplainer",
+  "fps": 30,
+  "output": {
+    "video": "out/reel.mp4",
+    "srt": "out/stablecoin-depeg-en.srt",
+    "audio": "audio/episode_mix.flac",
+    "cover": "out/cover.png"
+  },
+  "cta": "Follow DRACK News for simple crypto answers.",
+  "disclaimer": "Not financial advice.",
+  "timing": {
+    "lead": 0.1,
+    "tail": 0.2,
+    "endHold": 1.4
+  },
+  "keywordProperNames": [
+    "DRACK"
+  ],
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+    "voiceName": "Liam",
+    "model": "eleven_v4",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "style": 0.1,
+      "use_speaker_boost": true
+    },
+    "seed": 20261217,
+    "cache": "episode/vo/cache"
+  },
+  "asr": {
+    "model": "small",
+    "prompt": "Stablecoin depeg, peg, market price, one dollar, ninety-eight cents, redemption, liquidity, DRACK News."
+  },
+  "cover": {
+    "kicker": "DRACK NEWS · CRYPTO FAQ",
+    "headline": [
+      "Stablecoin",
+      "*Depeg*"
+    ],
+    "headlineSize": 97,
+    "pill": "WHY IT FELL BELOW $1",
+    "model": "peg-gauge"
+  },
+  "episode_format": "Crypto FAQ"
+}

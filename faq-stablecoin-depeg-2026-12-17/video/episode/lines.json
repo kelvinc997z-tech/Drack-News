@@ -1,0 +1,27 @@
+[
+  {
+    "id": "L01",
+    "text": "Why did my stablecoin fall below $1?",
+    "say": "Why did my stablecoin fall below one dollar?"
+  },
+  {
+    "id": "L02",
+    "text": "A stablecoin depeg happens when the market price moves away from its target."
+  },
+  {
+    "id": "L03",
+    "text": "Imagine the target is $1. Sellers want out quickly, and buyers at that price are scarce. The next trade happens at 98 cents. The marker drops, but the target stays where it was.",
+    "say": "Imagine the target is one dollar. Sellers want out quickly, and buyers at that price are scarce. The next trade happens at ninety-eight cents. The marker drops, but the target stays where it was."
+  },
+  {
+    "id": "L04",
+    "text": "Check trading depth and the issuer’s redemption rules before you swap. A market trade and direct redemption can give you different outcomes.",
+    "say": "Check trading depth and the issuer's redemption rules before you swap. A market trade and direct redemption can give you different outcomes.",
+    "asr": "Check trading depth and the issuer's redemption rules before you swap. A market trade and direct redemption can give you different outcomes."
+  },
+  {
+    "id": "L05",
+    "text": "Follow DRACK News for simple crypto answers.",
+    "say": "Follow Drack News for simple crypto answers."
+  }
+]
