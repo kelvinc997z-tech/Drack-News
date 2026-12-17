@@ -1,0 +1,56 @@
+{
+  "title": "Zcash NU8 goes live",
+  "series": "DRACK News Crypto News, English",
+  "language": "en",
+  "composition": "DrackExplainer",
+  "fps": 30,
+  "output": {
+    "video": "out/reel.mp4",
+    "srt": "out/zcash-nu8-en.srt",
+    "audio": "audio/episode_mix.flac",
+    "cover": "out/cover.png"
+  },
+  "cta": "Follow DRACK News for one crypto story a day.",
+  "disclaimer": "Not financial advice.",
+  "timing": {
+    "lead": 0.1,
+    "tail": 0.2,
+    "endHold": 1.9
+  },
+  "keywordProperNames": [
+    "Zcash",
+    "NU8",
+    "Bonsai",
+    "DRACK"
+  ],
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+    "voiceName": "Liam",
+    "model": "eleven_v4",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "style": 0.1,
+      "use_speaker_boost": true
+    },
+    "seed": 20261218,
+    "cache": "episode/vo/cache"
+  },
+  "asr": {
+    "model": "small",
+    "prompt": "Zcash, NU8, network upgrade eight, Bonsai, transparent addresses, shielded payments, DRACK News."
+  },
+  "cover": {
+    "kicker": "DRACK NEWS · CRYPTO NEWS",
+    "headline": [
+      "Zcash NU8",
+      "*Upgrade*"
+    ],
+    "headlineSize": 96,
+    "pill": "NEW PUBLIC ADDRESS OPTION",
+    "model": "signature-switch"
+  },
+  "episode_format": "Crypto News",
+  "target_duration_seconds": 60
+}

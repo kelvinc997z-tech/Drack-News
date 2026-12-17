@@ -1,0 +1,30 @@
+[
+  {
+    "id": "L01",
+    "text": "Zcash NU8 is live.",
+    "say": "Zcash N U eight is live.",
+    "asr": "Zcash new eight is live."
+  },
+  {
+    "id": "L02",
+    "text": "The network upgrade adds a new option for public addresses.",
+    "say": "The network upgrade adds a new option for public addresses."
+  },
+  {
+    "id": "L03",
+    "text": "Picture two routes through a checkpoint. The familiar route represents the existing public address format. The new route represents a public address that uses Bonsai. When someone spends from that address, the network checks a different type of digital signature."
+  },
+  {
+    "id": "L04",
+    "text": "Bonsai is a hash based signature scheme designed to resist future quantum computers. This changes how a spend from the new address can be authorized. The payment details on this public route are still visible on the blockchain."
+  },
+  {
+    "id": "L05",
+    "text": "For users, the practical change is an additional address option where wallets support it. Private, shielded payments are on a separate track. This public address update does not add that protection to shielded payments."
+  },
+  {
+    "id": "L06",
+    "text": "Follow DRACK News for one crypto story a day.",
+    "say": "Follow Drack News for one crypto story a day."
+  }
+]
