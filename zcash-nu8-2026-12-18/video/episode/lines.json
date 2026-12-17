@@ -3,24 +3,32 @@
     "id": "L01",
     "text": "Zcash NU8 is live.",
     "say": "Zcash N U eight is live.",
-    "asr": "Zcash new eight is live."
+    "asr": "Zcash NU8 is live.",
+    "tempo": 1.15
   },
   {
     "id": "L02",
     "text": "The network upgrade adds a new option for public addresses.",
-    "say": "The network upgrade adds a new option for public addresses."
+    "say": "The network upgrade adds a new option for public addresses.",
+    "visualHold": 1.8
   },
   {
     "id": "L03",
-    "text": "Picture two routes through a checkpoint. The familiar route represents the existing public address format. The new route represents a public address that uses Bonsai. When someone spends from that address, the network checks a different type of digital signature."
+    "text": "Picture two routes through a checkpoint. The familiar route represents the existing public address format. The new route represents a public address that uses Bonsai. When someone spends from that address, the network checks a different type of digital signature.",
+    "tempo": 0.91,
+    "visualHold": 0.75
   },
   {
     "id": "L04",
-    "text": "Bonsai is a hash based signature scheme designed to resist future quantum computers. This changes how a spend from the new address can be authorized. The payment details on this public route are still visible on the blockchain."
+    "text": "Bonsai is a hash based signature scheme designed to resist future quantum computers. This changes how a spend from the new address can be authorized. The payment details on this public route are still visible on the blockchain.",
+    "tempo": 0.91,
+    "visualHold": 1.43
   },
   {
     "id": "L05",
-    "text": "For users, the practical change is an additional address option where wallets support it. Private, shielded payments are on a separate track. This public address update does not add that protection to shielded payments."
+    "text": "For users, the practical change is an additional address option where wallets support it. Private, shielded payments are on a separate track. This public address update does not add that protection to shielded payments.",
+    "tempo": 1.02,
+    "visualHold": 0.29
   },
   {
     "id": "L06",
