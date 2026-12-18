@@ -30,6 +30,7 @@ SLOTS = {
 # Owner-requested exception for the December 11 FAQ-first release.
 FAQ_FIRST_DAY = dt.date(2026, 12, 11)
 NEWS_ONLY_FROM = dt.date(2026, 12, 18)
+MORNING_PREPARE = dt.time(7, 35)
 MORNING_CLOSE = dt.time(12)
 EXTRA_SLOTS = ('extra', 'extra-followup')
 EXTRA_STORIES = {
@@ -148,6 +149,22 @@ def active_publication_slot(now):
     return None
 
 
+
+def preparing_morning(now):
+    local = now.astimezone(WIB)
+    return local.date() >= NEWS_ONLY_FROM and MORNING_PREPARE <= local.time() < SLOTS['news'][1]
+
+
+def utc_now():
+    return dt.datetime.now(dt.timezone.utc)
+
+
+def wait_until(target):
+    remaining = (target - utc_now()).total_seconds()
+    while remaining > 0:
+        time.sleep(min(remaining, 30))
+        remaining = (target - utc_now()).total_seconds()
+
 def duplicate(media, today, caption, topic, start, slot):
     for item in media:
         timestamp = dt.datetime.fromisoformat(item['timestamp'])
@@ -227,7 +244,8 @@ def hosted_asset(name, expected, mime):
 
 
 def release(journal, draft, today, start, now, slot, *, transition_day=False):
-    if today >= NEWS_ONLY_FROM and (slot != 'news' or active_publication_slot(now) != 'news'):
+    early = slot == 'news' and preparing_morning(now)
+    if today >= NEWS_ONLY_FROM and (slot != 'news' or (not early and active_publication_slot(now) != 'news')):
         return {}, 'Publikasi hari ini hanya untuk Crypto News pukul 07.45 hingga sebelum 12.00 WIB.'
     key = f'{today}:{slot}'
     extra = slot in EXTRA_SLOTS
@@ -237,7 +255,7 @@ def release(journal, draft, today, start, now, slot, *, transition_day=False):
     expected_format = authorization[1] if authorization else SLOTS[slot][0]
     opening = publication_opening(today, slot)
     local_now = now.astimezone(WIB)
-    if local_now.date() != today or local_now.time() < opening or (not extra and slot_at(now) != slot):
+    if local_now.date() != today or (not early and local_now.time() < opening) or (not extra and slot_at(now) != slot):
         return {}, f'Slot {expected_format} belum dibuka atau sudah berakhir.'
     if draft.get('format') != expected_format:
         raise RuntimeError(f'Slot ini hanya untuk {expected_format}.')
@@ -277,7 +295,7 @@ def release(journal, draft, today, start, now, slot, *, transition_day=False):
         earliest = dt.datetime.fromisoformat(draft['publish_after'])
         if earliest.tzinfo is None or earliest.astimezone(WIB).date() != today:
             raise RuntimeError('Waktu publikasi perlu memakai zona waktu dan tanggal manifest WIB.')
-        if now < earliest:
+        if now < earliest and (not early or earliest > dt.datetime.combine(today, opening, WIB)):
             return {}, f'Publikasi menunggu slot {earliest.astimezone(WIB):%H.%M} WIB.'
     video = hosted_asset(draft['video'], draft['video_sha256'], 'video/mp4')
     cover = hosted_asset(draft['cover'], draft['cover_sha256'], 'image/jpeg')
@@ -285,6 +303,14 @@ def release(journal, draft, today, start, now, slot, *, transition_day=False):
     if duplicate(recent_media(graph(f'{IG}/media', **query), start), today, caption, topic, start, slot):
         return {}, 'Instagram sudah memuat Reel pada slot ini atau cerita serupa.'
     container = prepare(video, cover, caption, retries=1)
+    release_at = dt.datetime.combine(today, opening, WIB)
+    if early:
+        print(f'Container siap. Perintah tayang dijadwalkan pukul {opening:%H.%M} WIB.', flush=True)
+        wait_until(release_at - dt.timedelta(seconds=20))
+    if today >= NEWS_ONLY_FROM:
+        current = utc_now().astimezone(WIB)
+        if current.date() != today or current.time() >= MORNING_CLOSE:
+            return {}, 'Jendela publikasi pagi sudah berakhir.'
     # Claim the slot durably before Instagram can receive a publish request.
     entry = dict(story_id=draft['story_id'], digest=draft['video_sha256'], status='pending', container=container,
                  video=video, format=draft['format'], duration_seconds=duration, hook_variant=draft.get('hook_variant'))
@@ -298,9 +324,17 @@ def release(journal, draft, today, start, now, slot, *, transition_day=False):
         entry['status'] = 'blocked'
         journal.save()
         return entry, 'Instagram menerima unggahan lain sebelum publikasi V2.'
+    if early:
+        wait_until(release_at)
+    if today >= NEWS_ONLY_FROM:
+        current = utc_now().astimezone(WIB)
+        if current.date() != today or not opening <= current.time() < MORNING_CLOSE:
+            entry['status'] = 'blocked'
+            journal.save()
+            return entry, 'Waktu pengiriman berada di luar jendela publikasi pagi.'
     entry['id'] = publish(container)
     entry['status'] = 'published'
-    entry['published_at'] = now.isoformat()
+    entry['published_at'] = (utc_now() if today >= NEWS_ONLY_FROM else now).isoformat()
     journal.save()
     return entry, 'Reel diterbitkan.'
 
@@ -355,7 +389,7 @@ def main():
     journal = OfflineJournal(fixture.get('state', {})) if fixture is not None else None
     fetcher = (lambda item: (fixture.get('insights', {}).get(item['id'], {}), '')) if fixture is not None else None
     if args.phase == 'scheduled-publish':
-        slot = active_publication_slot(now)
+        slot = 'news' if preparing_morning(now) else active_publication_slot(now)
         if slot is None:
             print('Belum ada slot publikasi yang dibuka hari ini (WIB).')
             return

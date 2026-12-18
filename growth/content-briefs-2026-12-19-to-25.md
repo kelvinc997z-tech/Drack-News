@@ -1,0 +1,23 @@
+# DRACK News · Brief produksi 19–25 Desember 2026 WIB
+
+Satu Reel Crypto News setiap hari pukul 07.45 WIB. Mulai produksi pukul 04.45 dan siapkan paket final sebelum pemicu pukul 07.38 WIB. Setiap ide di bawah adalah brief editorial. Isian kurung siku diisi dengan berita yang benar-benar terjadi dalam 24 jam terakhir dan diverifikasi melalui dua sumber independen. Jika topiknya tidak punya perkembangan baru atau QA belum lulus, catat slot kosong. Cek jurnal untuk menghindari pengulangan. Hindari pengulangan Bitcoin ETF Outflows, UK Stablecoin Rules, dan Zcash NU8.
+
+**Pola tetap.** 0–2 detik hook dan objek bergerak. 2–8 detik waktu, pihak, dan cakupan. 8–42 detik satu mekanisme 3D. 42–55 detik dampak konkret dan batasnya. 55–60 detik logo profil dan CTA “Follow @drack.news for one crypto story a day.” Liam, musik DRACK, teks layar Inggris, dan cover 9:16 yang lolos crop 3:4. Pastikan fakta utama muat dalam satu baris ponsel saat memungkinkan. Gunakan kata kunci yang sama di narasi, layar, cover, dan caption.
+
+| Tanggal | Angle dan varian hook | Hook Inggris dan keyword | Mekanisme 3D dan pay-off | Verifikasi sebelum produksi |
+|---|---|---|---|---|
+| 19 Des | Akses pasar. B, impact-first | “[Affected group] can now [verified action].” Keyword **Crypto Market Access** | Gerbang akses mengenali kartu yang memenuhi syarat, terbuka, lalu satu kartu bergerak ke layanan. Jelaskan wilayah serta siapa yang memenuhi syarat. | Keputusan regulator, tanggal efektif, dan konfirmasi dari liputan independen. |
+| 20 Des | Penggerak pasar akhir pekan. A, headline-first | “[Asset] moves [X]% after [verified event].” Keyword **Crypto Weekend Move** | Penanda harga bergerak di dua titik waktu dengan skala tetap. Masukkan angka volume jika terverifikasi dan tandai zona waktu. Jelaskan hubungan peristiwa dan pergerakan dengan atribusi yang tepat. | Data pasar dari dua sumber dan konfirmasi peristiwa. Gunakan lede tanpa atribusi kausal jika sebabnya belum terverifikasi. |
+| 21 Des | Adopsi institusi. B, impact-first | “[Verified users] can move [asset] through [new route].” Keyword **Institutional Crypto** | Keping bergerak dari institusi ke baki kustodian, lalu tiba pada jalur penyelesaian. Jelaskan siapa yang sudah memperoleh akses. | Pengumuman institusi dan liputan independen. Bedakan peluncuran, uji coba, dan rencana. |
+| 22 Des | Likuiditas. A, headline-first | “[Market] spread widens to [verified figure].” Keyword **Crypto Liquidity** | Rak order melebar lalu transaksi menyerap kedalaman pada tingkat harga berikutnya. Sebut bursa, pasangan dan waktu pengamatan. | Data order book atau laporan pasar ditambah pembanding independen. Pastikan definisi spread, unit, dan waktu sama. |
+| 23 Des | Pembaruan biaya jaringan. B, impact-first | “[Eligible transaction] now costs [verified amount].” Keyword **Blockchain Fees** | Transaksi melewati pos biaya. Keping biaya berkurang dan indikator pengiriman menyala. Jelaskan transaksi mana yang terkena perubahan. | Catatan aktivasi jaringan, transaksi atau dashboard biaya, dan konfirmasi independen. |
+| 24 Des | Penyelesaian aset tokenisasi. A, headline-first | “[Institution] launches [verified settlement service].” Keyword **Tokenized Settlement** | Mekanisme dua kaki. Token aset dan pembayaran bergerak ke meja yang sama sebelum indikator selesai menyala. Jelaskan peserta dan cakupan peluncuran. | Pengumuman operator, dokumen venue atau regulator, dan liputan independen. |
+| 25 Des | Jam perdagangan atau pembayaran libur. B, impact-first | “[Affected users] will wait until [verified reopening].” Keyword **Holiday Crypto Settlement** | Jam berubah, token tertahan di antrean, lalu berpindah saat jalur penyelesaian dibuka. Bedakan perdagangan on-chain dan layanan yang punya jam operasional. | Kalender resmi sistem pembayaran atau bursa dan sumber independen. Jelaskan zona waktu dan produk yang terdampak secara spesifik. |
+
+## Caption dan pencarian
+
+Mulai caption dengan fakta yang sama seperti hook. Tambahkan satu kalimat mekanisme, satu kalimat tentang cakupan, CTA, sumber, dan 3–5 hashtag. Pilihan dasar: #CryptoNews #DrackNews, serta 1–3 tag sesuai topik dan produk yang sudah diverifikasi.
+
+Untuk tiap episode, pilih sepuluh istilah pencarian manual dari keyword, produk atau jaringan, peristiwa, lokasi, metrik, mekanisme, konteks pemula, dan dua variasi yang benar-benar dipakai sumber. Gunakan versi yang menyertakan nama resmi setelah headline dikunci. Catat fakta, sumber, dan hak aset di facts.md.
+
+Periode A/B lama berakhir 20 Desember. Brief 21–25 Desember melanjutkan rotasi hook. Ukur persentase waktu tonton dan bagikan per 1.000 jangkauan pada usia 24 jam ±2 jam. Catat follow per Reel jika tersedia.

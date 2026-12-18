@@ -1,5 +1,5 @@
 name: DRACK Master Agent
-run-name: ${{ github.event.schedule == '0 1 * * *' && 'DRACK Evaluasi 08.00 WIB' || github.event.schedule == '45 0 * * *' && 'DRACK Crypto News 07.45 WIB' || 'DRACK Master Agent' }}
+run-name: ${{ github.event.schedule == '0 1 * * *' && 'DRACK Evaluasi 08.00 WIB' || github.event.schedule == '45 0 * * *' && 'DRACK Crypto News 07.45 WIB' || github.event.schedule == '10 1 * * *' && 'DRACK Cek News 08.10 WIB' || 'DRACK Master Agent' }}
 on:
   push:
     branches: [agent-v2/api-integration]
@@ -10,7 +10,8 @@ on:
       - 'social/ig_report.py'
   schedule:
     - cron: '45 0 * * *'  # 07.45 WIB
-    - cron: '0 1 * * *'   # 08.00 WIB, mulai 11 Desember
+    - cron: '0 1 * * *'   # 08.00 WIB, evaluasi
+    - cron: '10 1 * * *'  # 08.10 WIB, pemulihan jika slot masih kosong
     - cron: '30 10 10 12 *' # SEO transisi 10 Desember
   workflow_dispatch:
     inputs:
@@ -94,7 +95,7 @@ jobs:
           PHASE: ${{ inputs.phase }}
         run: |
           case "$CRON" in
-            '45 0 * * *') phase=scheduled-publish ;;
+            '45 0 * * *'|'10 1 * * *') phase=scheduled-publish ;;
             '0 1 * * *') phase=evaluation ;;
             '30 10 10 12 *') phase=seo ;;
             '') phase="$PHASE" ;;

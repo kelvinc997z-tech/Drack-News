@@ -49,6 +49,40 @@ class MasterAgentTest(unittest.TestCase):
         media = [{'timestamp': '2026-12-18T00:20:00Z', 'caption': 'Other topic'}]
         self.assertTrue(duplicate(media, morning.date(), 'New caption', 'New topic', self.start, 'news'))
 
+    @patch('master_agent.graph', return_value={'data': []})
+    @patch('master_agent.hosted_asset', return_value='https://example.com/media')
+    @patch('master_agent.prepare', return_value='test-container')
+    @patch('master_agent.publish', return_value='test-id')
+    @patch('master_agent.wait_until')
+    @patch('master_agent.utc_now')
+    def test_morning_prepares_before_opening_but_publishes_at_opening(
+            self, clock, wait, publish_media, prepare_media, hosted, graph):
+        early = dt.datetime(2026, 12, 19, 7, 38, tzinfo=WIB)
+        opening = early.replace(minute=45)
+        accepting = opening + dt.timedelta(seconds=1)
+        clock.side_effect = [opening - dt.timedelta(seconds=20), opening, accepting]
+        draft = dict(self.manifest, format='Crypto News', duration_seconds=60,
+                     verified_at=early.isoformat(), publish_after=opening.isoformat(),
+                     source_domains=['example.gov', 'example.org'])
+        states = []
+        trace = []
+        journal = Mock(data={'posts': {}})
+        journal.save.side_effect = lambda: states.append(journal.data['posts']['2026-12-19:news']['status'])
+        prepare_media.side_effect = lambda *a, **kw: trace.append('prepare') or 'test-container'
+        wait.side_effect = lambda target: trace.append(target)
+        publish_media.side_effect = lambda container: trace.append('publish') or 'test-id'
+        entry, _ = release(journal, draft, early.date(), self.start, early, 'news')
+        self.assertEqual(trace, ['prepare', opening - dt.timedelta(seconds=20), opening, 'publish'])
+        self.assertEqual(states, ['pending', 'published'])
+        self.assertEqual(entry['published_at'], accepting.isoformat())
+
+    @patch('master_agent.prepare')
+    def test_preparation_before_0735_or_for_faq_is_rejected(self, prepare_media):
+        early = dt.datetime(2026, 12, 19, 7, 34, tzinfo=WIB)
+        self.assertEqual(release(Mock(), {}, early.date(), self.start, early, 'news')[0], {})
+        self.assertEqual(release(Mock(), {}, early.date(), self.start, early.replace(minute=38), 'faq')[0], {})
+        prepare_media.assert_not_called()
+
     def test_local_slot_respects_december_11_faq_first(self):
         morning = dt.datetime(2026, 12, 11, 7, 45, tzinfo=WIB)
         self.assertEqual(active_publication_slot(morning), 'faq')

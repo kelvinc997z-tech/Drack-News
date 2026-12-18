@@ -17,7 +17,8 @@ Mulai 18 Desember 2026 hingga akhir kampanye pada 8 Januari 2027 WIB:
 
 - **07.45** terbitkan satu Crypto News 60 detik. Produksi mulai 04.45 dengan riset 24 jam terakhir, verifikasi dari dua sumber independen, naskah, render Remotion, suara Liam, caption Inggris dan thumbnail.
 - **08.00** laporkan kinerja Reel kemarin dalam bahasa Indonesia, pertumbuhan pengikut, dan satu evaluasi yang bisa diuji.
-- **08.10** cek jurnal publikasi. Jika slot terlewat dan manifest siap, jalankan pemulihan News sebelum 12.00 WIB. Publisher membatasi penayangan menjadi satu Reel per tanggal WIB.
+- **07.38** otomatisasi Codex memicu GitHub Master Agent sesudah memeriksa manifest dan jurnal. Publisher mempersiapkan container Instagram, menyimpan klaim, lalu mengirim perintah tayang mulai 07.45 WIB. Antrean dan file final sebaiknya siap sebelum pemicu ini.
+- **08.10** GitHub mengecek pemulihan jika slot masih kosong. Pemicu GitHub 07.45 juga tersedia sebagai cadangan. Concurrency dan jurnal membatasi penerbitan menjadi satu Reel per tanggal WIB. Jendela pemulihan ditutup pukul 12.00 WIB. Jam tampil di Instagram mengikuti respons Meta dan waktu mulai runner.
 - Gunakan cover DRACK 9:16 dengan versi grid 3:4. Riwayat FAQ dan episode tambahan tetap tersedia dalam jurnal.
 
 Storyteller memilih angle, hook, dan alur naskah. Video Optimization mengatur tempo, retensi, dan keterbacaan animasi. Instagram Curator menyiapkan SEO, caption, dan cover. Growth Hacker membandingkan kinerja News dan FAQ dengan skor interaksi 24 jam, jangkauan, tayangan, simpan, bagikan, dan pertumbuhan followers. Master Agent menjalankan riset kandidat, memeriksa draft, menerbitkan dari antrean, dan membuat laporan. Pengembangan naskah final, model 3D baru, render, pemeriksaan sumber, dan hosting final masih memerlukan produser atau job produksi yang memasok antrean.

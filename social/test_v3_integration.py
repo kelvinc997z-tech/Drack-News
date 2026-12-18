@@ -184,6 +184,7 @@ class V3IntegrationTest(unittest.TestCase):
         self.assertIn("cron: '45 0 * * *'", workflow)
         self.assertIn("cron: '0 1 * * *'", workflow)
         self.assertNotIn("cron: '0 12 * * *'", workflow)
+        self.assertIn("cron: '10 1 * * *'", workflow)
         publisher_condition = workflow.split('  scheduled:\n', 1)[1].split('    permissions:', 1)[0]
         self.assertIn("inputs.recover_morning && !inputs.recover_faq && inputs.phase == 'morning'", publisher_condition)
         self.assertNotIn("inputs.phase == 'extra'", publisher_condition)
