@@ -29,6 +29,8 @@ SLOTS = {
 }
 # Owner-requested exception for the December 11 FAQ-first release.
 FAQ_FIRST_DAY = dt.date(2026, 12, 11)
+NEWS_ONLY_FROM = dt.date(2026, 12, 18)
+MORNING_CLOSE = dt.time(12)
 EXTRA_SLOTS = ('extra', 'extra-followup')
 EXTRA_STORIES = {
     (FAQ_FIRST_DAY, 'extra'): ('claude-cryptography-explainer-2026-12-11', 'Crypto FAQ', dt.time(19), ('news', 'faq'), (30, 45)),
@@ -130,12 +132,16 @@ def publication_opening(day, slot):
 
 def slot_at(timestamp):
     local = timestamp.astimezone(WIB)
+    if local.date() >= NEWS_ONLY_FROM:
+        return 'news'
     phase = 'faq' if local.time() >= SLOTS['faq'][1] else 'morning'
     return scheduled_slot(local.date(), phase)
 
 
 def active_publication_slot(now):
     local = now.astimezone(WIB)
+    if local.date() >= NEWS_ONLY_FROM and local.time() >= MORNING_CLOSE:
+        return None
     slot = slot_at(now)
     if local.time() >= publication_opening(local.date(), slot):
         return slot
@@ -221,6 +227,8 @@ def hosted_asset(name, expected, mime):
 
 
 def release(journal, draft, today, start, now, slot, *, transition_day=False):
+    if today >= NEWS_ONLY_FROM and (slot != 'news' or active_publication_slot(now) != 'news'):
+        return {}, 'Publikasi hari ini hanya untuk Crypto News pukul 07.45 hingga sebelum 12.00 WIB.'
     key = f'{today}:{slot}'
     extra = slot in EXTRA_SLOTS
     authorization = EXTRA_STORIES.get((today, slot))

@@ -35,6 +35,20 @@ class MasterAgentTest(unittest.TestCase):
                 now = day.replace(hour=hour, minute=minute).astimezone(dt.timezone.utc)
                 self.assertEqual(active_publication_slot(now), expected)
 
+    def test_news_only_window_and_evening_recovery_rejection(self):
+        morning = dt.datetime(2026, 12, 18, 7, 45, tzinfo=WIB)
+        evening = morning.replace(hour=19, minute=0)
+        self.assertIsNone(active_publication_slot(morning - dt.timedelta(minutes=1)))
+        self.assertEqual(active_publication_slot(morning), 'news')
+        self.assertEqual(active_publication_slot(morning.replace(hour=11, minute=59)), 'news')
+        self.assertIsNone(active_publication_slot(morning.replace(hour=12, minute=0)))
+        for slot in ('news', 'faq', 'extra'):
+            with self.subTest(slot=slot):
+                entry, _ = release(Mock(), {}, evening.date(), self.start, evening, slot)
+                self.assertEqual(entry, {})
+        media = [{'timestamp': '2026-12-18T00:20:00Z', 'caption': 'Other topic'}]
+        self.assertTrue(duplicate(media, morning.date(), 'New caption', 'New topic', self.start, 'news'))
+
     def test_local_slot_respects_december_11_faq_first(self):
         morning = dt.datetime(2026, 12, 11, 7, 45, tzinfo=WIB)
         self.assertEqual(active_publication_slot(morning), 'faq')

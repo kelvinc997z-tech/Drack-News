@@ -1,5 +1,5 @@
 name: DRACK Master Agent
-run-name: ${{ github.event.schedule == '0 1 * * *' && 'DRACK Evaluasi 08.00 WIB' || github.event.schedule == '45 0 * * *' && 'DRACK Crypto News 07.45 WIB' || github.event.schedule == '0 12 * * *' && 'DRACK Crypto FAQ 19.00 WIB' || 'DRACK Master Agent' }}
+run-name: ${{ github.event.schedule == '0 1 * * *' && 'DRACK Evaluasi 08.00 WIB' || github.event.schedule == '45 0 * * *' && 'DRACK Crypto News 07.45 WIB' || 'DRACK Master Agent' }}
 on:
   push:
     branches: [agent-v2/api-integration]
@@ -11,7 +11,6 @@ on:
   schedule:
     - cron: '45 0 * * *'  # 07.45 WIB
     - cron: '0 1 * * *'   # 08.00 WIB, mulai 11 Desember
-    - cron: '0 12 * * *'  # 19.00 WIB
     - cron: '30 10 10 12 *' # SEO transisi 10 Desember
   workflow_dispatch:
     inputs:
@@ -25,7 +24,7 @@ on:
         type: boolean
         default: false
       recover_faq:
-        description: 'Publish today’s queued evening FAQ if its scheduled run was missed'
+        description: 'Legacy input retained for compatibility. Evening publishing is disabled.'
         type: boolean
         default: false
 permissions:
@@ -75,9 +74,7 @@ jobs:
       (vars.DRACK_ENABLED || 'true') == 'true' &&
       (github.event_name == 'schedule' ||
       (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' &&
-      ((inputs.recover_morning && !inputs.recover_faq && inputs.phase == 'morning') ||
-      (inputs.recover_faq && !inputs.recover_morning && inputs.phase == 'faq') ||
-      (!inputs.recover_morning && !inputs.recover_faq && (inputs.phase == 'extra' || inputs.phase == 'extra-followup')))))
+      inputs.recover_morning && !inputs.recover_faq && inputs.phase == 'morning'))
     permissions:
       contents: write
       actions: write
@@ -97,7 +94,7 @@ jobs:
           PHASE: ${{ inputs.phase }}
         run: |
           case "$CRON" in
-            '45 0 * * *'|'0 12 * * *') phase=scheduled-publish ;;
+            '45 0 * * *') phase=scheduled-publish ;;
             '0 1 * * *') phase=evaluation ;;
             '30 10 10 12 *') phase=seo ;;
             '') phase="$PHASE" ;;

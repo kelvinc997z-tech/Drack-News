@@ -183,7 +183,10 @@ class V3IntegrationTest(unittest.TestCase):
         workflow = (master.ROOT / '.github/workflows/drack-master.yml').read_text()
         self.assertIn("cron: '45 0 * * *'", workflow)
         self.assertIn("cron: '0 1 * * *'", workflow)
-        self.assertIn("cron: '0 12 * * *'", workflow)
+        self.assertNotIn("cron: '0 12 * * *'", workflow)
+        publisher_condition = workflow.split('  scheduled:\n', 1)[1].split('    permissions:', 1)[0]
+        self.assertIn("inputs.recover_morning && !inputs.recover_faq && inputs.phase == 'morning'", publisher_condition)
+        self.assertNotIn("inputs.phase == 'extra'", publisher_condition)
         self.assertIn('cancel-in-progress: false', workflow)
         self.assertEqual(master.SLOTS, {'news': ('Crypto News', dt.time(7, 45)), 'faq': ('Crypto FAQ', dt.time(19))})
         self.assertEqual(agent_state.REF, 'refs/heads/drack-v2-state')

@@ -1,7 +1,7 @@
 # DRACK News Agent V3
 
-V3 berlaku sebagai tambahan pada alur publikasi existing. Jadwal 07.45 News, 08.00
-evaluasi, dan 19.00 FAQ WIB tetap sama. Manifest tanpa `production_profile` tetap
+V3 berlaku sebagai tambahan pada alur publikasi existing. Mulai 18 Desember 2026,
+publikasi rutin hanya sekali sehari pada slot Crypto News 07.45 WIB. Evaluasi berjalan pukul 08.00 WIB. Manifest tanpa `production_profile` tetap
 memakai aturan durasi legacy di bawah; manifest V3 memakai profil eksplisit pada
 [panduan V3](growth/V3.md). Jurnal tetap di branch `drack-v2-state` agar riwayat
 publikasi dan pencegahan duplikasi tidak terputus. `DRACK_V3_ENABLED=false` hanya
@@ -13,12 +13,12 @@ Target aktif V2 adalah 10.000 followers selama 30 hari dengan anggaran tambahan 
 
 ## Jadwal WIB
 
-Pada 10 Desember, episode Fed menempati slot pagi pukul 07.45 WIB jika materi lolos QA. FAQ #2 tetap pukul 19.00 WIB. Mulai 11 Desember hingga akhir kampanye pada 8 Januari 2027 WIB:
+Mulai 18 Desember 2026 hingga akhir kampanye pada 8 Januari 2027 WIB:
 
-- **07.45**: terbitkan satu Crypto News 60 detik. Produksi mulai 04.45 dengan riset 24 jam terakhir, verifikasi dari dua sumber independen, naskah, render Remotion, suara Liam, caption Inggris dan thumbnail.
-- **08.00**: laporkan kinerja kemarin dalam bahasa Indonesia. Cakup followers, perubahan jumlah followers, performa kedua Reel kemarin, dan satu evaluasi yang bisa diuji. Simpan masukan SEO untuk produksi selanjutnya.
-- **19.00**: terbitkan satu Crypto FAQ 30–45 detik. Produksi mulai 15.45 dengan riset pertanyaan, sumber primer, naskah, render Remotion, suara Liam, caption Inggris dan thumbnail.
-- Kedua format memakai cover DRACK 9:16 dengan versi grid 3:4. Publisher mencatat slot pagi dan malam secara terpisah, sambil menolak topik, video dan percobaan publikasi berulang.
+- **07.45** terbitkan satu Crypto News 60 detik. Produksi mulai 04.45 dengan riset 24 jam terakhir, verifikasi dari dua sumber independen, naskah, render Remotion, suara Liam, caption Inggris dan thumbnail.
+- **08.00** laporkan kinerja Reel kemarin dalam bahasa Indonesia, pertumbuhan pengikut, dan satu evaluasi yang bisa diuji.
+- **08.10** cek jurnal publikasi. Jika slot terlewat dan manifest siap, jalankan pemulihan News sebelum 12.00 WIB. Publisher membatasi penayangan menjadi satu Reel per tanggal WIB.
+- Gunakan cover DRACK 9:16 dengan versi grid 3:4. Riwayat FAQ dan episode tambahan tetap tersedia dalam jurnal.
 
 Storyteller memilih angle, hook, dan alur naskah. Video Optimization mengatur tempo, retensi, dan keterbacaan animasi. Instagram Curator menyiapkan SEO, caption, dan cover. Growth Hacker membandingkan kinerja News dan FAQ dengan skor interaksi 24 jam, jangkauan, tayangan, simpan, bagikan, dan pertumbuhan followers. Master Agent menjalankan riset kandidat, memeriksa draft, menerbitkan dari antrean, dan membuat laporan. Pengembangan naskah final, model 3D baru, render, pemeriksaan sumber, dan hosting final masih memerlukan produser atau job produksi yang memasok antrean.
 

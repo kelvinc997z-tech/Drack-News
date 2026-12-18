@@ -1,8 +1,8 @@
 # Kalender konten DRACK News · 16–22 Desember 2026 WIB
 
-Jadwal editorial untuk @drack.news. Crypto News 60 detik pukul 07.45 WIB, laporan performa pukul 08.00 WIB, dan Crypto FAQ 35–37 detik pukul 19.00 WIB. Reel dan caption berbahasa Inggris. Laporan berbahasa Indonesia.
+Jadwal editorial untuk @drack.news. Mulai 18 Desember, slot tayang hanya Crypto News 60 detik pukul 07.45 WIB. Laporan performa pukul 08.00 WIB. Kolom FAQ menyimpan rencana editorial terdahulu. Reel dan caption berbahasa Inggris. Laporan berbahasa Indonesia.
 
-| Tanggal | Crypto News · 07.45 WIB | Crypto FAQ · 19.00 WIB | Visual 3D FAQ |
+| Tanggal | Crypto News · 07.45 WIB | Arsip rencana Crypto FAQ | Visual 3D FAQ |
 |---|---|---|---|
 | Rabu, 16 Des | **Stablecoin dan pembayaran.** Cari perkembangan yang mengubah cara pengguna mengirim atau menerima dana. | **Token Unlock.** “A token unlock makes previously locked tokens transferable.” | Keping keluar dari brankas saat jadwal terbuka. |
 | Kamis, 17 Des | **Arus dana ETF Bitcoin.** Angkat perubahan yang terverifikasi dan jelaskan apa yang diukur oleh angkanya. | **Stablecoin Depeg.** “Why did my stablecoin fall below one dollar?” | Penanda harga turun dari garis US$1. |
