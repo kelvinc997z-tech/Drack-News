@@ -1,0 +1,33 @@
+[
+  {
+    "id": "L01",
+    "text": "LND operators: update now.",
+    "say": "L N D operators: update now.",
+    "tempo": 1.15
+  },
+  {
+    "id": "L02",
+    "text": "Lightning Labs released version zero point twenty two beta on December eighteenth. It calls this a security release with critical fixes. The exact vulnerabilities remain undisclosed.",
+    "visualHold": 0.8
+  },
+  {
+    "id": "L03",
+    "text": "Picture a Lightning node as a payment station. An update packet travels from the old station to the new one. The operator checks the release, backs up channel state, installs the software, and verifies the running version.",
+    "visualHold": 0.9
+  },
+  {
+    "id": "L04",
+    "text": "Lightning Labs says this is now its only supported LND release line. Versions zero point twenty and zero point twenty one will receive no further security fixes. This applies to LND, not every Lightning wallet.",
+    "visualHold": 0.8
+  },
+  {
+    "id": "L05",
+    "text": "If you operate LND, check your version and read the release notes before updating. The beta also adds optional BOLT twelve receiving. It needs a native SQL backend. Paying an offer is not supported yet.",
+    "visualHold": 0.3
+  },
+  {
+    "id": "L06",
+    "text": "Follow DRACK News for one crypto story a day.",
+    "say": "Follow Drack News for one crypto story a day."
+  }
+]
