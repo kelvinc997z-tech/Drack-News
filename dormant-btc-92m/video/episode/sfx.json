@@ -1,0 +1,189 @@
+{
+ "_doc": "Sound events on the voice's words, applied in this order after a soft whoosh on every cut (order matters: the noise generator is seeded, so reordering changes the noise). Each event: sound (tick, flip_tile, clack, thump, chime, click, shimmer, hum), at [line, word, n?], offset s, gain, pan (number or [lo, hi] for random), args (sound parameters; an object {until: [line, word], plus} means 'seconds from this event until that word + plus'), repeat with step s, panStep and argsStep per repeat.",
+ "events": [
+  {
+   "sound": "thump",
+   "at": [
+    "L01",
+    "moved"
+   ],
+   "offset": 0,
+   "gain": 0.07
+  },
+  {
+   "sound": "shimmer",
+   "at": [
+    "L01",
+    "$92"
+   ],
+   "offset": 0,
+   "gain": 0.05,
+   "args": [
+    1.0
+   ]
+  },
+  {
+   "sound": "click",
+   "at": [
+    "L02",
+    "four"
+   ],
+   "offset": 0,
+   "gain": 0.06,
+   "repeat": 4,
+   "step": 0.18
+  },
+  {
+   "sound": "chime",
+   "at": [
+    "L02",
+    "2"
+   ],
+   "offset": 0,
+   "gain": 0.05
+  },
+  {
+   "sound": "tick",
+   "at": [
+    "L02",
+    "eight"
+   ],
+   "offset": 0,
+   "gain": 0.05,
+   "repeat": 4,
+   "step": 0.25
+  },
+  {
+   "sound": "flip_tile",
+   "at": [
+    "L03",
+    "500"
+   ],
+   "offset": 0,
+   "gain": 0.07,
+   "repeat": 4,
+   "step": 0.15
+  },
+  {
+   "sound": "clack",
+   "at": [
+    "L03",
+    "2011"
+   ],
+   "offset": 0,
+   "gain": 0.06
+  },
+  {
+   "sound": "chime",
+   "at": [
+    "L03",
+    "$4"
+   ],
+   "offset": 0,
+   "gain": 0.04
+  },
+  {
+   "sound": "hum",
+   "at": [
+    "L04",
+    "worth"
+   ],
+   "offset": 0,
+   "gain": 0.05,
+   "args": [
+    1.2
+   ]
+  },
+  {
+   "sound": "chime",
+   "at": [
+    "L04",
+    "$23"
+   ],
+   "offset": 0,
+   "gain": 0.05
+  },
+  {
+   "sound": "tick",
+   "at": [
+    "L05",
+    "cost"
+   ],
+   "offset": 0,
+   "gain": 0.05,
+   "repeat": 6,
+   "step": 0.12
+  },
+  {
+   "sound": "click",
+   "at": [
+    "L05",
+    "$11"
+   ],
+   "offset": 0,
+   "gain": 0.06
+  },
+  {
+   "sound": "clack",
+   "at": [
+    "L06",
+    "100"
+   ],
+   "offset": 0,
+   "gain": 0.06,
+   "repeat": 3,
+   "step": 0.14
+  },
+  {
+   "sound": "chime",
+   "at": [
+    "L06",
+    "new"
+   ],
+   "offset": 0,
+   "gain": 0.05
+  },
+  {
+   "sound": "shimmer",
+   "at": [
+    "L07",
+    "who"
+   ],
+   "offset": 0,
+   "gain": 0.05,
+   "args": [
+    1.0
+   ]
+  },
+  {
+   "sound": "thump",
+   "at": [
+    "L07",
+    "selling"
+   ],
+   "offset": 0,
+   "gain": 0.06
+  },
+  {
+   "sound": "hum",
+   "at": [
+    "L08",
+    "quantum"
+   ],
+   "offset": 0,
+   "gain": 0.05,
+   "args": [
+    1.2
+   ]
+  },
+  {
+   "sound": "chime",
+   "at": [
+    "L20",
+    "follow"
+   ],
+   "offset": 0,
+   "gain": 0.05
+  }
+ ]
+}

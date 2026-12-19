@@ -1,0 +1,134 @@
+{
+ "L01": {
+  "key": "1322ad677e6ec70c",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Bitcoin untouched for more than a decade just moved. About ninety two million dollars of it."
+ },
+ "L02b": {
+  "key": "4b039aa55ec79c53",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Here is what happened."
+ },
+ "L02": {
+  "key": "001de07f65b67e81",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Four old addresses moved two thousand and thirty seven bitcoin in just over eight hours."
+ },
+ "L03": {
+  "key": "308bff133bf98500",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "The oldest received five hundred bitcoin in May twenty eleven. Back then, that was worth about four thousand one hundred eleven dollars."
+ },
+ "L04": {
+  "key": "32553207b48775cd",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "On Thursday, the same coins were worth nearly twenty three million dollars."
+ },
+ "L05": {
+  "key": "bad028a17d6cec28",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Moving them cost a network fee of about eleven dollars and fifty four cents."
+ },
+ "L06": {
+  "key": "d2fe126fced6592b",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Two other addresses each sent exactly one hundred bitcoin to a new address on Friday."
+ },
+ "L07": {
+  "key": "32ea78f28e04dc55",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Who moved them, and why? Nobody knows yet. Moving is not selling."
+ },
+ "L08": {
+  "key": "2e707429d87ffe54",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Other early holders have moved coins this month too, amid fresh worries about future quantum computers."
+ },
+ "L19": {
+  "key": "40847c49469b9cf6",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "This is education, not financial advice."
+ },
+ "L20": {
+  "key": "024756405900bc70",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Follow Drack News for one crypto story a day."
+ }
+}
