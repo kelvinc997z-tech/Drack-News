@@ -1,0 +1,122 @@
+{
+ "L01": {
+  "key": "2216b5fc880e45fc",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Bitcoin's very first block hides a newspaper headline. Here is the story."
+ },
+ "L02": {
+  "key": "32594b5fb0e02868",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "In January two thousand nine, a creator called Satoshi Nakamoto launched Bitcoin with block zero, the genesis block."
+ },
+ "L03": {
+  "key": "456684dfcadc9118",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Inside it, Satoshi left one line of text."
+ },
+ "L04": {
+  "key": "926ca4955c8c4cd3",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "The Times, third of January, two thousand nine. Chancellor on brink of second bailout for banks."
+ },
+ "L05": {
+  "key": "1466c9c7952ef405",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "It was a real headline from that day's British newspaper."
+ },
+ "L06": {
+  "key": "a66398fc3b21777d",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Many read it as a timestamp, proof the block was made on or after that day."
+ },
+ "L07": {
+  "key": "eca9ada841fb4214",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Others read it as a jab at banks that needed rescuing."
+ },
+ "L08": {
+  "key": "8cc4ff01cedff267",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "And that first block paid a reward of fifty bitcoin."
+ },
+ "L19": {
+  "key": "40847c49469b9cf6",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "This is education, not financial advice."
+ },
+ "L20": {
+  "key": "024756405900bc70",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Follow Drack News for one crypto story a day."
+ }
+}

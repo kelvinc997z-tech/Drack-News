@@ -1,0 +1,58 @@
+{
+ "title": "The headline hidden in Bitcoin's first block",
+ "series": "DRACK News evening story, Dec 19 2026, English",
+ "language": "en",
+ "composition": "DrackExplainer",
+ "fps": 30,
+ "output": {
+  "video": "out/drack_story_genesis_headline_en.mp4",
+  "srt": "out/drack_story_genesis_headline_en.srt",
+  "audio": "audio/episode_mix.flac",
+  "cover": "out/cover.png"
+ },
+ "cta": "Follow DRACK News for one crypto story a day.",
+ "disclaimer": "Education, not financial advice.",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.2,
+  "endHold": 1.6
+ },
+ "keywordProperNames": [
+  "Bitcoin",
+  "Satoshi",
+  "Nakamoto",
+  "January",
+  "Times",
+  "Chancellor",
+  "British",
+  "DRACK"
+ ],
+ "voice": {
+  "provider": "elevenlabs",
+  "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+  "voiceName": "Liam",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "seed": 20261220,
+  "cache": "episode/vo/cache"
+ },
+ "asr": {
+  "model": "small",
+  "prompt": "Bitcoin story. Satoshi Nakamoto, genesis block, The Times, third of January 2009, Chancellor, bailout."
+ },
+ "cover": {
+  "kicker": "DRACK NEWS \u00b7 CRYPTO STORY",
+  "headline": [
+   "The headline in",
+   "*block zero*"
+  ],
+  "headlineSize": 96,
+  "pill": "Jan 3, 2009",
+  "model": "genesis"
+ }
+}

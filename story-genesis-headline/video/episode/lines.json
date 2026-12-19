@@ -1,0 +1,12 @@
+[
+ {"id": "L01", "text": "Bitcoin's very first block hides a newspaper headline. Here is the story.", "say": "Bitcoin's very first block hides a newspaper headline. Here is the story."},
+ {"id": "L02", "text": "In January 2009, a creator called Satoshi Nakamoto launched Bitcoin with block zero, the genesis block.", "say": "In January two thousand nine, a creator called Satoshi Nakamoto launched Bitcoin with block zero, the genesis block."},
+ {"id": "L03", "text": "Inside it, Satoshi left one line of text.", "say": "Inside it, Satoshi left one line of text."},
+ {"id": "L04", "text": "The Times, 3 January 2009. Chancellor on brink of second bailout for banks.", "say": "The Times, third of January, two thousand nine. Chancellor on brink of second bailout for banks."},
+ {"id": "L05", "text": "It was a real headline from that day's British newspaper.", "say": "It was a real headline from that day's British newspaper."},
+ {"id": "L06", "text": "Many read it as a timestamp, proof the block was made on or after that day.", "say": "Many read it as a timestamp, proof the block was made on or after that day."},
+ {"id": "L07", "text": "Others read it as a jab at banks that needed rescuing.", "say": "Others read it as a jab at banks that needed rescuing."},
+ {"id": "L08", "text": "And that first block paid a reward of 50 bitcoin.", "say": "And that first block paid a reward of fifty bitcoin."},
+ {"id": "L19", "text": "This is education, not financial advice."},
+ {"id": "L20", "text": "Follow DRACK News for one crypto story a day.", "say": "Follow Drack News for one crypto story a day."}
+]
