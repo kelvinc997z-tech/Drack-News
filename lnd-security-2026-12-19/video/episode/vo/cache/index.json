@@ -1,0 +1,74 @@
+{
+ "L01": {
+  "key": "086f5992d894c5d3",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "L N D operators: update now."
+ },
+ "L02": {
+  "key": "8468a1ccb5f7ab7f",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Lightning Labs released version zero point twenty two beta on December eighteenth. It calls this a security release with critical fixes. The exact vulnerabilities remain undisclosed."
+ },
+ "L03": {
+  "key": "ed431b1a6609062a",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Picture a Lightning node as a payment station. An update packet travels from the old station to the new one. The operator checks the release, backs up channel state, installs the software, and verifies the running version."
+ },
+ "L04": {
+  "key": "fb62132aacf0473b",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Lightning Labs says this is now its only supported LND release line. Versions zero point twenty and zero point twenty one will receive no further security fixes. This applies to LND, not every Lightning wallet."
+ },
+ "L05": {
+  "key": "5f304de49a0af555",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "If you operate LND, check your version and read the release notes before updating. The beta also adds optional BOLT twelve receiving. It needs a native SQL backend. Paying an offer is not supported yet."
+ },
+ "L06": {
+  "key": "024756405900bc70",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Follow Drack News for one crypto story a day."
+ }
+}
