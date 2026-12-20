@@ -4,7 +4,7 @@
       "sound": "chime",
       "at": [
         "L01",
-        "live"
+        "nominees"
       ],
       "gain": 0.045
     },
@@ -12,7 +12,7 @@
       "sound": "click",
       "at": [
         "L03",
-        "Bonsai"
+        "cards"
       ],
       "gain": 0.035
     }

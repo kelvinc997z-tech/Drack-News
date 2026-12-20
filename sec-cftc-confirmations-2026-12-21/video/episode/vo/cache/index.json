@@ -12,7 +12,7 @@
   "say": "Crypto oversight: four nominees confirmed."
  },
  "L02": {
-  "key": "9fd18c50014c1626",
+  "key": "48df1212ff971802",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
   "model": "eleven_v4",
   "settings": {
@@ -21,10 +21,10 @@
    "style": 0.1,
    "use_speaker_boost": true
   },
-  "say": "The US Senate confirmed two nominees for the SEC and two for the CFTC on Sunday. Both agencies oversee parts of the digital asset market. The vote does not create a new crypto rule."
+  "say": "The US Senate confirmed two SEC nominees and two CFTC nominees on Sunday. Both agencies oversee digital assets. Confirmation does not create a crypto rule."
  },
  "L03": {
-  "key": "668df54f7db3ec59",
+  "key": "9f7f02a124561fa3",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
   "model": "eleven_v4",
   "settings": {
@@ -33,7 +33,7 @@
    "style": 0.1,
    "use_speaker_boost": true
   },
-  "say": "Picture two regulator desks. Two cards move to the SEC, and two to the CFTC. Each card lands in a vacant seat. That shows the change: confirmed people can help decide how each agency acts. The desks remain separate because their legal responsibilities differ."
+  "say": "Two regulator desks appear. Two cards slide to the SEC, two to the CFTC, filling four seats. These agencies have different mandates, but confirmed commissioners can shape each agency's decisions."
  },
  "L04": {
   "key": "ce8c7366ea417eab",
