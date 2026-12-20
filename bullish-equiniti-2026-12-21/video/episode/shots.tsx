@@ -12,7 +12,7 @@ const Card=({t,d,dark,scene}:ShotProps&{dark:boolean;scene:Scene})=>{
  const detail={hook:'Bullish and Equiniti',scope:'For participating issuers',routes:'Designed to convert both ways',signatures:'No additional shares created',users:'Broader service still planned'}[scene];
  return <>
   <Stage dark={dark} cam={push(t,d,9.7,9.13)} target={[0,.62,0]} dpr={.76}>
-   <group position={[0,.68,0]} scale={.62} rotation={[.22,-.23+.14*enter,0]}>
+   <group position={[0,.68,0]} scale={.45} rotation={[.22,-.23+.14*enter,0]}>
     <ShareConversion progress={progress}/>
    </group>
    <Shadow y={-.38} w={2.38} d={1.34} opacity={.44}/>
