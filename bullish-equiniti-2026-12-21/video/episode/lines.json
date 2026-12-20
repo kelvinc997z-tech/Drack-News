@@ -5,23 +5,29 @@
   },
   {
     "id": "L02",
-    "text": "On December eighteenth, the companies announced no-action relief from U.S. securities regulators for issuers in Equiniti’s share reformatting program. The relief applies to the specific program.",
-    "visualHold": 0.6
+    "text": "On December 18, the companies announced no-action relief from U.S. securities regulators for issuers in Equiniti’s share reformatting program. The relief applies to the specific program.",
+    "visualHold": 0.6,
+    "say": "On December eighteenth, the companies announced no-action relief from U.S. securities regulators for issuers in Equiniti’s share reformatting program. The relief applies to the specific program.",
+    "tempo": 0.897
   },
   {
     "id": "L03",
     "text": "Here is the idea. A share held in a traditional brokerage account could be converted into a digital share for a wallet. The service is designed to let holders switch back, too.",
-    "visualHold": 0.6
+    "visualHold": 0.6,
+    "tempo": 0.897
   },
   {
     "id": "L04",
     "text": "The format changes. Ownership rights and economic interests stay the same, according to the companies. The conversion does not create another share or dilute the existing holders.",
-    "visualHold": 0.6
+    "visualHold": 0.6,
+    "tempo": 0.897
   },
   {
     "id": "L05",
-    "text": "Bullish already made its own shares available in digital form through Equiniti. The broader conversion service is expected to become operational in early twenty twenty-seven.",
-    "visualHold": 0.6
+    "text": "Bullish already made its own shares available in digital form through Equiniti. The broader conversion service is expected to become operational in early 2027.",
+    "visualHold": 0.6,
+    "say": "Bullish already made its own shares available in digital form through Equiniti. The broader conversion service is expected to become operational in early twenty twenty-seven.",
+    "tempo": 0.897
   },
   {
     "id": "L06",

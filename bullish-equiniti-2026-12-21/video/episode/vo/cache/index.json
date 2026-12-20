@@ -1,0 +1,74 @@
+{
+ "L01": {
+  "key": "757386553522fbdc",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Bullish and Equiniti want one share to move between two formats."
+ },
+ "L02": {
+  "key": "59b98a234caa27e4",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "On December eighteenth, the companies announced no-action relief from U.S. securities regulators for issuers in Equiniti’s share reformatting program. The relief applies to the specific program."
+ },
+ "L03": {
+  "key": "8f8fe10047398cf2",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Here is the idea. A share held in a traditional brokerage account could be converted into a digital share for a wallet. The service is designed to let holders switch back, too."
+ },
+ "L04": {
+  "key": "815fe39be377c4d8",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "The format changes. Ownership rights and economic interests stay the same, according to the companies. The conversion does not create another share or dilute the existing holders."
+ },
+ "L05": {
+  "key": "dc2169999a360765",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Bullish already made its own shares available in digital form through Equiniti. The broader conversion service is expected to become operational in early twenty twenty-seven."
+ },
+ "L06": {
+  "key": "17b9bbf7dd7fd480",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Follow DRACK News for one crypto story a day."
+ }
+}
