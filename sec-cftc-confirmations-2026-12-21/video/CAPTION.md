@@ -4,7 +4,7 @@ Crypto oversight in the US gained four Senate-confirmed nominees: two for the SE
 
 Follow @drack.news for one crypto story a day.
 
-Sources: US Senate, Reuters, Bloomberg Law.
+Sources: US Senate roll call 331, Bloomberg Law, The Block.
 
 #CryptoOversight #SEC #CFTC #CryptoNews #DrackNews
 
