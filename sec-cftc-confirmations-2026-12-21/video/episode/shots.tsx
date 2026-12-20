@@ -8,7 +8,7 @@ type Scene='hook'|'scope'|'routes'|'signatures'|'users';
 const Card=({T,t,d,dark,scene}:ShotProps&{dark:boolean;scene:Scene})=>{
  const enter=eio(seg(t,0,1.4));
  const route=scene==='routes'?W('L03','cards'):0;
- const check=scene==='routes'?W('L03','lands'):0;
+ const check=scene==='routes'?W('L03','filling'):0;
  const gate=scene==='routes'?eio(seg(T,route-.22,route+1.35)):enter;
  const card=scene==='routes'?eio(seg(T,check-.5,check+1.3)):eio(seg(t,.43,1.85));
  const ok=eio(seg(card,.82,1));
