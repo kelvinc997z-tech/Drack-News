@@ -1,13 +1,11 @@
-# Laporan produksi News — 20 Desember 2026 WIB
+# DRACK News production — 21 December 2026 WIB
 
-Status: sumber episode siap di branch produksi; tidak dirender atau diantrekan. Run render 50560599630 berhenti sebelum TTS karena pemeriksaan ElevenLabs HTTP 400. Preflight baca 50560776243 juga mendapat HTTP 400 untuk kuota, Liam, dan model. Saldo paket tanpa overage tidak dapat diverifikasi. Slot 07.45 dibiarkan kosong.
+Status: source episode prepared for QA. The old Bullish–Equiniti manifest on main is based on 18 December news and needs editorial replacement; automated review rejected removal of that manifest. No queue change or publish dispatch was made from this branch.
 
-Topik: pembatasan transaksi melalui Binance yang melibatkan KuCoin (Peken Global Limited). Fakta dan batas cakupan ada di `video/episode/facts.md`. News dari pengumuman Binance 18 Desember; sumber pembanding Council of the EU dan Cointelegraph. Tidak mengklaim pembatasan berlaku global. Tidak ada pemakaian logo pihak ketiga.
+Hook variant: impact-first. Hook: “Crypto oversight gains four confirmed nominees.” Keyword: Crypto oversight. Hypothesis: one concise, verified impact in the first two seconds may improve 24-hour average watch time as a percentage of 60 seconds. Companion measure: shares per 1,000 accounts reached. Keep Liam, DRACK music, CTA and 07:45 slot fixed.
 
-Varian hook: A, headline-first. Kalimat: “Binance blocks KuCoin transfers.” Keyword: KuCoin transfers. Hipotesis: hasil berita yang spesifik pada dua detik pertama dapat menaikkan median waktu tonton dibanding impact-first pada umur Reel 24 jam yang sebanding. Metrik utama: persentase waktu tonton dari 60 detik; pendamping: bagikan per 1.000 akun dijangkau. Ini sampel hilang karena tidak ada Reel tayang.
+Model and motion: original isometric OversightSeats. Four cards travel to two agency desks with easing, land in four seats, and change from neutral to DRACK green. Camera moves gently. Date of visual change: 21 December. Opening, transition and closing frames still require render QA.
 
-Gerak baru: model DRACK `TransferGate` isometrik; kartu bergerak dari titik asal ke gerbang pemeriksaan, berhenti saat jalur dibatasi, baki tujuan berubah warna. Kamera bergerak halus dengan easing yang ada di kit. Karena render belum tersedia, frame pembuka, perpindahan utama, dan penutup belum lolos QA.
+Target manual comment searches: crypto oversight; SEC commissioner confirmations; CFTC commissioner confirmations; Senate nominations; digital asset regulation; SEC crypto rules; CFTC crypto rules; US crypto policy; agency vacancies; crypto market oversight.
 
-Target komentar manual: KuCoin transfers; Binance sanctions; Peken Global Limited; EU crypto sanctions; Binance compliance; restricted transfers; crypto transaction review; KuCoin EU ban; wind-down exception; Binance support.
-
-Akun saat preflight: 6 followers, 30 postingan. Perubahan harian dan follow per Reel belum tersedia pada preflight ini, sehingga tidak diatribusikan ke Reel. Kesenjangan menuju 10.000: 9.994.
+Latest verified followers: 6 at the 21 December 04:44 WIB preflight, change from prior report not yet established. Follow per Reel unavailable. Final duration, contact sheets, loudness, safe area and Pages hashes pending render.
