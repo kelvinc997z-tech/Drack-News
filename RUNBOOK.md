@@ -36,7 +36,7 @@ Handoff publisher Claude dikonfirmasi oleh pemilik. Untuk menjeda kampanye, nona
 
 ## Produksi sebelum slot tayang
 
-Gunakan ikon produk atau logo asli dari kit media atau sumber resmi ketika hak pakai editorial tersedia. Catat tautan aset, pemilik, dan ketentuan penggunaan di `facts.md`. Pertahankan proporsi, warna, dan ruang bebas logo saat menempatkannya di safe area. Jika izin belum jelas, gunakan nama produk dan ilustrasi generik DRACK.
+Setiap episode DRACK News wajib menampilkan logo merek atau ikon produk resmi untuk setiap merek atau produk yang disebut. Gunakan logo merek untuk perusahaan atau platform dan ikon resmi untuk produk tertentu. Tampilkan aset saat merek atau produk pertama kali diperkenalkan di video. Ambil aset dari situs resmi atau kit media pemilik, catat tautan, pemilik, dan ketentuan penggunaan di `facts.md`, serta pertahankan proporsi, warna, dan ruang bebas di safe area. Periksa keterbacaannya pada pratinjau ponsel sebelum publikasi. Jika aset resmi belum ditemukan atau ketentuan penggunaannya belum jelas, cari sumber resmi lain atau revisi visual dan naskah sebelum finalisasi.
 
 Produser menyiapkan naskah, caption, thumbnail, dan sumber episode, lalu menjalankan workflow `DRACK Episode Render` dengan nama folder episode. Tambahkan `episode_format` di metadata. Crypto News memakai `target_duration_seconds: 60` dan Crypto FAQ memakai rentang 30–45 detik. Gunakan `narration` untuk narasi Liam baru setelah cek saldo paket, atau `cached` untuk take yang tersedia. `preview` memeriksa pemasangan, tipe dan perkiraan kredit. `smoke` juga mencoba render beberapa frame dari cache. Tinjau hasil melalui artifact, lalu siapkan hosting dan manifest untuk publisher.
 
