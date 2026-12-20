@@ -1,0 +1,55 @@
+{
+  "title": "Binance restricts KuCoin transfers",
+  "series": "DRACK News Crypto News, English",
+  "language": "en",
+  "composition": "DrackExplainer",
+  "fps": 30,
+  "output": {
+    "video": "out/reel.mp4",
+    "srt": "out/binance-kucoin-en.srt",
+    "audio": "audio/episode_mix.flac",
+    "cover": "out/cover.png"
+  },
+  "cta": "Follow DRACK News for one crypto story a day.",
+  "disclaimer": "Not financial advice.",
+  "timing": {
+    "lead": 0.1,
+    "tail": 0.2,
+    "endHold": 1.83333333
+  },
+  "keywordProperNames": [
+    "Binance",
+    "KuCoin",
+    "DRACK"
+  ],
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+    "voiceName": "Liam",
+    "model": "eleven_v4",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "style": 0.1,
+      "use_speaker_boost": true
+    },
+    "seed": 20261220,
+    "cache": "episode/vo/cache"
+  },
+  "asr": {
+    "model": "small",
+    "prompt": "Binance, KuCoin, Peken Global Limited, European Union, DRACK News."
+  },
+  "cover": {
+    "kicker": "DRACK NEWS \u00b7 CRYPTO NEWS",
+    "headline": [
+      "Binance Blocks",
+      "*KuCoin* Transfers"
+    ],
+    "headlineSize": 80,
+    "pill": "EU SANCTIONS",
+    "model": "signature-switch"
+  },
+  "episode_format": "Crypto News",
+  "target_duration_seconds": 60
+}

@@ -1,0 +1,33 @@
+[
+  {
+    "id": "L01",
+    "text": "Binance blocks KuCoin transfers.",
+    "say": "Binance blocks KuCoin transfers.",
+    "tempo": 1.15
+  },
+  {
+    "id": "L02",
+    "text": "Binance announced the restriction on Friday. It named KuCoin's Peken Global Limited under new European Union sanctions. The measure covers transactions through Binance involving that entity.",
+    "visualHold": 0.8
+  },
+  {
+    "id": "L03",
+    "text": "Imagine a transfer card heading toward a checkpoint. The gate checks its destination against the restricted list. A card linked to a listed entity stops; an allowed route continues. This illustrates the restriction, not the actual screening system.",
+    "visualHold": 0.8
+  },
+  {
+    "id": "L04",
+    "text": "Binance says users should not send to or receive from listed entities, directly or indirectly. Attempts may be held for review and wallets restricted. Binance did not specify whether this applies globally or only in certain jurisdictions.",
+    "visualHold": 0.7
+  },
+  {
+    "id": "L05",
+    "text": "A narrow exception may let eligible users end an existing relationship. That is not permission for ordinary transfers. Read Binance\u2019s official notice for the deadline and contact support about eligibility. KuCoin says it will challenge the EU decision.",
+    "visualHold": 0.3
+  },
+  {
+    "id": "L06",
+    "text": "Follow DRACK News for one crypto story a day.",
+    "say": "Follow Drack News for one crypto story a day."
+  }
+]
