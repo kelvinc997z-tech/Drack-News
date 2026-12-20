@@ -1,0 +1,33 @@
+{
+  "story_id": "bullish-equiniti-2026-12-21",
+  "format": "Crypto News",
+  "language": "en",
+  "hook_variant": "impact-first",
+  "duration_seconds": 60,
+  "keyword": "Digital share conversion",
+  "publish_after": "2026-12-21T07:45:00+07:00",
+  "caption": "Bullish and Equiniti outlined a service for converting shares between brokerage accounts and digital wallets. The companies say ownership rights and the number of outstanding shares stay the same when the format changes. The broader service is expected to become operational in early 2027.\n\nFollow @drack.news for one crypto story a day.\n\nSources: Equiniti, SEC staff letter and The Block.\n\n#Bullish #Equiniti #Tokenization #CryptoNews #DrackNews",
+  "video": "drack-bullish-equiniti-2026-12-21.mp4",
+  "video_sha256": "8b5b1c31806acebf218386d27c3fc5cd60c72ce6ccb8211748ac1d7423264b38",
+  "cover": "cover-bullish-equiniti-2026-12-21.jpg",
+  "cover_sha256": "060cdd43f4013242b80b6c0a7accb6c9320d56023807fdfe5e896c43282313a8",
+  "verified_at": "2026-12-20T09:12:31+07:00",
+  "source_domains": [
+    "equiniti.com",
+    "sec.gov",
+    "theblock.co"
+  ],
+  "target_keywords": [
+    "Digital share conversion",
+    "Bullish and Equiniti",
+    "Share reformatting program"
+  ],
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  }
+}
