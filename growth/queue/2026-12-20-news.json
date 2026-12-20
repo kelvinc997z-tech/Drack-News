@@ -1,0 +1,32 @@
+{
+  "story_id": "binance-kucoin-2026-12-20",
+  "format": "Crypto News",
+  "language": "en",
+  "hook_variant": "headline-first",
+  "duration_seconds": 60,
+  "keyword": "Binance KuCoin transfers",
+  "caption": "Binance KuCoin transfers are restricted under the EU sanctions package. Binance says transactions through its platform involving KuCoin's Peken Global Limited are no longer processed. Limited wind-down exceptions may apply to eligible users through January 7, 2027. Check Binance's official notice for scope and support.\n\nFollow @drack.news for one crypto story a day.\n\nSources: Binance, Council of the EU, Cointelegraph.\n\n#Binance #KuCoin #CryptoSanctions #CryptoNews #DrackNews",
+  "video": "drack-binance-kucoin-2026-12-20.mp4",
+  "video_sha256": "62176f800b2ebdd80ddc7d7e254a30d4eb63cb8a44fe58435d22d2dc2e0233fc",
+  "cover": "cover-binance-kucoin-2026-12-20.jpg",
+  "cover_sha256": "09c90fa98afb8af250f75c32360a5bd6860671f1a79c00136d6930a4707b2703",
+  "verified_at": "2026-12-20T08:35:14+07:00",
+  "source_domains": [
+    "binance.com",
+    "cointelegraph.com",
+    "consilium.europa.eu"
+  ],
+  "target_keywords": [
+    "Binance KuCoin transfers",
+    "KuCoin transfer restrictions",
+    "EU crypto sanctions"
+  ],
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  }
+}
