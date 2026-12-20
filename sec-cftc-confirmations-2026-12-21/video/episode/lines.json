@@ -1,0 +1,32 @@
+[
+  {
+    "id": "L01",
+    "text": "Crypto oversight gains four confirmed nominees.",
+    "tempo": 1.12
+  },
+  {
+    "id": "L02",
+    "text": "The US Senate confirmed two nominees for the SEC and two for the CFTC on Sunday. Both agencies oversee parts of the digital asset market. The vote does not create a new crypto rule.",
+    "visualHold": 0.5
+  },
+  {
+    "id": "L03",
+    "text": "Picture two regulator desks. Two cards move to the SEC, and two to the CFTC. Each card lands in a vacant seat. That shows the change: confirmed people can help decide how each agency acts. The desks remain separate because their legal responsibilities differ.",
+    "visualHold": 0.8
+  },
+  {
+    "id": "L04",
+    "text": "The SEC nominees are Steven Levine and Kristin Johnson. The CFTC nominees are Nathan Anonick and Matthew Rowland. Confirmation does not predict any future crypto vote.",
+    "visualHold": 0.5
+  },
+  {
+    "id": "L05",
+    "text": "The immediate effect is a path to staffed agencies. Actual policy still needs separate agency action. Watch for official proposals and votes before treating any appointment as a rule change.",
+    "visualHold": 0.4
+  },
+  {
+    "id": "L06",
+    "text": "Follow DRACK News for one crypto story a day.",
+    "say": "Follow Drack News for one crypto story a day."
+  }
+]
