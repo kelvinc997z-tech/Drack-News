@@ -1,0 +1,74 @@
+{
+ "L01": {
+  "key": "5373194caada3554",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Crypto oversight gains four confirmed nominees."
+ },
+ "L02": {
+  "key": "9fd18c50014c1626",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "The US Senate confirmed two nominees for the SEC and two for the CFTC on Sunday. Both agencies oversee parts of the digital asset market. The vote does not create a new crypto rule."
+ },
+ "L03": {
+  "key": "668df54f7db3ec59",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Picture two regulator desks. Two cards move to the SEC, and two to the CFTC. Each card lands in a vacant seat. That shows the change: confirmed people can help decide how each agency acts. The desks remain separate because their legal responsibilities differ."
+ },
+ "L04": {
+  "key": "ce8c7366ea417eab",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "The SEC nominees are Steven Levine and Kristin Johnson. The CFTC nominees are Nathan Anonick and Matthew Rowland. Confirmation does not predict any future crypto vote."
+ },
+ "L05": {
+  "key": "85257feff1195d92",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "The immediate effect is a path to staffed agencies. Actual policy still needs separate agency action. Watch for official proposals and votes before treating any appointment as a rule change."
+ },
+ "L06": {
+  "key": "024756405900bc70",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Follow Drack News for one crypto story a day."
+ }
+}
