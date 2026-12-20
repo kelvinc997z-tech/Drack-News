@@ -1,6 +1,6 @@
 {
  "L01": {
-  "key": "5373194caada3554",
+  "key": "ba0231d80d4fd162",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
   "model": "eleven_v4",
   "settings": {
@@ -9,7 +9,7 @@
    "style": 0.1,
    "use_speaker_boost": true
   },
-  "say": "Crypto oversight gains four confirmed nominees."
+  "say": "Crypto oversight: four nominees confirmed."
  },
  "L02": {
   "key": "9fd18c50014c1626",
