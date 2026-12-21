@@ -1,6 +1,6 @@
 # DRACK Crypto News production — 22 December 2026 WIB
 
-Status: source prepared; render and QA pending. The 22 December main manifest currently points to the 20 December SEC/CFTC confirmation story, which is outside the required 24-hour news window at the 22 December 07:45 WIB slot. No main queue change has been made.
+Status: final package passed QA in DRACK Episode Render run 50911534332. The 22 December main manifest still points to the 20 December SEC/CFTC confirmation story, which is outside the required 24-hour news window at the 22 December 07:45 WIB slot. Queue replacement remains pending.
 
 Brief: planned liquidity headline lacks a timely, two-source spread figure. Selected the 21 December Hong Kong SFC withdrawal guidance as the stronger verified crypto news. Hook variant A, headline-first: “Hong Kong tightens crypto withdrawal safeguards.” Keyword: Crypto withdrawal safeguards. Visual change from the prior two-desk model: original DRACK withdrawal gate. A request token moves toward a scanner, the monitor activates, and a stop bar closes on a flagged transfer with easing and a slight camera push. Start date of this model: 22 December 2026.
 
@@ -8,4 +8,6 @@ Hypothesis: a short, specific headline and matching keyword on the first frame i
 
 Target manual comment searches: crypto withdrawal safeguards; Hong Kong SFC; SFC virtual asset circular; licensed crypto broker withdrawal; unauthorized crypto withdrawal; virtual asset service providers; third-party withdrawal risk; withdrawal monitoring; crypto transaction limits; Hong Kong crypto security.
 
-Pending: Liam credit check, ASR, render 1080×1920 at 30 fps, exact 60-second video track, loudness, safe area, opening/transition/closing frames, cover 9:16 and 3:4 crop, Pages URL/hash verification, and queue decision.
+QA: preflight found 33,351 package credits remaining with overage off. Liam narration was generated once for the final 138-word script, then cached for the QA rerun. ASR matched 133/138 words with 0.007 s median offset. Final render is 1080×1920, 30 fps, 1,800 frames and a 60.000-second video track. Loudness is -14.3 LUFS, true peak -1.6 dBTP. Numbers, safe area, cut and flash checks passed. Six-shot mid/end contact sheets, hook motion, scanner/barrier sequence, 9:16 cover and 3:4 crop were visually reviewed. Closing frame shows the circular original profile icon, @drack.news and the series follow CTA. No external logo or footage is used.
+
+Hosted package: `https://kelvinc997z-tech.github.io/drack-news-media/drack-hk-sfc-withdrawal-2026-12-22.mp4` (SHA-256 `c1c8ce19cb00fbd64f145572c51a0fc276daec6043ee9b3926486e044097a764`) and `https://kelvinc997z-tech.github.io/drack-news-media/cover-hk-sfc-withdrawal-2026-12-22.jpg` (SHA-256 `14875c3564bde1eacf886c9e53383e027571211cef2a0a9bab027ae82bdb8f9c`). Both live Pages downloads matched the repository files after deployment run 50914294159.
