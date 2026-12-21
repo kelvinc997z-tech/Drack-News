@@ -1,0 +1,33 @@
+{
+  "story_id": "sec-cftc-confirmations-2026-12-21",
+  "format": "Crypto News",
+  "language": "en",
+  "hook_variant": "impact-first",
+  "duration_seconds": 60,
+  "keyword": "Crypto oversight",
+  "publish_after": "2026-12-22T07:45:00+07:00",
+  "caption": "Crypto oversight: On December 20, the US Senate confirmed two SEC nominees and two CFTC nominees. These appointments do not create a new crypto rule. Watch the agencies for formal proposals and votes.\n\nFollow @drack.news for one crypto story a day.\n\nSources: US Senate roll call 331, Bloomberg Law and The Block.\n\n#CryptoOversight #SEC #CFTC #CryptoNews #DrackNews",
+  "video": "drack-sec-cftc-confirmations-2026-12-21.mp4",
+  "video_sha256": "e8f07e90058b5531d0c76fa905a4577203b8e583e2c720911126e0e01d38417e",
+  "cover": "cover-sec-cftc-confirmations-2026-12-21.jpg",
+  "cover_sha256": "0a046e46b59e32cce874a45823cc6fe5d88af6b89ffe26ef0eaf828bb6082fd8",
+  "verified_at": "2026-12-21T06:45:55+00:00",
+  "source_domains": [
+    "senate.gov",
+    "theblock.co",
+    "news.bloomberglaw.com"
+  ],
+  "target_keywords": [
+    "crypto oversight",
+    "SEC commissioner confirmations",
+    "CFTC commissioner confirmations"
+  ],
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  }
+}
