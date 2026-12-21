@@ -1,6 +1,6 @@
 {
  "L01": {
-  "key": "ba0231d80d4fd162",
+  "key": "f883a0004531f486",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
   "model": "eleven_v4",
   "settings": {
@@ -9,10 +9,10 @@
    "style": 0.1,
    "use_speaker_boost": true
   },
-  "say": "Crypto oversight: four nominees confirmed."
+  "say": "Hong Kong tightens crypto withdrawal safeguards."
  },
  "L02": {
-  "key": "48df1212ff971802",
+  "key": "feafb2629e873530",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
   "model": "eleven_v4",
   "settings": {
@@ -21,10 +21,10 @@
    "style": 0.1,
    "use_speaker_boost": true
   },
-  "say": "The US Senate confirmed two SEC nominees and two CFTC nominees on Sunday. Both agencies oversee digital assets. Confirmation does not create a crypto rule."
+  "say": "Hong Kong's Securities and Futures Commission issued guidance on December twenty first. Licensed firms should offer crypto withdrawals only if they can detect and stop unauthorized transfers."
  },
  "L03": {
-  "key": "9f7f02a124561fa3",
+  "key": "b8c7b3a7c0137542",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
   "model": "eleven_v4",
   "settings": {
@@ -33,10 +33,10 @@
    "style": 0.1,
    "use_speaker_boost": true
   },
-  "say": "Two regulator desks appear. Two cards slide to the SEC, two to the CFTC, filling four seats. These agencies have different mandates, but confirmed commissioners can shape each agency's decisions."
+  "say": "Imagine a withdrawal request entering a gate. A scanner checks the instruction, while limits watch its size and frequency. If a threat appears, the gate shuts before the token leaves."
  },
  "L04": {
-  "key": "ce8c7366ea417eab",
+  "key": "b6da88a5f261763b",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
   "model": "eleven_v4",
   "settings": {
@@ -45,10 +45,10 @@
    "style": 0.1,
    "use_speaker_boost": true
   },
-  "say": "The SEC nominees are Steven Levine and Kristin Johnson. The CFTC nominees are Nathan Anonick and Matthew Rowland. Confirmation does not predict any future crypto vote."
+  "say": "The guidance applies to licensed virtual asset providers and brokers offering withdrawals. It also covers third party arrangements, where weak controls can expose client assets."
  },
  "L05": {
-  "key": "85257feff1195d92",
+  "key": "fd543b553461a114",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
   "model": "eleven_v4",
   "settings": {
@@ -57,7 +57,7 @@
    "style": 0.1,
    "use_speaker_boost": true
   },
-  "say": "The immediate effect is a path to staffed agencies. Actual policy still needs separate agency action. Watch for official proposals and votes before treating any appointment as a rule change."
+  "say": "This is not a blanket withdrawal ban. Firms unable to demonstrate safeguards should stop that service. The regulator has not named the affected firms or stated total losses."
  },
  "L06": {
   "key": "024756405900bc70",

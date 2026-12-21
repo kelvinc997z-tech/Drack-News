@@ -11,7 +11,7 @@
   },
   {
     "id": "L03",
-    "text": "Imagine a withdrawal request entering a gate. A scanner checks the instruction, while limits watch its size and frequency. If a threat appears, the gate shuts before the token leaves.",
+    "text": "Imagine a withdrawal request entering a gate. A scanner checks the instruction, while limits watch its size and frequency. If a threat appears, the gate shuts before the token leaves. That pause gives the firm time to investigate before a transfer becomes irreversible.",
     "visualHold": 0.2
   },
   {
