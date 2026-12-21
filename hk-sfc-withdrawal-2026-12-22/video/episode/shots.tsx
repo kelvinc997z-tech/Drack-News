@@ -45,10 +45,10 @@ const S06: React.FC<ShotProps> = ({t}) => {
   </>;
 };
 export const SHOTS: Shot[] = [
-  {id:'S01', at:cut('L01'), dark:true, C:S01},
-  {id:'S02', at:cut('L02'), dark:false, C:S02},
-  {id:'S03', at:cut('L03'), dark:true, C:S03},
-  {id:'S04', at:cut('L04'), dark:false, C:S04},
-  {id:'S05', at:cut('L05'), dark:true, C:S05},
-  {id:'S06', at:cut('L06'), dark:true, C:S06, mark:false},
+  { id: 'S01', at: cut('L01'), dark: true, C: S01 },
+  { id: 'S02', at: cut('L02'), dark: false, C: S02 },
+  { id: 'S03', at: cut('L03'), dark: true, C: S03 },
+  { id: 'S04', at: cut('L04'), dark: false, C: S04 },
+  { id: 'S05', at: cut('L05'), dark: true, C: S05 },
+  { id: 'S06', at: cut('L06'), dark: true, C: S06, mark: false },
 ];
