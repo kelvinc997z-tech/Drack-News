@@ -1,0 +1,32 @@
+[
+  {
+    "id": "L01",
+    "text": "Hong Kong tightens crypto withdrawal safeguards.",
+    "tempo": 1.12
+  },
+  {
+    "id": "L02",
+    "text": "Hong Kong's Securities and Futures Commission issued guidance on December twenty first. Licensed firms should offer crypto withdrawals only if they can detect and stop unauthorized transfers.",
+    "visualHold": 0.2
+  },
+  {
+    "id": "L03",
+    "text": "Imagine a withdrawal request entering a gate. A scanner checks the instruction, while limits watch its size and frequency. If a threat appears, the gate shuts before the token leaves.",
+    "visualHold": 0.2
+  },
+  {
+    "id": "L04",
+    "text": "The guidance applies to licensed virtual asset providers and brokers offering withdrawals. It also covers third party arrangements, where weak controls can expose client assets.",
+    "visualHold": 0.2
+  },
+  {
+    "id": "L05",
+    "text": "This is not a blanket withdrawal ban. Firms unable to demonstrate safeguards should stop that service. The regulator has not named the affected firms or stated total losses.",
+    "visualHold": 0.2
+  },
+  {
+    "id": "L06",
+    "text": "Follow DRACK News for one crypto story a day.",
+    "say": "Follow Drack News for one crypto story a day."
+  }
+]

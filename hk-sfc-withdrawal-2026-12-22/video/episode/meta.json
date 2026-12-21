@@ -1,0 +1,56 @@
+{
+  "title": "Hong Kong SFC tightens crypto withdrawal safeguards",
+  "series": "DRACK News Crypto News, English",
+  "language": "en",
+  "composition": "DrackExplainer",
+  "fps": 30,
+  "output": {
+    "video": "out/reel.mp4",
+    "srt": "out/hk-sfc-withdrawal-en.srt",
+    "audio": "audio/episode_mix.flac",
+    "cover": "out/cover.png"
+  },
+  "cta": "Follow DRACK News for one crypto story a day.",
+  "disclaimer": "Not financial advice.",
+  "timing": {
+    "lead": 0.1,
+    "tail": 0.2,
+    "endHold": 1.6
+  },
+  "keywordProperNames": [
+    "SFC",
+    "DRACK",
+    "Hong Kong"
+  ],
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+    "voiceName": "Liam",
+    "model": "eleven_v4",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "style": 0.1,
+      "use_speaker_boost": true
+    },
+    "seed": 20261222,
+    "cache": "episode/vo/cache"
+  },
+  "asr": {
+    "model": "small",
+    "prompt": "SFC, Securities and Futures Commission, Hong Kong, crypto withdrawals, DRACK News."
+  },
+  "cover": {
+    "kicker": "DRACK NEWS · CRYPTO NEWS",
+    "headline": [
+      "Crypto",
+      "*Withdrawal*",
+      "Safeguards"
+    ],
+    "headlineSize": 83,
+    "pill": "HONG KONG SFC ACTS",
+    "model": "withdrawal-gate"
+  },
+  "episode_format": "Crypto News",
+  "target_duration_seconds": 60
+}
