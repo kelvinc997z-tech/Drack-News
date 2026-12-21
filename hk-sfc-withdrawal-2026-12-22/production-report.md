@@ -1,6 +1,6 @@
 # DRACK Crypto News production — 22 December 2026 WIB
 
-Status: final package passed QA in DRACK Episode Render run 50911534332. The 22 December main manifest still points to the 20 December SEC/CFTC confirmation story, which is outside the required 24-hour news window at the 22 December 07:45 WIB slot. Queue replacement remains pending.
+Status: final package passed QA in DRACK Episode Render run 50911534332. The 22 December main manifest was updated in commit 5ba6395 to this Hong Kong story, replacing the older SEC/CFTC package that was outside the 24-hour news window. GitHub Master Agent remains the only Instagram publisher at the 07:45 WIB slot.
 
 Brief: planned liquidity headline lacks a timely, two-source spread figure. Selected the 21 December Hong Kong SFC withdrawal guidance as the stronger verified crypto news. Hook variant A, headline-first: “Hong Kong tightens crypto withdrawal safeguards.” Keyword: Crypto withdrawal safeguards. Visual change from the prior two-desk model: original DRACK withdrawal gate. A request token moves toward a scanner, the monitor activates, and a stop bar closes on a flagged transfer with easing and a slight camera push. Start date of this model: 22 December 2026.
 
