@@ -24,7 +24,7 @@
   "say": "Hong Kong's Securities and Futures Commission issued guidance on December twenty first. Licensed firms should offer crypto withdrawals only if they can detect and stop unauthorized transfers."
  },
  "L03": {
-  "key": "b8c7b3a7c0137542",
+  "key": "396e002ef3ff67fc",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
   "model": "eleven_v4",
   "settings": {
@@ -33,7 +33,7 @@
    "style": 0.1,
    "use_speaker_boost": true
   },
-  "say": "Imagine a withdrawal request entering a gate. A scanner checks the instruction, while limits watch its size and frequency. If a threat appears, the gate shuts before the token leaves."
+  "say": "Imagine a withdrawal request entering a gate. A scanner checks the instruction, while limits watch its size and frequency. If a threat appears, the gate shuts before the token leaves. That pause gives the firm time to investigate before a transfer becomes irreversible."
  },
  "L04": {
   "key": "b6da88a5f261763b",
