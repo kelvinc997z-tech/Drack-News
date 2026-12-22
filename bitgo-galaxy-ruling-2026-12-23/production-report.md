@@ -1,0 +1,13 @@
+# DRACK Crypto News — 23 December 2026 WIB
+
+Status: final MP4 and cover already rendered and hosted; manifest queued on main for 07:45 WIB. No second post or rerender was made during this review. Source branch: `production/bitgo-galaxy-ruling-2026-12-23`; successful DRACK Episode Render run: 51014925491.
+
+Story: the Delaware Court of Chancery decided on 21 December that Galaxy wrongfully terminated the BitGo acquisition agreement and awarded $100 million plus interest. The December 22 Galaxy SEC disclosure and independent Cointelegraph and Bloomberg reporting confirm the development. The transaction never closed. Galaxy says it intends to appeal after final judgment; the Reel does not state the dispute is final.
+
+Hook and hypothesis: impact-first, “One hundred million dollars in damages for BitGo.” The verified dollar amount is on the opening frame, within two seconds. Test whether a concrete, readable impact improves average watch time as a percentage of 60 seconds at 24 ± 2 hours, with shares per 1,000 accounts reached as the companion metric. Keep the DRACK Liam voice, background music, one follow CTA, slot and duration fixed. This is outside the 14–20 December A/B window and is not included as a sample in that experiment. The latest 22 December 08:20 read-only evaluation showed 6 followers (0 versus the prior report) and the 21 December News at 11 views, 11 reach, 0 shares and 2.524 seconds average watch at about 22 hours (4.2% of 60 seconds); follow from Reel was unavailable. No winner is inferred from that small sample.
+
+Visual: original DRACK isometric court scale. Its beam tilts toward the awarded damages as the narration explains the ruling; short text names the decision, termination fee and the limit that the acquisition never closed. This model family starts 23 December and differs from the 22 December withdrawal gate, so visual effects should not be attributed to the hook alone. Official BitGo and Galaxy marks identify the parties briefly under editorial use; source URLs and basis are recorded in `video/episode/facts.md`.
+
+QA: artifact includes six-shot mid/end contact sheets, 9:16 cover and 3:4 grid crop. Opening motion, mechanism and closing circular DRACK profile logo, @drack.news and CTA were visually reviewed. 1080×1920, 30 fps, 1,800 frames, exactly 60.000 seconds. Independent local audio pass measured approximately -14.5 LUFS and -1.5 dBTP. The successful workflow passed the render/check stage. GitHub Pages MP4 and cover match SHA-256 values in the manifest.
+
+Manual comment search terms: BitGo; Galaxy Digital; BitGo ruling; Galaxy merger; Delaware Chancery Court; $100 million damages; crypto acquisition; termination fee; failed merger; Galaxy appeal.

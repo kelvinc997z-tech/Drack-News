@@ -1,5 +1,7 @@
 # BitGo ruling
 - Delaware Court of Chancery opinion dated December 21, 2026. It finds wrongful termination and awards $100 million in damages, the amount of the contractual termination fee. https://www.courts.delaware.gov/opinions/download.aspx?id=405340
 - Independent coverage published December 22. https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger
-- Official marks from the BitGo favicon and Galaxy homepage wordmark SVG. https://www.bitgo.com/static/icons/favicon.svg and https://www.galaxy.com/
-- Variant A puts the concrete impact in the first spoken line. Experiment drack-hook-14d.
+- Galaxy's December 22 disclosure confirms the $100 million award plus interest and states that Galaxy intends to appeal after final judgment. The Reel does not claim the dispute is final. https://www.sec.gov/Archives/edgar/data/1859392/000185939226000122/glxy-20261222.htm
+- Independent Bloomberg coverage dated December 21 at 22:57 UTC corroborates the $100 million award and the failed $1.2 billion transaction. https://news.bloomberglaw.com/crypto/novogratzs-galaxy-must-pay-100-million-for-busted-crypto-deal
+- BitGo and Galaxy marks come from the companies' own sites: https://www.bitgo.com/static/icons/favicon.svg and https://www.galaxy.com/ . They appear briefly and unaltered only to identify the parties in editorial news coverage, without implying endorsement. The court scale and motion are original DRACK illustrations; no third-party footage or music is used.
+- Hook: impact-first. The verified $100 million damages figure appears in the opening sentence and frame. This episode is outside the 14–20 December hook experiment window.
