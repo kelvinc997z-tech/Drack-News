@@ -4,25 +4,32 @@
   "language": "en",
   "hook_variant": "impact-first",
   "duration_seconds": 60,
-  "keyword": "BitGo ruling",
+  "keyword": "BitGo",
   "publish_after": "2026-12-23T07:45:00+07:00",
   "caption": "BitGo ruling: A Delaware judge awarded BitGo $100 million in damages after finding that Galaxy Digital wrongfully terminated their acquisition agreement. The award equals the contractual termination fee. The acquisition never closed.\n\nFollow @drack.news for one crypto story a day.\n\nSources: Delaware Court of Chancery and Cointelegraph.\n\n#BitGo #GalaxyDigital #CryptoNews #DrackNews",
   "video": "drack-bitgo-galaxy-ruling-2026-12-23.mp4",
   "video_sha256": "04876585766462a14285761550c19948e4309c68020c562aa169f679a81e1626",
   "cover": "cover-bitgo-galaxy-ruling-2026-12-23.jpg",
   "cover_sha256": "343b9a90ebde2203b8db9ad179abd1518af35c12728477c7eb8b5c601fb7bab3",
-  "verified_at": "2026-12-22T08:47:00+00:00",
+  "verified_at": "2026-12-22T21:51:16+00:00",
   "source_domains": [
     "courts.delaware.gov",
-    "cointelegraph.com"
+    "cointelegraph.com",
+    "sec.gov",
+    "news.bloomberglaw.com"
   ],
   "target_keywords": [
-    "BitGo ruling",
+    "BitGo",
     "Galaxy Digital",
-    "termination fee"
+    "BitGo ruling",
+    "Galaxy merger",
+    "Delaware Chancery Court",
+    "$100 million damages",
+    "crypto acquisition",
+    "termination fee",
+    "failed merger",
+    "Galaxy appeal"
   ],
-  "experiment_id": "drack-hook-14d",
-  "experiment_variant": "A",
   "distribution_mode": "regular",
   "checks": {
     "facts_checked": true,
