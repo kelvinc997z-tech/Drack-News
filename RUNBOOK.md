@@ -169,3 +169,12 @@ Claude runs the account with these roles, using the persona files in msitarzewsk
 - Growth Hacker: experiments, decision rules, weekly review (Sunday 20:23 WIB task, three agents in parallel).
 Claude decides and posts; the owner gets reports. Changes to the bio, name or anything needing the owner's login are
 proposed to the owner, never done behind their back. The hard rules above bind every agent.
+
+## Acuan visual pilihan pemilik mulai 23 Desember 2026
+
+Untuk setiap Crypto News baru gunakan gaya Reel [Anthropic × Zcash 3D](https://kelvinc997z-tech.github.io/drack-news-media/drack-anthropic-zcash-3d-2026-12-23.mp4). Referensi ini menetapkan gaya. Gunakan data, judul, model dan gerak sesuai berita masing-masing.
+
+- Komposisi vertikal 1080 × 1920, 30 fps, 60 detik. Latar gradasi hijau gelap bertitik, teks putih tebal, aksen hijau limau dan emas. Logo asli entitas terkait di kiri atas sesuai izin editorial, DRACK NEWS di kanan. Pertahankan proporsi logo.
+- Judul singkat dan angka utama terbaca dalam dua detik. Objek isometrik di tengah langsung bergerak sesuai narasi Liam. Gunakan bidang terang dan gelap, kedalaman berlapis, rotasi kamera halus dan gerakan yang melambat saat berhenti.
+- Setiap perubahan gagasan punya aksi visual. Contoh dalam referensi meliputi dua menara harga, panel pelindung yang merakit diri, 12 modul yang menyala berurutan dan pemisah antara riset dan jaringan aktif. Cocokkan jumlah dan skala dengan data. Jangan mengulang satu properti sepanjang video.
+- Gunakan label pendek di bawah objek, indikator progres tipis, musik DRACK dan lima detik penutup dengan logo DRACK bulat, cincin bergerak, @drack.news dan CTA follow. Cek playback pada ukuran ponsel, transisi, sinkronisasi, area aman dan frame akhir. Pertahankan standar QA dan fakta di atas.
