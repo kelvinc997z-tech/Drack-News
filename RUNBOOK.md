@@ -181,5 +181,6 @@ Untuk setiap Crypto News baru gunakan gaya Reel [Anthropic × Zcash 3D](https://
 
 ### Pembuka setiap Crypto News baru
 - Tampilkan logo horizontal resmi DRACK News sejak frame pertama, gunakan aset dark atau light sesuai latar. Pertahankan ikon foto profil bulat di penutup.
-- Tampilkan fakta utama dalam dua detik pertama bersama cuplikan ringkas isi berita dalam bahasa Inggris. Cantumkan nama sumber dan tanggal laporan. Gunakan parafrasa redaksi tanpa tanda kutip, jangan membuat tangkapan layar artikel palsu. Jaga konteks angka, waktu, dan hubungan sebab akibat.
-- Selaraskan dengan narasi, objek bergerak, dan varian hook. Pastikan sumber dan ringkasan terbaca di layar ponsel sebelum transisi. Jangan mengubah antrean yang sudah lolos QA.
+- Prioritaskan cuplikan video asli dari situs sumber berita pada detik pembuka. Periksa isi rekaman, kecocokan dengan peristiwa, tanggal, konteks dan hak penggunaan di Instagram. Catat URL, timecode, kredit dan dasar izin di facts.md. Jangan memakai video rekomendasi yang membahas peristiwa lain.
+- Tampilkan kredit sumber dan tanggal, pertahankan fakta utama dalam dua detik, suara Liam dan transisi ke animasi 3D DRACK. Periksa keterbacaan dan sinkronisasi di ponsel.
+- Jika rekaman yang sesuai atau hak penggunaan belum terverifikasi, laporkan keterbatasannya. Jangan menyajikan ringkasan teks, rekaman layar artikel atau animasi sebagai cuplikan asli. Pertahankan pembuka animasi DRACK sebagai alternatif yang jelas. Jangan mengubah antrean yang sudah lolos QA.
