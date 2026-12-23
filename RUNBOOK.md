@@ -178,3 +178,8 @@ Untuk setiap Crypto News baru gunakan gaya Reel [Anthropic × Zcash 3D](https://
 - Judul singkat dan angka utama terbaca dalam dua detik. Objek isometrik di tengah langsung bergerak sesuai narasi Liam. Gunakan bidang terang dan gelap, kedalaman berlapis, rotasi kamera halus dan gerakan yang melambat saat berhenti.
 - Setiap perubahan gagasan punya aksi visual. Contoh dalam referensi meliputi dua menara harga, panel pelindung yang merakit diri, 12 modul yang menyala berurutan dan pemisah antara riset dan jaringan aktif. Cocokkan jumlah dan skala dengan data. Jangan mengulang satu properti sepanjang video.
 - Gunakan label pendek di bawah objek, indikator progres tipis, musik DRACK dan lima detik penutup dengan logo DRACK bulat, cincin bergerak, @drack.news dan CTA follow. Cek playback pada ukuran ponsel, transisi, sinkronisasi, area aman dan frame akhir. Pertahankan standar QA dan fakta di atas.
+
+### Pembuka setiap Crypto News baru
+- Tampilkan logo horizontal resmi DRACK News sejak frame pertama, gunakan aset dark atau light sesuai latar. Pertahankan ikon foto profil bulat di penutup.
+- Tampilkan fakta utama dalam dua detik pertama bersama cuplikan ringkas isi berita dalam bahasa Inggris. Cantumkan nama sumber dan tanggal laporan. Gunakan parafrasa redaksi tanpa tanda kutip, jangan membuat tangkapan layar artikel palsu. Jaga konteks angka, waktu, dan hubungan sebab akibat.
+- Selaraskan dengan narasi, objek bergerak, dan varian hook. Pastikan sumber dan ringkasan terbaca di layar ponsel sebelum transisi. Jangan mengubah antrean yang sudah lolos QA.
