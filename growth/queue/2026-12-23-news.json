@@ -38,5 +38,7 @@
     "safe_area": true,
     "contact_sheets": true,
     "clip_rights": true
-  }
+  },
+  "experiment_id": "drack-hook-14d",
+  "experiment_variant": "A"
 }
