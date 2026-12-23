@@ -1,6 +1,6 @@
 {
  "L01": {
-  "key": "757386553522fbdc",
+  "key": "d1dad0c7d0ba0306",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
   "model": "eleven_v4",
   "settings": {
@@ -9,10 +9,10 @@
    "style": 0.1,
    "use_speaker_boost": true
   },
-  "say": "Bullish and Equiniti want one share to move between two formats."
+  "say": "Zcash briefly jumped twenty-five percent."
  },
  "L02": {
-  "key": "59b98a234caa27e4",
+  "key": "f78d49f507f02dad",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
   "model": "eleven_v4",
   "settings": {
@@ -21,10 +21,10 @@
    "style": 0.1,
    "use_speaker_boost": true
   },
-  "say": "On December eighteenth, the companies announced no-action relief from U.S. securities regulators for issuers in Equiniti’s share reformatting program. The relief applies to the specific program."
+  "say": "The Block reported that Z E C rose from around six hundred dollars to as high as seven hundred and fifty after Anthropic published research notes."
  },
  "L03": {
-  "key": "8f8fe10047398cf2",
+  "key": "7f57fd8c9f5881fa",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
   "model": "eleven_v4",
   "settings": {
@@ -33,10 +33,10 @@
    "style": 0.1,
    "use_speaker_boost": true
   },
-  "say": "Here is the idea. A share held in a traditional brokerage account could be converted into a digital share for a wallet. The service is designed to let holders switch back, too."
+  "say": "The notes asked what could happen to the privacy features people use in Zcash if the network moved to post-quantum protection."
  },
  "L04": {
-  "key": "815fe39be377c4d8",
+  "key": "41e1b7b801fc77f4",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
   "model": "eleven_v4",
   "settings": {
@@ -45,10 +45,10 @@
    "style": 0.1,
    "use_speaker_boost": true
   },
-  "say": "The format changes. Ownership rights and economic interests stay the same, according to the companies. The conversion does not create another share or dilute the existing holders."
+  "say": "The report describes twelve experimental ledger prototypes. These were used to explore what privacy features might carry over, and how the design might affect the network."
  },
  "L05": {
-  "key": "dc2169999a360765",
+  "key": "17625dd92406b0a9",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
   "model": "eleven_v4",
   "settings": {
@@ -57,10 +57,10 @@
    "style": 0.1,
    "use_speaker_boost": true
   },
-  "say": "Bullish already made its own shares available in digital form through Equiniti. The broader conversion service is expected to become operational in early twenty twenty-seven."
+  "say": "The prototypes are research, not a live Zcash upgrade. The price move was a snapshot, and the next thing to watch is whether Zcash developers publish a formal proposal."
  },
  "L06": {
-  "key": "17b9bbf7dd7fd480",
+  "key": "024756405900bc70",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
   "model": "eleven_v4",
   "settings": {
@@ -69,6 +69,6 @@
    "style": 0.1,
    "use_speaker_boost": true
   },
-  "say": "Follow DRACK News for one crypto story a day."
+  "say": "Follow Drack News for one crypto story a day."
  }
 }
