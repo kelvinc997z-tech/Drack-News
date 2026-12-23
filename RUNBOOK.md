@@ -179,8 +179,10 @@ Untuk setiap Crypto News baru gunakan gaya Reel [Anthropic × Zcash 3D](https://
 - Setiap perubahan gagasan punya aksi visual. Contoh dalam referensi meliputi dua menara harga, panel pelindung yang merakit diri, 12 modul yang menyala berurutan dan pemisah antara riset dan jaringan aktif. Cocokkan jumlah dan skala dengan data. Jangan mengulang satu properti sepanjang video.
 - Gunakan label pendek di bawah objek, indikator progres tipis, musik DRACK dan lima detik penutup dengan logo DRACK bulat, cincin bergerak, @drack.news dan CTA follow. Cek playback pada ukuran ponsel, transisi, sinkronisasi, area aman dan frame akhir. Pertahankan standar QA dan fakta di atas.
 
-### Pembuka setiap Crypto News baru
-- Tampilkan logo horizontal resmi DRACK News sejak frame pertama, gunakan aset dark atau light sesuai latar. Pertahankan ikon foto profil bulat di penutup.
-- Prioritaskan cuplikan video asli dari situs sumber berita pada detik pembuka. Periksa isi rekaman, kecocokan dengan peristiwa, tanggal, konteks dan hak penggunaan di Instagram. Catat URL, timecode, kredit dan dasar izin di facts.md. Jangan memakai video rekomendasi yang membahas peristiwa lain.
-- Tampilkan kredit sumber dan tanggal, pertahankan fakta utama dalam dua detik, suara Liam dan transisi ke animasi 3D DRACK. Periksa keterbacaan dan sinkronisasi di ponsel.
-- Jika rekaman yang sesuai atau hak penggunaan belum terverifikasi, laporkan keterbatasannya. Jangan menyajikan ringkasan teks, rekaman layar artikel atau animasi sebagai cuplikan asli. Pertahankan pembuka animasi DRACK sebagai alternatif yang jelas. Jangan mengubah antrean yang sudah lolos QA.
+### Standar DRACK-Dario-SFX untuk semua Crypto News baru
+Acuan pilihan pemilik adalah DRACK-Dario-SFX.mp4, 1080 × 1920, 30 fps, tepat 60 detik. Standar ini menggantikan arahan pembuka dan efek suara sebelumnya.
+
+- Detik 0–4 (contoh 3,8 detik) tampilkan orang relevan berbicara dengan suara asli sinkron, potongan utuh sesuai konteks dan subtitle Inggris akurat. Tanpa dubbing, kloning suara atau Liam yang menimpa ucapan. Tampilkan logo horizontal resmi DRACK News, identitas, sumber dan tanggal. Bedakan judul redaksi dari kutipan. Tandai arsip ARCHIVE dan sebutkan konteks asli. Jangan menyiratkan komentar tentang peristiwa lain.
+- Cari sumber resmi atau media berizin. Catat URL, timecode, pembicara, transkrip dan dasar hak video serta audio di facts.md. Bila tak ada cuplikan relevan berizin, laporkan dan gunakan pembuka animasi DRACK dengan Liam.
+- Setelah kutipan selesai, masuk ke Liam dengan whoosh pendek. Gunakan klik halus saat angka atau objek 3D muncul, bass lembut pada pergantian adegan dan nada penutup singkat. Sinkronkan dengan gerakan. Jaga musik dan efek orisinal atau berlisensi di bawah dialog.
+- Gunakan tipografi bergerak, latar terang dan gelap bergantian, properti 3D sesuai berita, logo asli dan CTA lama dengan ikon bulat di detik 55–60. Dengarkan MP4 final, cek suara asli, gerak bibir, transisi tanpa tumpang tindih, loudness dan keterbacaan. Catat perubahan untuk evaluasi. Jangan render ulang antrean yang sudah lolos QA.
