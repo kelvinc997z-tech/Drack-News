@@ -1,0 +1,74 @@
+{
+ "L01": {
+  "key": "f92147d5b746118c",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Circle and Variational announce a partnership."
+ },
+ "L02": {
+  "key": "74928adb0a472cc9",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "The companies say Variational’s Omni trading platform will move to Arc, the blockchain developed by Circle. The total partnership commitment is three hundred million dollars."
+ },
+ "L03": {
+  "key": "ffea39b84b108e1d",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "That includes a one hundred million dollar investment in Variational. Circle also expects more than two hundred million dollars in U S D C deposits and liquidity to move to Arc."
+ },
+ "L04": {
+  "key": "fa2eb89b5be7f887",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Omni already settles trades in U S D C. The move changes where that settlement happens. New accounts are expected to start settling on Arc in the coming weeks."
+ },
+ "L05": {
+  "key": "237675f3cf14186a",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Existing users will move later through a separate process. If you use Omni, watch for the official migration instructions and timing."
+ },
+ "L06": {
+  "key": "024756405900bc70",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Follow Drack News for one crypto story a day."
+ }
+}

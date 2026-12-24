@@ -9,15 +9,16 @@ on:
       mode:
         description: 'Mode produksi'
         type: choice
-        options: [preview, smoke, cached, narration]
+        options: [preview, smoke, cached, narration, publish-approved]
         default: preview
 permissions:
   contents: read
 concurrency:
-  group: drack-render-${{ github.repository }}
+  group: drack-master-${{ github.repository }}
   cancel-in-progress: false
 jobs:
   render:
+    if: inputs.mode != 'publish-approved'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     environment: INSTAGRAM_ACCESS_TOKEN
@@ -114,3 +115,17 @@ jobs:
             ${{ inputs.episode }}/video/episode/vo/cache/
           retention-days: 14
           if-no-files-found: ignore
+
+  publish-approved-circle:
+    if: inputs.mode == 'publish-approved' && inputs.episode == 'circle-variational-arc-2026-12-24'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    environment: INSTAGRAM_ACCESS_TOKEN
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish approved editorial Reel and update journal
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+        run: PYTHONPATH=social python3 circle-variational-arc-2026-12-24/publish_approved.py
