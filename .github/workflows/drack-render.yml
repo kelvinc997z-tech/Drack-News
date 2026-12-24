@@ -9,7 +9,7 @@ on:
       mode:
         description: 'Mode produksi'
         type: choice
-        options: [preview, smoke, cached, narration]
+        options: [preview, smoke, cached, narration, voice]
         default: preview
 permissions:
   contents: read
@@ -18,6 +18,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   render:
+    if: inputs.mode != 'voice'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     environment: INSTAGRAM_ACCESS_TOKEN
@@ -114,3 +115,28 @@ jobs:
             ${{ inputs.episode }}/video/episode/vo/cache/
           retention-days: 14
           if-no-files-found: ignore
+
+  voice:
+    if: inputs.mode == 'voice' && inputs.episode == 'singapore-tether-recovery-2026-12-25'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: INSTAGRAM_ACCESS_TOKEN
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          command -v ffmpeg >/dev/null || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+          python3 -m pip install numpy soundfile
+      - name: Buat narasi Liam dengan batas paket
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: |
+          PYTHONPATH=social python3 social/render_budget.py singapore-tether-recovery-2026-12-25/video
+          python3 singapore-tether-recovery-2026-12-25/video/tools/tts.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: voice
+          path: singapore-tether-recovery-2026-12-25/video/episode/vo/cache/
+          retention-days: 14
