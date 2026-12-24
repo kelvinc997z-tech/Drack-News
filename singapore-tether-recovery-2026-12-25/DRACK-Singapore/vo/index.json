@@ -1,0 +1,86 @@
+{
+ "L01": {
+  "key": "2e18ab09320d4f60",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Singapore police recovered three point eight million dollars in stolen crypto within six hours."
+ },
+ "L02": {
+  "key": "c6892339efd4f4f6",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "On November twenty-fifth, they received a report that someone had accessed a crypto management system without permission. About four million dollars had left the victim's wallets."
+ },
+ "L03": {
+  "key": "373dc61285fcb046",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Cyber Command officers traced the money across several wallets and blockchain networks. It had been converted into U S D T and gathered in a single wallet."
+ },
+ "L04": {
+  "key": "c172391d11110ca1",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "U S D T is issued by Tether, and Tether can freeze tokens linked to crime. Bitcoin has no issuer that can do that."
+ },
+ "L05": {
+  "key": "ec61a90a7bd2c9dd",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Working with Tether, police recovered about ninety-six percent of the reported loss before the funds could move again."
+ },
+ "L06": {
+  "key": "b9b79e0f98bdb6fc",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "If your wallet is compromised, report it quickly. Police say to keep your transaction records and digital evidence."
+ },
+ "L07": {
+  "key": "024756405900bc70",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Follow Drack News for one crypto story a day."
+ }
+}
