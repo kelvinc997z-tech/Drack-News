@@ -1,0 +1,40 @@
+{
+  "story_id": "singapore-tether-recovery-2026-12-25",
+  "format": "Crypto News",
+  "language": "en",
+  "hook_variant": "impact-first",
+  "duration_seconds": 60,
+  "keyword": "Singapore police",
+  "publish_after": "2026-12-25T07:45:00+07:00",
+  "caption": "Singapore police recovered about $3.8 million in stolen crypto within six hours of receiving the report. Officers traced the funds to a single USDT wallet and worked with Tether. Police say about 96% of the reported loss was safeguarded.\n\nFollow @drack.news for one crypto story a day.\n\nSources: Singapore Police Force, The Straits Times and Tether.\n\n#CryptoNews #USDT #Tether #DrackNews",
+  "video": "drack-singapore-tether-recovery-2026-12-25.mp4",
+  "video_sha256": "a94ab1b586b607e7979fe3275fbbc92979fecbde274b5bde3cb6fd6ad253eddc",
+  "cover": "cover-singapore-tether-recovery-2026-12-25.jpg",
+  "cover_sha256": "8af22c5c64d9987eed4683b4b80d914a94aa5972882a086f6ad6396f900efa0c",
+  "verified_at": "2026-12-24T07:08:59+00:00",
+  "source_domains": [
+    "police.gov.sg",
+    "sg.news.yahoo.com",
+    "tether.io",
+    "cointelegraph.com"
+  ],
+  "target_keywords": [
+    "Singapore police",
+    "Tether",
+    "USDT",
+    "stolen crypto",
+    "crypto recovery",
+    "Cyber Command",
+    "crypto theft",
+    "wallet security"
+  ],
+  "distribution_mode": "regular",
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  }
+}
