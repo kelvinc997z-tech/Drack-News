@@ -18,7 +18,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   render:
-    if: inputs.mode != 'voice'
+    if: inputs.mode != 'narration'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     environment: INSTAGRAM_ACCESS_TOKEN
@@ -117,7 +117,7 @@ jobs:
           if-no-files-found: ignore
 
   voice:
-    if: inputs.mode == 'voice' && inputs.episode == 'singapore-tether-recovery-2026-12-25'
+    if: inputs.mode == 'narration' && inputs.episode == 'bitcoin-christmas-2026-12-26'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     environment: INSTAGRAM_ACCESS_TOKEN
@@ -132,11 +132,11 @@ jobs:
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: |
-          PYTHONPATH=social python3 social/render_budget.py singapore-tether-recovery-2026-12-25/video
-          python3 singapore-tether-recovery-2026-12-25/video/tools/tts.py
+          PYTHONPATH=social python3 social/render_budget.py bitcoin-christmas-2026-12-26/video
+          python3 bitcoin-christmas-2026-12-26/video/tools/tts.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: voice
-          path: singapore-tether-recovery-2026-12-25/video/episode/vo/cache/
+          path: bitcoin-christmas-2026-12-26/video/episode/vo/cache/
           retention-days: 14

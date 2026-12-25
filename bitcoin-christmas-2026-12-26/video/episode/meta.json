@@ -1,0 +1,22 @@
+{
+ "title": "Bitcoin topped $50,000 on Christmas Day",
+ "series": "DRACK News Crypto News, English",
+ "language": "en",
+ "fps": 30,
+ "voice": {
+  "provider": "elevenlabs",
+  "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+  "voiceName": "Liam",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "seed": 20261225,
+  "cache": "episode/vo/cache"
+ },
+ "episode_format": "Crypto News",
+ "target_duration_seconds": 60
+}
