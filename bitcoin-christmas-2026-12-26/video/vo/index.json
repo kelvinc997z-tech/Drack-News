@@ -1,0 +1,86 @@
+{
+ "L01": {
+  "key": "02db30a415c77965",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Bitcoin topped fifty thousand dollars."
+ },
+ "L02": {
+  "key": "f86ff94bc6e68f3e",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "On Christmas Day, Bitcoin hit its highest price in about two weeks. But why did two reports show different numbers?"
+ },
+ "L03": {
+  "key": "6a0c1ce53f79bbec",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Cointelegraph recorded fifty thousand two hundred dollars on Bitstamp. CoinDesk reported a move above fifty thousand six hundred."
+ },
+ "L04": {
+  "key": "77df150ae9df5aeb",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Picture two trading screens. Each exchange keeps its own list of buy and sell orders. When a buyer takes the lowest offer, that trade sets the latest price on that exchange."
+ },
+ "L05": {
+  "key": "d319c7b8e904fbe6",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Now watch the next buyer. If the cheapest offer is gone, the next trade can happen at a higher price."
+ },
+ "L06": {
+  "key": "bf90cc5a9f7ef72c",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "And those reports were snapshots. They don't establish a simultaneous price gap. Before comparing two quotes, check the exchange, the currency pair, and the time."
+ },
+ "L07": {
+  "key": "024756405900bc70",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Follow Drack News for one crypto story a day."
+ }
+}

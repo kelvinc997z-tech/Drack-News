@@ -1,0 +1,2 @@
+# Bitcoin Christmas
+The approved narration takes are in vo/ and the mixed audio in public/audio.flac. To reproduce without a new API call, install dependencies with npm ci and run bash build.sh on Linux with Chromium and ImageMagick. Optional audio rebuild uses Python NumPy, SciPy and ffmpeg, then python3 audio.py and sh master.sh mix.wav public/audio.flac. The custom branch narration job is only for the initial take.
