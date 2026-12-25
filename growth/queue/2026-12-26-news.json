@@ -1,0 +1,40 @@
+{
+  "story_id": "bitcoin-christmas-2026-12-26",
+  "format": "Crypto News",
+  "language": "en",
+  "hook_variant": "headline-first",
+  "duration_seconds": 60,
+  "keyword": "Bitcoin topped $50,000",
+  "publish_after": "2026-12-26T07:45:00+07:00",
+  "caption": "Bitcoin topped $50,000 on Christmas Day, reaching a two-week high. Cointelegraph reported $50,200 on Bitstamp. CoinDesk reported a move above $50,600.\n\nThose snapshots don't establish a $400 gap at the same moment. Each exchange has its own order book. Check the exchange, trading pair and timestamp before comparing prices.\n\nFollow @drack.news for one crypto story a day.\n\n#Bitcoin #BTC #CryptoNews #DrackNews",
+  "verified_at": "2026-12-25T21:55:08.650716+00:00",
+  "source_domains": [
+    "coindesk.com",
+    "cointelegraph.com"
+  ],
+  "target_keywords": [
+    "Bitcoin price",
+    "BTC USD",
+    "Bitcoin Christmas rally",
+    "Bitcoin two-week high",
+    "Bitcoin topped $50,000",
+    "Bitstamp",
+    "Bitcoin order book",
+    "last traded price",
+    "crypto exchange prices",
+    "Bitcoin liquidity"
+  ],
+  "distribution_mode": "regular",
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  },
+  "video": "drack-bitcoin-christmas-2026-12-26.mp4",
+  "video_sha256": "fa97fcbb80487f6c47ca6271d5d9620a517b588958f2a6acc661aeee8bd955f7",
+  "cover": "cover-bitcoin-christmas-2026-12-26.jpg",
+  "cover_sha256": "23afcc43faf1c6495d6120724ac2f8936f6313443add9faaa1a2f74692f1dba5"
+}
