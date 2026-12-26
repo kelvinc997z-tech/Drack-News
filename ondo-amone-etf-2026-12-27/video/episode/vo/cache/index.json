@@ -1,6 +1,6 @@
 {
  "L01": {
-  "key": "d1dad0c7d0ba0306",
+  "key": "b6dddc3449563fce",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
   "model": "eleven_v4",
   "settings": {
@@ -9,10 +9,10 @@
    "style": 0.1,
    "use_speaker_boost": true
   },
-  "say": "Zcash briefly jumped twenty-five percent."
+  "say": "Japanese funds could get a new route on-chain."
  },
  "L02": {
-  "key": "f78d49f507f02dad",
+  "key": "1db4e6c2a493571f",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
   "model": "eleven_v4",
   "settings": {
@@ -21,10 +21,10 @@
    "style": 0.1,
    "use_speaker_boost": true
   },
-  "say": "The Block reported that Z E C rose from around six hundred dollars to as high as seven hundred and fifty after Anthropic published research notes."
+  "say": "Ondo Finance and Asset Management One signed a memorandum to explore tokenizing Japanese exchange traded funds. That means representing fund exposure in a digital token."
  },
  "L03": {
-  "key": "7f57fd8c9f5881fa",
+  "key": "9102c4c72a592dc8",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
   "model": "eleven_v4",
   "settings": {
@@ -33,10 +33,10 @@
    "style": 0.1,
    "use_speaker_boost": true
   },
-  "say": "The notes asked what could happen to the privacy features people use in Zcash if the network moved to post-quantum protection."
+  "say": "The announcement describes plans to explore the idea together. There is no launch date or product for investors to buy under this agreement today."
  },
  "L04": {
-  "key": "41e1b7b801fc77f4",
+  "key": "3e7956716a36e6d1",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
   "model": "eleven_v4",
   "settings": {
@@ -45,10 +45,10 @@
    "style": 0.1,
    "use_speaker_boost": true
   },
-  "say": "The report describes twelve experimental ledger prototypes. These were used to explore what privacy features might carry over, and how the design might affect the network."
+  "say": "If a product goes ahead, the details matter. Investors would need to check which funds are included, who can access them, and how a token can be redeemed."
  },
  "L05": {
-  "key": "17625dd92406b0a9",
+  "key": "c2c17a0fc8fbabae",
   "voice": "TX3LPaxmHKxFdv7VOQHJ",
   "model": "eleven_v4",
   "settings": {
@@ -57,7 +57,7 @@
    "style": 0.1,
    "use_speaker_boost": true
   },
-  "say": "The prototypes are research, not a live Zcash upgrade. The price move was a snapshot, and the next thing to watch is whether Zcash developers publish a formal proposal."
+  "say": "For now, watch for a formal product announcement with terms and a launch date."
  },
  "L06": {
   "key": "024756405900bc70",
