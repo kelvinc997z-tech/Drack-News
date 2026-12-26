@@ -1,0 +1,56 @@
+{
+  "title": "Ondo and Asset Management One explore Japanese ETF tokenization",
+  "series": "DRACK News Crypto News, English",
+  "language": "en",
+  "composition": "DrackExplainer",
+  "fps": 30,
+  "output": {
+    "video": "out/reel.mp4",
+    "srt": "out/ondo-amone-en.srt",
+    "audio": "audio/episode_mix.flac",
+    "cover": "out/cover.png"
+  },
+  "cta": "Follow DRACK News for one crypto story a day.",
+  "disclaimer": "Not financial advice.",
+  "timing": {
+    "lead": 0.1,
+    "tail": 0.2,
+    "endHold": 1.83333333
+  },
+  "keywordProperNames": [
+    "Ondo",
+    "Asset Management One",
+    "Japan",
+    "DRACK"
+  ],
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+    "voiceName": "Liam",
+    "model": "eleven_v4",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "style": 0.1,
+      "use_speaker_boost": true
+    },
+    "seed": 20261221,
+    "cache": "episode/vo/cache"
+  },
+  "asr": {
+    "model": "small",
+    "prompt": "Ondo Finance, Asset Management One, Japan, exchange-traded funds, DRACK News."
+  },
+  "cover": {
+    "kicker": "DRACK NEWS \u00b7 CRYPTO NEWS",
+    "headline": [
+      "Japanese ETFs",
+      "*On-chain?*"
+    ],
+    "headlineSize": 90,
+    "pill": "ONDO AND AM ONE",
+    "model": "share-conversion"
+  },
+  "episode_format": "Crypto News",
+  "target_duration_seconds": 60
+}

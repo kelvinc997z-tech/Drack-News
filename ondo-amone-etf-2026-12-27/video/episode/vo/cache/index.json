@@ -1,0 +1,74 @@
+{
+ "L01": {
+  "key": "d1dad0c7d0ba0306",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Zcash briefly jumped twenty-five percent."
+ },
+ "L02": {
+  "key": "f78d49f507f02dad",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "The Block reported that Z E C rose from around six hundred dollars to as high as seven hundred and fifty after Anthropic published research notes."
+ },
+ "L03": {
+  "key": "7f57fd8c9f5881fa",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "The notes asked what could happen to the privacy features people use in Zcash if the network moved to post-quantum protection."
+ },
+ "L04": {
+  "key": "41e1b7b801fc77f4",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "The report describes twelve experimental ledger prototypes. These were used to explore what privacy features might carry over, and how the design might affect the network."
+ },
+ "L05": {
+  "key": "17625dd92406b0a9",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "The prototypes are research, not a live Zcash upgrade. The price move was a snapshot, and the next thing to watch is whether Zcash developers publish a formal proposal."
+ },
+ "L06": {
+  "key": "024756405900bc70",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Follow Drack News for one crypto story a day."
+ }
+}
