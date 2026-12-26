@@ -1,0 +1,35 @@
+{
+  "story_id": "ondo-amone-etf-2026-12-27",
+  "format": "Crypto News",
+  "language": "en",
+  "hook_variant": "impact-first",
+  "duration_seconds": 60,
+  "keyword": "Japanese ETF tokenization",
+  "publish_after": "2026-12-27T07:45:00+07:00",
+  "caption": "Japanese ETF tokenization: Ondo Finance and Asset Management One signed a memorandum to explore tokenizing Japanese exchange-traded funds. The announcement sets out an area of cooperation. It does not give a product launch date.\n\nFollow @drack.news for one crypto story a day.\n\nSources: Ondo Finance and The Block.\n\n#Ondo #Tokenization #ETF #DrackNews",
+  "video": "drack-ondo-amone-etf-2026-12-27.mp4",
+  "video_sha256": "adcce2566c9a3770b17e7dfec83ff2e0e4ed9967278c0143b113f59db51bc4e0",
+  "cover": "cover-ondo-amone-etf-2026-12-27.jpg",
+  "cover_sha256": "f1725080dea48614b945eb07865cc900f0232b5b180e6c741619433629e33b10",
+  "verified_at": "2026-12-26T08:36:00+00:00",
+  "source_domains": [
+    "ondo.finance",
+    "theblock.co"
+  ],
+  "target_keywords": [
+    "Japanese ETF tokenization",
+    "Asset Management One",
+    "Japanese ETFs"
+  ],
+  "experiment_id": "drack-hook-14d",
+  "experiment_variant": "A",
+  "distribution_mode": "regular",
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  }
+}
