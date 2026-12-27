@@ -1,0 +1,74 @@
+{
+ "L01": {
+  "key": "ca8a92e44cb36f17",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "SBI VC Trade plans to open external transfers for its yen stablecoin, J P Y S C, on January sixth."
+ },
+ "L02": {
+  "key": "0facd3179ab091b2",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "The stablecoin is already available inside SBI VC Trade. The planned change lets customers move it between their exchange account and external wallets after scheduled maintenance."
+ },
+ "L03": {
+  "key": "70ad7d92bfbaf47c",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Ethereum mainnet is the only network listed for the initial rollout. The notice excludes layer two networks and sidechains, even if a wallet supports them."
+ },
+ "L04": {
+  "key": "323f5c20a0ac5408",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "For users, this means checking the network and destination address before sending anything. The exchange warns that transfers on unsupported networks generally cannot be returned."
+ },
+ "L05": {
+  "key": "e9814ddc5639b413",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Watch for confirmation that deposits and withdrawals are both available after maintenance."
+ },
+ "L06": {
+  "key": "024756405900bc70",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Follow Drack News for one crypto story a day."
+ }
+}
