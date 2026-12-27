@@ -1,0 +1,35 @@
+{
+  "story_id": "jpysc-ethereum-2026-12-28",
+  "format": "Crypto News",
+  "language": "en",
+  "hook_variant": "headline-first",
+  "duration_seconds": 60,
+  "keyword": "JPYSC stablecoin",
+  "publish_after": "2026-12-28T07:45:00+07:00",
+  "caption": "JPYSC stablecoin: SBI VC Trade plans to open Ethereum mainnet deposits and withdrawals on January 6, after scheduled maintenance. Layer 2 networks and sidechains are outside the initial rollout.\n\nSources: SBI Group, TokenPost.\nFollow @drack.news for one crypto story a day.\n \n#JPYSC #Ethereum #Stablecoin #DrackNews",
+  "video": "drack-jpysc-ethereum-2026-12-28.mp4",
+  "video_sha256": "731d12383c5b67a531e4957ae75117ef4ddda4b1fde62991a88f8cd9e55ce8b3",
+  "cover": "cover-jpysc-ethereum-2026-12-28.jpg",
+  "cover_sha256": "c238af6deef57405e5fd36669ea85692d97bf1a1eb6b875693e3743d8eeae064",
+  "verified_at": "2026-12-27T08:43:53+00:00",
+  "source_domains": [
+    "www.sbigroup.co.jp",
+    "www.tokenpost.com"
+  ],
+  "target_keywords": [
+    "JPYSC stablecoin",
+    "SBI VC Trade",
+    "Ethereum mainnet"
+  ],
+  "experiment_id": "drack-hook-14d",
+  "experiment_variant": "B",
+  "distribution_mode": "regular",
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  }
+}
