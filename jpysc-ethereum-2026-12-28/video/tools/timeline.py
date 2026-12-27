@@ -30,7 +30,7 @@ for l in L:
 def case(w): return w if re.sub(r'[^\w]', '', w) in PROPER or (w.isupper() and len(w) > 1) else w.lower()
 # Distribute reading time across the explanatory scenes to keep the target
 # duration without changing the narration speed or the closing card.
-spoken_frames = sum(round((LEAD + D[line['id']] + TAIL) * FPS) for line in L)
+spoken_frames = sum(math.ceil((LEAD + D[line['id']] + TAIL) * FPS - 1e-7) for line in L)
 reading_frames = META['target_duration_seconds'] * FPS - spoken_frames - round(END_HOLD * FPS)
 if not 0 <= reading_frames <= 20 * FPS:
     raise SystemExit('Narration duration is outside the supported timing range')
@@ -40,7 +40,10 @@ for index, line in enumerate(L[1:5]):
 scenes, t = [], 0.0
 for i, l in enumerate(L):
     d = D[l['id']]; A = t; v0 = A + LEAD
-    B = snap(v0 + d + TAIL + l.get('visualHold', 0)) + (END_HOLD if i == len(L) - 1 else 0)
+    scene_frames = math.ceil((LEAD + d + TAIL) * FPS - 1e-7) + round(l.get('visualHold', 0) * FPS)
+    if i == len(L) - 1:
+        scene_frames += round(END_HOLD * FPS)
+    B = (round(A * FPS) + scene_frames) / FPS
     st, aw = toks_script(l['text']), merge_asr(W[l['id']])
     sm = difflib.SequenceMatcher(None, [nz(x) for x in st], [nz(x['w']) for x in aw])
     words = [None] * len(st)
