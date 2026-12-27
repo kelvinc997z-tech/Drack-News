@@ -1,0 +1,13 @@
+node_modules/
+.remotion/
+.cache/
+*.log
+__pycache__/
+# generated: voice wavs are rebuilt offline from episode/vo/cache by tools/tts.py --offline; the mix by tools/mix.py
+episode/build/wav/
+public/audio/
+# renders: only the three proof files are kept
+out/*
+!out/model_gallery.mp4
+!out/drack_btc_quantum_en_90s.mp4
+!out/cover.png
