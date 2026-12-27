@@ -61,7 +61,7 @@ def norm_en(s):
     s = re.sub(r"(\w)'(\w)", r'\1\2', s)
     s = re.sub(r'\b([a-z])\.(?=[a-z]\.)', r'\1', s).replace('.', ' ')
     s = re.sub(r'[^a-z\s]', ' ', s)
-    for a, b in {'n s a': 'nsa', 'e t f': 'etf', 'etfs': 'etf', 'f o m c': 'fomc', 'u s': 'us', 'sisa': 'cisa', 'signaling': 'signalling',
+    for a, b in {'j p y s c': 'jpysc', 'n s a': 'nsa', 'e t f': 'etf', 'etfs': 'etf', 'f o m c': 'fomc', 'u s': 'us', 'sisa': 'cisa', 'signaling': 'signalling',
                  'track': 'drack', 'drac': 'drack', 'drak': 'drack', 'dracknews': 'drack news', 'nist': 'nist'}.items(): s = re.sub(rf'\b{a}\b', b, s)
     return [ORD.get(w, w) for w in s.split()]
 NUMW_EN = set(ONES) | set(TENS) | {'hundred', 'thousand', 'million', 'billion', 'point'}
