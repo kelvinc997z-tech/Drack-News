@@ -8,22 +8,20 @@ on:
       mode:
         type: string
         required: true
+concurrency:
+  group: drack-master
+  cancel-in-progress: false
 jobs:
-  render:
-    if: inputs.episode == 'bitcoin-recap-2026' && inputs.mode == 'narration'
+  publish-extra:
+    if: inputs.episode == 'bitcoin-recap-2026' && inputs.mode == 'publish-extra'
     runs-on: ubuntu-latest
     environment: INSTAGRAM_ACCESS_TOKEN
     permissions:
-      contents: read
-    timeout-minutes: 10
+      contents: write
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
-      - name: Render Liam narration and alignment
+      - name: Publish authorized additional Bitcoin Recap Reel
         env:
-          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-        run: python3 btc-recap-voice/voice.py
-      - uses: actions/upload-artifact@v4
-        with:
-          name: bitcoin-recap-voice
-          path: voice-recap/
-          if-no-files-found: error
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+        run: python3 -u social/publish_btc_recap_once.py

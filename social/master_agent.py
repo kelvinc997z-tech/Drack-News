@@ -34,6 +34,9 @@ MORNING_PREPARE = dt.time(7, 35)
 MORNING_CLOSE = dt.time(12)
 EXTRA_SLOTS = ('extra', 'extra-followup')
 EXTRA_STORIES = {
+    (dt.date(2026, 12, 28), 'extra'): (
+        'bitcoin-recap-2026-12-29', 'Crypto News', dt.time(15, 25), ('news',), (59.99, 60.01)),
+
     (FAQ_FIRST_DAY, 'extra'): ('claude-cryptography-explainer-2026-12-11', 'Crypto FAQ', dt.time(19), ('news', 'faq'), (30, 45)),
     (dt.date(2026, 12, 13), 'extra'): ('kiyosaki-bitcoin-update-2026-12-13', 'Crypto News', dt.time(12), ('news',), (30, 45)),
     (dt.date(2026, 12, 14), 'extra'): ('ethereum-staking-exit-2026-12-14', 'Crypto News', dt.time(19), ('faq',), (59.99, 60.01)),
@@ -245,7 +248,8 @@ def hosted_asset(name, expected, mime):
 
 def release(journal, draft, today, start, now, slot, *, transition_day=False):
     early = slot == 'news' and preparing_morning(now)
-    if today >= NEWS_ONLY_FROM and (slot != 'news' or (not early and active_publication_slot(now) != 'news')):
+    authorized_today = today == dt.date(2026, 12, 28) and slot == 'extra' and draft.get('story_id') == 'bitcoin-recap-2026-12-29'
+    if not authorized_today and today >= NEWS_ONLY_FROM and (slot != 'news' or (not early and active_publication_slot(now) != 'news')):
         return {}, 'Publikasi hari ini hanya untuk Crypto News pukul 07.45 hingga sebelum 12.00 WIB.'
     key = f'{today}:{slot}'
     extra = slot in EXTRA_SLOTS
@@ -281,7 +285,7 @@ def release(journal, draft, today, start, now, slot, *, transition_day=False):
             raise RuntimeError('Crypto News malam ini menunggu FAQ hari ini terbit.')
     if authorization:
         prerequisites = authorization[3]
-        if local_now.time() >= SLOTS['faq'][1] and 'faq' not in prerequisites:
+        if not authorized_today and local_now.time() >= SLOTS['faq'][1] and 'faq' not in prerequisites:
             prerequisites += ('faq',)
         if any(posts.get(f'{today}:{kind}', {}).get('status') != 'published' for kind in prerequisites):
             raise RuntimeError('Publikasi tambahan menunggu slot rutin yang dipersyaratkan.')
@@ -307,7 +311,7 @@ def release(journal, draft, today, start, now, slot, *, transition_day=False):
     if early:
         print(f'Container siap. Perintah tayang dijadwalkan pukul {opening:%H.%M} WIB.', flush=True)
         wait_until(release_at - dt.timedelta(seconds=20))
-    if today >= NEWS_ONLY_FROM:
+    if today >= NEWS_ONLY_FROM and not authorized_today:
         current = utc_now().astimezone(WIB)
         if current.date() != today or current.time() >= MORNING_CLOSE:
             return {}, 'Jendela publikasi pagi sudah berakhir.'
@@ -326,7 +330,7 @@ def release(journal, draft, today, start, now, slot, *, transition_day=False):
         return entry, 'Instagram menerima unggahan lain sebelum publikasi V2.'
     if early:
         wait_until(release_at)
-    if today >= NEWS_ONLY_FROM:
+    if today >= NEWS_ONLY_FROM and not authorized_today:
         current = utc_now().astimezone(WIB)
         if current.date() != today or not opening <= current.time() < MORNING_CLOSE:
             entry['status'] = 'blocked'
