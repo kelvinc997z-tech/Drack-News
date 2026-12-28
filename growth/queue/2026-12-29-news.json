@@ -1,0 +1,35 @@
+{
+  "story_id": "bitcoin-recap-2026-12-29",
+  "format": "Crypto News",
+  "language": "en",
+  "hook_variant": "impact-first",
+  "duration_seconds": 60,
+  "keyword": "Bitcoin Recap 2026",
+  "publish_after": "2026-12-29T07:45:00+07:00",
+  "caption": "Bitcoin Recap 2026: BTC opened January 1 at $87,498 and closed December 27 at $49,249, down 43.7% across the period.\n\nOn Coinbase Exchange, BTC reached an intraday high of $97,964 on January 14 and an intraday low of $40,788 on December 5. The chart tracks daily closes in UTC. The 2026 annual close is still ahead.\n\nWhat will you watch first in January: price, spot ETF flows, or market liquidity?\n\nFollow @drack.news for one crypto story a day.\n\n#Bitcoin #BTC #BitcoinRecap #CryptoNews #DrackNews",
+  "video": "drack-bitcoin-recap-2026-12-29.mp4",
+  "video_sha256": "71b0b7cee9bd7717ec9b4491a891c841899f142b4421151561d518917ab11841",
+  "cover": "cover-bitcoin-recap-2026-12-29.jpg",
+  "cover_sha256": "09d80943368f1c194645d36186e96ccb8f47f59b6fdd84800a05a6c7f5a4e678",
+  "verified_at": "2026-12-28T08:14:00Z",
+  "source_domains": [
+    "coinbase.com",
+    "kraken.com"
+  ],
+  "target_keywords": [
+    "Bitcoin Recap 2026",
+    "Bitcoin price",
+    "BTC USD"
+  ],
+  "experiment_id": "drack-hook-14d",
+  "experiment_variant": "A",
+  "distribution_mode": "regular",
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  }
+}
