@@ -1,0 +1,58 @@
+{
+  "title": "Vietnam crypto traders face a six-month transition",
+  "series": "DRACK News Crypto News, English",
+  "language": "en",
+  "composition": "DrackExplainer",
+  "fps": 30,
+  "output": {
+    "video": "out/reel.mp4",
+    "srt": "out/vietnam-crypto.srt",
+    "audio": "audio/episode_mix.flac",
+    "cover": "out/cover.png"
+  },
+  "cta": "Follow DRACK News for one crypto story a day.",
+  "disclaimer": "Not financial advice.",
+  "timing": {
+    "lead": 0.1,
+    "tail": 0.2,
+    "endHold": 1.83333333
+  },
+  "keywordProperNames": [
+    "Vietnam",
+    "Sacom",
+    "DRACK"
+  ],
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+    "voiceName": "Liam",
+    "model": "eleven_v4",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "style": 0.1,
+      "use_speaker_boost": true
+    },
+    "seed": 20261221,
+    "cache": "episode/vo/cache"
+  },
+  "asr": {
+    "model": "small",
+    "prompt": "Vietnam crypto traders, Sacom Crypto Asset Exchange, DRACK News."
+  },
+  "cover": {
+    "kicker": "DRACK NEWS · CRYPTO NEWS",
+    "headline": [
+      "Vietnam Crypto",
+      "*Six Months*"
+    ],
+    "headlineSize": 90,
+    "pill": "FIRST LICENSE • DEC 24",
+    "model": "share-conversion"
+  },
+  "episode_format": "Crypto News",
+  "target_duration_seconds": 60,
+  "experiment_id": "drack-hook-14d",
+  "experiment_variant": "A",
+  "hook_variant": "impact-first"
+}
