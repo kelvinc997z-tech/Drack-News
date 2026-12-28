@@ -18,7 +18,6 @@ export const Film: React.FC = () => {
     })}
     <Keyword T={T} dark={S.dark} cutAt={S.at} />
     {S.mark !== false && <svg width={1080} height={1920} style={{ position: 'absolute', inset: 0 }}><DrackMark x={MARK.x} y={MARK.y} s={MARK.s} /></svg>}
-    {T > TOTAL - .6 && <AbsoluteFill style={{ background: END_FADE, opacity: eo(seg(T, TOTAL - .6, TOTAL)) }} />}
   </AbsoluteFill>;
 };
 

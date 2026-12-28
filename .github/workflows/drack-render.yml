@@ -82,10 +82,8 @@ jobs:
           if [ "$MODE" = narration ] || [ ! -f episode/build/words.json ]; then
             python3 tools/asr.py
           fi
-          if [ "$MODE" = narration ]; then exit 0; fi
           python3 tools/timeline.py
           python3 "$GITHUB_WORKSPACE/social/render_timing.py"
-          if [ "$MODE" = narration ]; then exit 0; fi
           python3 tools/timeline.py
           python3 tools/mix.py
           mkdir -p public/audio
@@ -114,6 +112,5 @@ jobs:
             ${{ inputs.episode }}/video/out/*.srt
             ${{ inputs.episode }}/video/CAPTION.md
             ${{ inputs.episode }}/video/episode/vo/cache/
-            ${{ inputs.episode }}/video/episode/build/words.json
           retention-days: 14
           if-no-files-found: ignore

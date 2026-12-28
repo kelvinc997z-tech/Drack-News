@@ -1,27 +1,26 @@
 import React from 'react';
 import { Img, staticFile } from 'remotion';
 import { Stage, Shadow, push } from '../src/three';
-import { ShareConversion, PartnerMarks } from './share-conversion';
+import { Calendar } from './calendar';
 import { Svg, Pill, F, Txt, INK, PAPER, SUB_DARK, SUB_LIGHT, cut, eio, lerp, seg, type Shot, type ShotProps } from '../src/kit';
 
 type Scene='hook'|'scope'|'routes'|'signatures'|'users';
 const Card=({t,d,dark,scene}:ShotProps&{dark:boolean;scene:Scene})=>{
  const enter=eio(seg(t,0,1.4));
- const progress=scene==='routes'?eio(seg(t,.3,d-.25)):scene==='signatures'?1:enter*.38;
- const title={hook:'JPYSC transfers planned',scope:'From exchange to external wallets',routes:'Ethereum mainnet only',signatures:'Check the destination',users:'Watch for service confirmation'}[scene];
- const detail={hook:'SBI VC Trade targets January 6',scope:'After SBI VC Trade maintenance',routes:'Layer 2 and sidechains excluded',signatures:'Use the supported network',users:'Look for deposits and withdrawals'}[scene];
+ const progress=scene==='hook'?seg(t,0,1.9):scene==='scope'?seg(t,5,10):scene==='routes'?seg(t,1,d-1):scene==='signatures'?seg(t,0,5):seg(t,0,4);
+ const title={hook:'SIX MONTHS',scope:'SCEX • First license',routes:'The clock starts at issue',signatures:'Penalties may apply',users:'Check the license'}[scene];
+ const detail={hook:'Vietnam crypto traders',scope:'Issued Dec 24 • Announced Dec 28',routes:'Six months from December 24',signatures:'Domestic trades outside licensed firms',users:'Who holds it? When was it issued?'}[scene];
  return <>
   <Stage dark={dark} cam={push(t,d,9.7,9.13)} target={[0,.62,0]} dpr={.76}>
-   <group position={[0,.68,0]} scale={.62} rotation={[.22,-.23+.14*enter,0]}>
-    <ShareConversion progress={progress}/>
+   <group position={[0,.68,0]} scale={.62} rotation={[.22,-.33+.24*enter+.14*Math.sin(t*.6),0]}>
+    <Calendar progress={progress} warning={scene==='signatures'}/>
    </group>
    <Shadow y={-.38} w={2.38} d={1.34} opacity={.44}/>
   </Stage>
-  {(scene==='hook'||scene==='scope'||scene==='users')&&<PartnerMarks top={480}/>}
   <Svg>
    {scene==='hook'&&<Pill y={334} label="DRACK CRYPTO NEWS" k={1} size={33}/>}
-   <Txt y={1230} x={514} f={F.sans(title.length>23?49:61,700)} fill={dark?PAPER:INK}>{title}</Txt>
-   <Txt y={1320} x={514} f={F.sans(39,600)} fill={dark?SUB_DARK:SUB_LIGHT}>{detail}</Txt>
+   <Txt y={1280} x={514} f={F.sans(title.length>23?49:61,700)} fill={dark?PAPER:INK}>{title}</Txt>
+   <Txt y={1360} x={514} f={F.sans(39,600)} fill={dark?SUB_DARK:SUB_LIGHT}>{detail}</Txt>
   </Svg>
  </>;
 };

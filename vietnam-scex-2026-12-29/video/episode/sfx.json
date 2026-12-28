@@ -1,1 +1,1 @@
-{"events":[]}
+{"events":[{"at":["L01","six"],"sound":"tick","gain":0.04,"repeat":6,"step":0.31},{"at":["L04","penalties"],"sound":"thump","gain":0.055},{"at":["L06","DRACK"],"sound":"chime","gain":0.04}]}

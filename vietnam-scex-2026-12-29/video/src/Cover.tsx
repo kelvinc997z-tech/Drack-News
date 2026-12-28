@@ -7,13 +7,13 @@ import { Stage, Coin, Padlock, Key, Chip, Block, Scale } from './three';
 import { F, INK, SUB_LIGHT, PILL } from './kit';
 import { SignatureSwitch } from './three/models/SignatureSwitch';
 import { TransferGate } from './three/models/TransferGate';
-import { ShareConversion, PartnerMarks } from '../episode/share-conversion';
+import { Calendar } from '../episode/calendar';
 import META from '../episode/meta.json';
 
 const BG = 'radial-gradient(ellipse 70% 55% at 50% 48%, #EFEFEF 0%, #E6E6E4 55%, #D0D0CD 100%)';
 // one hero object per cover; add a case when a new model should be available as a cover
 const HERO: Record<string, React.ReactNode> = {
-  'share-conversion': <group position={[0,.55,0]} scale={.62}><ShareConversion progress={.5}/></group>,
+  'calendar': <group position={[0,.55,0]} scale={.62}><Calendar progress={1}/></group>,
   'node-patch': <group position={[0,.55,0]} scale={.57}><TransferGate travel={.62} done={1}/></group>,
   'signature-switch': <group position={[0, .55, 0]} scale={.57}><SignatureSwitch open={.75} move={.54} /></group>,
   padlock: <group position={[0, .22, 0]} rotation={[0, .25, 0]}><Padlock size={.46} /></group>,
@@ -39,7 +39,6 @@ export const Cover: React.FC = () => {
     <div style={{ position: 'absolute', top: 400, width: '100%', textAlign: 'center', ...F.sans(c.headlineSize ?? 104, 700), lineHeight: 1.02, letterSpacing: -1, color: INK }}>
       {c.headline.map((l: string, i: number) => <div key={i}>{rich(l)}</div>)}
     </div>
-    <PartnerMarks top={660} />
     <div style={{ position: 'absolute', top: 1450, left: '50%', transform: 'translateX(-50%)', whiteSpace: 'nowrap', padding: '22px 46px', borderRadius: 999,
       color: '#fff', ...F.sans(46, 700), letterSpacing: 1, background: `linear-gradient(${PILL.hi} 0%, ${PILL.body} 45%, ${PILL.low} 100%)`, boxShadow: '0 10px 24px rgba(0,0,0,.18)' }}>{c.pill}</div>
     <Img src={staticFile('brand/drack-news-horizontal-light.svg')} style={{ position: 'absolute', top: 1570, left: 390, width: 300 }} />

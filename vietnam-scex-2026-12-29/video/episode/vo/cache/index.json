@@ -1,14 +1,74 @@
 {
-  "L06": {
-    "key": "024756405900bc70",
-    "voice": "TX3LPaxmHKxFdv7VOQHJ",
-    "model": "eleven_v4",
-    "settings": {
-      "stability": 0.5,
-      "similarity_boost": 0.75,
-      "style": 0.1,
-      "use_speaker_boost": true
-    },
-    "say": "Follow Drack News for one crypto story a day."
-  }
+ "L06": {
+  "key": "024756405900bc70",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Follow Drack News for one crypto story a day."
+ },
+ "L01": {
+  "key": "7ca5a3b2384477fa",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Six months for Vietnam crypto traders. That clock has already started."
+ },
+ "L02": {
+  "key": "6b0e424da0e3540c",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "On December twenty eighth, Sacom Crypto Asset Exchange announced it had received Vietnam’s first crypto exchange license. The finance ministry issued it on December twenty fourth."
+ },
+ "L03": {
+  "key": "5027aa42da287063",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Here’s why those four days matter. Under Vietnam’s pilot rules, the countdown starts when the first provider gets its license, even if you hear about it later."
+ },
+ "L04": {
+  "key": "5a397bbc94c934c2",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "After six months, domestic investors trading outside licensed providers could face penalties. The consequences depend on the nature and severity of the violation."
+ },
+ "L05": {
+  "key": "99526ccb342f5635",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "So the date to mark is December twenty fourth, not the day the announcement appeared. For traders, the other detail to check is which company holds the license."
+ }
 }
