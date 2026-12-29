@@ -8,20 +8,22 @@ on:
       mode:
         type: string
         required: true
-concurrency:
-  group: drack-master
-  cancel-in-progress: false
 jobs:
-  publish-extra:
-    if: inputs.episode == 'hormuz-2026-12-29' && inputs.mode == 'publish-extra'
+  render:
+    if: inputs.episode == 'hormuz-2026-12-29' && inputs.mode == 'narration'
     runs-on: ubuntu-latest
     environment: INSTAGRAM_ACCESS_TOKEN
     permissions:
-      contents: write
-    timeout-minutes: 12
+      contents: read
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Publish authorized additional Bitcoin Recap Reel
+      - name: Render Liam narration and alignment
         env:
-          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
-        run: python3 -u social/publish_btc_recap_once.py
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python3 btc-recap-voice/voice.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bitcoin-recap-voice
+          path: voice-recap/
+          if-no-files-found: error
