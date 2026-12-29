@@ -1,0 +1,28 @@
+{
+  "story_id": "hormuz-2026-12-29",
+  "format": "Crypto News",
+  "language": "en",
+  "hook_variant": "headline-first",
+  "duration_seconds": 60,
+  "keyword": "Strait of Hormuz",
+  "caption": "Strait of Hormuz: UKMTO reported two tankers struck by unidentified projectiles near Oman. One crew member was reported injured in the first incident. The crew of the second tanker were reported safe, with no reported environmental impact.\n\nThe second incident happened on Dec. 28 UTC, early Dec. 29 in Western Indonesia. The alerts did not establish who was responsible.\n\nSources: UKMTO and Reuters. Follow @drack.news for verified updates.\n\n#StraitOfHormuz #ShippingNews #EnergyMarkets #DrackNews",
+  "publish_after": "2026-12-29T07:45:00+07:00",
+  "video": "drack-hormuz-2026-12-29.mp4",
+  "cover": "cover-hormuz-2026-12-29.jpg",
+  "video_sha256": "8fdfcd2c4987a3805bcd4bd85770598cf609204811a7f4fbaf1e9a2dbf7dea34",
+  "cover_sha256": "d6959a8e6635ef9769fe9429637843d0eacba26dffdb9eff8bb7dd804b2ccc89",
+  "verified_at": "2026-12-29T02:08:16.731916+00:00",
+  "source_domains": [
+    "ukmto.org",
+    "gmanetwork.com"
+  ],
+  "distribution_mode": "regular",
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  }
+}
