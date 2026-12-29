@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish-extra:
-    if: inputs.episode == 'bitcoin-recap-2026' && inputs.mode == 'publish-extra'
+    if: inputs.episode == 'hormuz-2026-12-29' && inputs.mode == 'publish-extra'
     runs-on: ubuntu-latest
     environment: INSTAGRAM_ACCESS_TOKEN
     permissions:
