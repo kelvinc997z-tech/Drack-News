@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="id"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Drack News · Studio Reel</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+<symbol id="save" viewBox="0 0 24 24"><path d="M5 3h12l4 4v14H3V3z M8 3v6h8V3 M8 21v-7h8v7"/></symbol>
+<symbol id="file" viewBox="0 0 24 24"><path d="M3 18V5h7l2 3h8v4M3 19l3-7h16l-3 7z"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4l13 8-13 8z" fill="currentColor"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M7 5v14M17 5v14" stroke-width="4"/></symbol>
+<symbol id="restart" viewBox="0 0 24 24"><path d="M3 4v6h6M4 10a8 8 0 1 1 1 7"/></symbol>
+<symbol id="volume" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8M19 5q7 7 0 14"/></symbol>
+<symbol id="silent" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 9l6 6m-6 0 6-6"/></symbol>
+<symbol id="focus" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></symbol>
+<symbol id="frames" viewBox="0 0 24 24"><path d="M3 4h18v16H3z M3 9h18M9 4v5m6-5v5"/></symbol>
+<symbol id="adjust" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><g fill="#181b20"><circle cx="9" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="8" cy="18" r="2"/></g></symbol>
+</svg>
+<header>
+ <div class="identity"><img alt="Drack News" id="brand"><span>Studio Reel</span></div>
+ <div id="examples" aria-label="Contoh berita"><button data-key="btc" class="on">Bitcoin Recap</button><button data-key="hormuz">Selat Hormuz</button></div>
+ <div class="tools">
+  <button id="open" title="Buka berkas proyek" aria-label="Buka proyek"><svg><use href="#file"/></svg></button>
+  <button id="store" title="Simpan proyek JSON" aria-label="Simpan proyek"><svg><use href="#save"/></svg><span>Simpan</span></button>
+  <button id="export" class="primary"><svg><use href="#download"/></svg>Ekspor</button>
+ </div>
+</header>
+<main>
+ <aside class="left">
+  <h2><svg><use href="#frames"/></svg>Urutan adegan <small>06</small></h2>
+  <div id="list"></div>
+  <div class="format"><strong>Reel Instagram</strong><span>1080 × 1920  ·  30 fps  ·  60 dtk</span></div>
+ </aside>
+ <section id="stage">
+  <div class="stageTop"><span class="status">Pratinjau</span><span>9 : 16</span></div>
+  <div class="screen"><canvas id="screen" width="1080" height="1920" role="img" aria-label="Pratinjau Reel"></canvas></div>
+  <div id="hint" aria-live="polite"></div>
+  <div class="transport">
+   <button id="reset" aria-label="Kembali ke awal" title="Dari awal"><svg><use href="#restart"/></svg></button>
+   <button id="toggle" class="primary" title="Putar / jeda (spasi)" aria-label="Putar"><svg><use href="#play"/></svg></button>
+   <output><b id="now">00:00</b> / 01:00</output>
+   <button id="sound" aria-label="Suara" title="Suara"><svg><use href="#volume"/></svg></button>
+   <button id="full" aria-label="Perbesar pratinjau" title="Mode fokus"><svg><use href="#focus"/></svg></button>
+  </div>
+ </section>
+ <aside class="right">
+  <h2><svg><use href="#adjust"/></svg>Pengaturan</h2>
+  <div class="tabs"><button class="on" id="editScene">Adegan</button><button id="editNews">Berita</button></div>
+  <div id="form"></div>
+ </aside>
+</main>
+<footer id="timeline">
+ <div id="meta"><strong id="project"></strong><span id="trackname"></span></div>
+ <div id="ruler"><span>00:00</span><span>00:10</span><span>00:20</span><span>00:30</span><span>00:40</span><span>00:50</span><span>01:00</span></div>
+ <div id="rail"><div id="segments"></div><canvas id="wave" width="1480" height="38"></canvas><div id="cursor"></div>
+ <input id="seek" aria-label="Geser waktu video" type="range" min="0" max="60" step=".01" value="0"></div>
+</footer>
+<dialog id="dialog">
+ <h2>Ekspor Reel</h2>
+ <p id="notice"></p>
+ <progress id="progress" max="60" value="0" hidden></progress>
+ <div class="tools"><button id="dismiss">Tutup</button><button id="cover">Sampul JPG</button><button id="record" class="primary">Video</button></div>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<input id="import" type="file" accept=".json" hidden>
+<audio id="track" preload="auto"></audio>
+<script>/*SCRIPT*/</script></body></html>
