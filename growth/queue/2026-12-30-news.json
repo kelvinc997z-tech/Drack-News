@@ -1,0 +1,36 @@
+{
+  "story_id": "ethereum-jan7-2026-12-30",
+  "format": "Crypto News",
+  "language": "en",
+  "hook_variant": "headline-first",
+  "experiment_id": "drack-hook-14d",
+  "experiment_variant": "B",
+  "duration_seconds": 60,
+  "target_duration_seconds": 60,
+  "keyword": "Ethereum staking update",
+  "caption": "Ethereum staking update: one penalty will pause on January 7, 2027. If you just hold ETH, no action is needed.\n\nAutomatic slashing for conflicting validator votes will pause. Proposer slashing stays in effect. Node operators should update their consensus software before 06:27:35 UTC (13:27:35 WIB). Validators need to update both the beacon node and validator client.\n\nWhat should we cover next? A) Rewards  B) Penalties  C) Running a node\n\nSources: Ethereum Foundation and Unchained, Dec 29. Follow @drack.news for more.\n\n#Ethereum #ETH #Staking #DrackNews",
+  "publish_after": "2026-12-30T07:45:00+07:00",
+  "video": "drack-ethereum-jan7-2026-12-30.mp4",
+  "cover": "cover-ethereum-jan7-2026-12-30.jpg",
+  "video_sha256": "29500e79878f0a0ef88ee5eec4429b41a4119df7e448c1cbf6d077a7fa4cb240",
+  "cover_sha256": "f9e9ff22d262c2d7bc8e8d035a01f30079b6f3e77e489b4496a4508355c50e80",
+  "verified_at": "2026-12-30T02:19:01Z",
+  "source_domains": [
+    "blog.ethereum.org",
+    "unchainedcrypto.com"
+  ],
+  "source_urls": [
+    "https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727",
+    "https://unchainedcrypto.com/ethereum-foundation-tells-validators-to-update-before-a-slashing-penalty-pause-on-jan-7/"
+  ],
+  "distribution_mode": "regular",
+  "renderer": "drack-motion",
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  }
+}
