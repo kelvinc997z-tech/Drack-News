@@ -1,0 +1,91 @@
+{
+  "keyword": "Zcash grants",
+  "source": "FPF  /  The Defiant",
+  "date": "31 DEC 2026",
+  "notes": [
+    "Accept  =  Yes",
+    "Reject  =  No",
+    "Lower amount  =  No"
+  ],
+  "choices": [
+    "Wallets",
+    "Voting tools",
+    "Developer tools"
+  ],
+  "comparison": [
+    [
+      "Requested",
+      5867355
+    ],
+    [
+      "Not approved",
+      4095475
+    ],
+    [
+      "Approved",
+      1771880
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "coin",
+      "label": "ZCASH GRANTS",
+      "title": "Only 1 in 5 passed",
+      "detail": "Q4 2026   /   PROPOSALS APPROVED",
+      "logos": [
+        "zcash.png"
+      ],
+      "from": "L01"
+    },
+    {
+      "type": "quorum",
+      "label": "TEST 01   /   PARTICIPATION",
+      "title": "All 55 qualified",
+      "detail": "MINIMUM VOTING WEIGHT  /  420,000 ZEC",
+      "logos": [
+        "zcash.png"
+      ],
+      "from": "L02"
+    },
+    {
+      "type": "brief",
+      "label": "TEST 02   /   APPROVAL",
+      "title": "What counts as a no?",
+      "detail": "YES MUST BEAT BOTH NO OPTIONS COMBINED",
+      "logos": [
+        "zcash.png"
+      ],
+      "from": "L03"
+    },
+    {
+      "type": "ballot",
+      "label": "THE ABSTENTION RULE",
+      "title": "Three still passed",
+      "detail": "ABSTAIN LED ON EACH OF THESE BALLOTS",
+      "logos": [
+        "zcash.png"
+      ],
+      "from": "L04"
+    },
+    {
+      "type": "bars",
+      "label": "11 APPROVALS   /   USD",
+      "title": "30.2% of funds",
+      "detail": "LARGEST GRANT   /   VOTING SOFTWARE",
+      "logos": [
+        "zcash.png"
+      ],
+      "from": "L05"
+    },
+    {
+      "type": "poll",
+      "label": "YOUR VOTE   /   COMMENT A, B OR C",
+      "title": "What would you fund?",
+      "detail": "PICK ONE IN THE COMMENTS",
+      "logos": [
+        "zcash.png"
+      ],
+      "from": "L06"
+    }
+  ]
+}

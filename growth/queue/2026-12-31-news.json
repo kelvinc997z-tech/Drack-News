@@ -1,0 +1,36 @@
+{
+  "story_id": "zcash-grants-2026-12-31",
+  "format": "Crypto News",
+  "language": "en",
+  "hook_variant": "impact-first",
+  "experiment_id": "drack-hook-14d",
+  "experiment_variant": "A",
+  "duration_seconds": 60,
+  "target_duration_seconds": 60,
+  "keyword": "Zcash grants",
+  "caption": "Zcash grants: only 11 of 55 proposals won funding in the final vote of 2026.\n\nAll 55 cleared the participation threshold. An abstention counted toward turnout, but a request for a lower amount counted against approval. That distinction mattered. Three proposals passed even though abstain was the largest single choice.\n\nHolders approved $1,771,880 of $5,867,355 requested.\n\nWhat would you fund first? A) Wallets  B) Voting tools  C) Developer tools. Comment A, B or C.\n\nSources: Financial Privacy Foundation and The Defiant.\n@drack.news\n\n#Zcash #ZEC #CryptoNews #DrackNews",
+  "publish_after": "2026-12-31T07:45:00+07:00",
+  "video": "drack-zcash-grants-2026-12-31.mp4",
+  "cover": "cover-zcash-grants-2026-12-31.jpg",
+  "verified_at": "2026-12-30T12:31:27.954095+00:00",
+  "source_domains": [
+    "forum.zcashcommunity.com",
+    "thedefiant.io"
+  ],
+  "source_urls": [
+    "https://forum.zcashcommunity.com/t/q4-2026-coinholder-directed-retroactive-grant-program-cdrgp-voting-now-open/60272/32",
+    "https://thedefiant.io/news/blockchains/zcash-holders-reject-44-of-55-funding-requests"
+  ],
+  "distribution_mode": "regular",
+  "renderer": "drack-motion",
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  },
+  "video_sha256": "d10d63a0d611574a0dd73d3ca6840dd2c2f5d6972521888ecc924f8ba50ad635",
+  "cover_sha256": "06f0c4b78877c44bbf516226d8db7594f5b080e78906ca595e68ce5e24f1f7da"
+}

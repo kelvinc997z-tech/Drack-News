@@ -1,0 +1,14 @@
+{
+  "renderer": "drack-motion",
+  "experiment_id": "drack-hook-14d",
+  "experiment_variant": "A",
+  "hook_variant": "impact-first",
+  "visuals": [
+    "coin",
+    "quorum",
+    "brief",
+    "ballot",
+    "bars",
+    "poll"
+  ]
+}
