@@ -168,10 +168,10 @@ function draw(canvas,p,time,interaction={}){
  background(time*p.speed,hot);
  const main=s.title.match(/^([−$+]?)([\d,]+(?:\.\d+)?)(%?)$/);
  const ink=hot?amber:s.type==='trend'?red:mint;
- photo('brand',64,219,285,82);
- if(p.key==='episode')s.logos.forEach((logo,j)=>photo(logo,378+79*j,226,66,66));
- text(p.date,946,255,32,grey,p.key==='episode'?314:484,'right',true,true);
- box(79,308,866,2,'#BCD8D035');
+ photo('brand',64,259,285,82);
+ if(p.key==='episode')s.logos.forEach((logo,j)=>photo(logo,378+79*j,266,66,66));
+ text(p.date,946,299,32,grey,p.key==='episode'?314:484,'right',true,true);
+ box(79,351,866,2,'#BCD8D035');
  c.save();c.globalAlpha=(i===0 ? .88 : .25)+a*(i===0 ? .12 : .75);c.translate(0,(1-a)*19);
  box(82,373,8,45,ink,3);text(s.label,112,399,41,white,819);
  let head=s.title;

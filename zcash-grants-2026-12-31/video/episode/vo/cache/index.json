@@ -1,0 +1,74 @@
+{
+ "L01": {
+  "key": "be58faed95558b75",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Only one in five proposals won funding in the latest Zcash grants vote. Here’s what decided it."
+ },
+ "L02": {
+  "key": "cf4180581d39bbd4",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "All fifty-five proposals cleared the first test. Enough coins took part in every vote. Even an abstention counted toward that threshold."
+ },
+ "L03": {
+  "key": "07d77716ae0e0d80",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Then the rules changed. To pass, yes votes had to beat two groups combined. People who said no, and people who wanted a lower amount."
+ },
+ "L04": {
+  "key": "f7bee2f2f112aedc",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Abstentions dropped out of that calculation. So three proposals passed even though abstaining was the most popular choice."
+ },
+ "L05": {
+  "key": "425becc4bb175b59",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Eleven proposals made the cut. Together, they secured about thirty percent of the money requested. The largest grant went to voting software."
+ },
+ "L06": {
+  "key": "569a1da5f36aef66",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "What would you fund first? Wallets, voting tools, or developer tools? Comment A, B, or C."
+ }
+}
