@@ -191,6 +191,8 @@ function draw(canvas,p,time,interaction={}){
  if(hot)coin(s.logos?.length?{logo:s.logos[0]}:p,motion);
  if(s.type==='flow')transfer(s,motion);
  if(isChart)chart(p,s,motion,interaction.hover);
+ if(s.type==='quorum')quorum(s,t);
+ if(s.type==='ballot')ballot(s,t);
  if(s.type==='bars')comparison(p,motion);
  if(s.type==='globe')globe(motion);
  if(s.type==='map')region(motion,s.route??(i===4));
@@ -218,4 +220,44 @@ function draw(canvas,p,time,interaction={}){
   c.restore();
  }
  c.restore();
+}
+
+// Editorial graphics for the published Q4 Zcash grant tally.
+function quorum(s,t){
+ const phase=clamp(t/s.duration);
+ let count=0;
+ for(let n=0;n<55;n++){
+  const x=100+76*(n%11), y=686+75*Math.floor(n/11);
+  const q=smooth((phase-.025-n*.008)/.12);
+  const passed=q===1;
+  if(passed)count++;
+  box(x,y,60,56,'#B5E9D724',9);
+  if(q>0){
+   c.save();c.globalAlpha=q;
+   box(x,y+12*(1-q)+6,60,51,'#1A795A',9);
+   box(x,y+12*(1-q),60,51,mint,9);
+   oval(x+30,y+25+12*(1-q),8,8,'#103527');
+   c.restore()
+  }
+ }
+ text(count+' / 55',100,1125,72,mint,320);
+ text('MET QUORUM',922,1125,39,white,470,'right');
+}
+function ballot(s,t){
+ const z=t/s.duration,drop=smooth((z-.075)/.29);
+ const w=s.words.find(a=>a[2].toLowerCase()==='passed');
+ const hit=w?Math.min(.76,w[0]/s.duration):.58;
+ for(let i=0;i<3;i++){
+  const x=100+282*i, a=smooth((z-hit+.09-i*.044)/.14);
+  box(x,686,248,452,'#0E2A27',24,'#77B6A568',2);
+  c.save();c.globalAlpha=1-.89*drop;
+  box(x+16,720+144*drop,216,66,'#405659',14);
+  text('ABSTAIN',x+124,753+144*drop,27,white,200,'center');c.restore();
+  text('YES',x+124,858-56*drop,57,mint,190,'center');
+  text('>',x+124,919-56*drop,45,white,80,'center');
+  text('BOTH NO VOTES',x+124,981-56*drop,24,red,218,'center');
+  c.save();c.globalAlpha=a;
+  box(x+14,1012+(1-a)*55,220,91,mint,14);
+  text('PASSED',x+124,1057+(1-a)*55,36,'#09271E',214,'center');c.restore();
+ }
 }

@@ -15,7 +15,7 @@ function validate(p,production=false){
  assert(Math.abs(p.scenes.reduce((n,s)=>n+s.duration,0)-60)<1e-6);
  if(p.bars)checkBars(p.bars);
  for(const s of p.scenes){
-  assert((Object.hasOwn(kinds,s.type)||(production&&s.type==='flow'))&&(production?Number.isFinite(s.duration):Number.isInteger(s.duration))&&s.duration>=2&&s.duration<=30);
+  assert((Object.hasOwn(kinds,s.type)||(production&&['flow','quorum','ballot'].includes(s.type)))&&(production?Number.isFinite(s.duration):Number.isInteger(s.duration))&&s.duration>=2&&s.duration<=30);
   assert(str(s.label,55)&&str(s.title,66)&&str(s.detail,82)&&str(s.caption,550));
   assert(Array.isArray(s.words)&&s.words.length<400&&s.words.every(w=>Array.isArray(w)&&Number.isFinite(w[0])&&Number.isFinite(w[1])&&str(w[2],550)));
   if(['candles','trend'].includes(s.type)){

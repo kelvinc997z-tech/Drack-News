@@ -1,0 +1,52 @@
+{
+  "events": [
+    {
+      "at": [
+        "L01",
+        "one"
+      ],
+      "sound": "thump",
+      "gain": 0.042
+    },
+    {
+      "at": [
+        "L02",
+        "proposals"
+      ],
+      "sound": "tick",
+      "gain": 0.042
+    },
+    {
+      "at": [
+        "L03",
+        "combined"
+      ],
+      "sound": "clack",
+      "gain": 0.042
+    },
+    {
+      "at": [
+        "L04",
+        "passed"
+      ],
+      "sound": "flip_tile",
+      "gain": 0.042
+    },
+    {
+      "at": [
+        "L05",
+        "percent"
+      ],
+      "sound": "click",
+      "gain": 0.042
+    },
+    {
+      "at": [
+        "L06",
+        "Comment"
+      ],
+      "sound": "chime",
+      "gain": 0.042
+    }
+  ]
+}
