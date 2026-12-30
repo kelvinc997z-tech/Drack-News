@@ -1,0 +1,26 @@
+[
+  {
+    "id": "L01",
+    "text": "Ethereum will pause one type of staking penalty on January seventh. If you just hold Ether, there's nothing to do."
+  },
+  {
+    "id": "L02",
+    "text": "Validators vote on which blocks belong on the chain. Signing conflicting votes can cost them part of their stake."
+  },
+  {
+    "id": "L03",
+    "text": "Automatic penalties for those votes will pause. Proposing two different blocks for the same slot can still cost a validator money."
+  },
+  {
+    "id": "L04",
+    "text": "The Ethereum Foundation urges node operators to update their consensus software. Validators need to update both components shown here."
+  },
+  {
+    "id": "L05",
+    "text": "Here's the catch. An outdated node can look perfectly in sync, yet produce a block that updated nodes reject."
+  },
+  {
+    "id": "L06",
+    "text": "What should we explain next? Staking rewards, penalties, or running a node? Comment A, B, or C."
+  }
+]
