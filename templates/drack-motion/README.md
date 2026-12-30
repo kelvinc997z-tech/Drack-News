@@ -30,3 +30,23 @@ Setiap master berdurasi 60 detik, 1080 × 1920, 30 fps. Hasilnya draf lokal. Pas
 - Harga BTC-USD diambil dari arsip produksi Coinbase Exchange, 1 Januari sampai 27 Desember 2026. Setiap baris berisi tanggal, pembukaan, tertinggi, terendah dan penutupan. Ikon Bitcoin dari materi produksi, ikon Coinbase dari https://www.coinbase.com/favicon.ico.
 - Naskah kedua memakai arsip Drack News 29 Desember 2026 yang mengutip UKMTO dan Reuters. Peta menunjukkan konteks geografis dengan data daratan [Natural Earth 1:50m](https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/). Jalur kapal adalah ilustrasi. Lokasi serangan dan identitas pelaku tidak dipastikan dalam visual.
 - Rekaman Liam dari arsip produksi Drack News, dilengkapi musik dan efek sintetis. Berkas yang sudah disiapkan ada di `assets/`. Skrip opsional `prepare.py` memerlukan NumPy, Pillow, berkas drack-earth.json serta folder arsip internal bitcoin-recap-2026 dan hormuz-drack-news untuk membuat ulang aset dasar. Skrip itu tidak dibutuhkan untuk render ulang.
+
+## Jalur utama Drack News
+
+Mulai 30 Desember 2026 workflow `DRACK Episode Render` menggunakan Studio untuk Crypto News rutin 60 detik. Pertahankan struktur episode, anggaran ElevenLabs, narasi Liam, sumber, hak pakai, pemeriksaan audio, takarir dan validasi akhir. FAQ, format V3 pendek, arsip dan Black IntelliSense tetap memakai jalur sebelumnya.
+
+1. Pada paket episode baru, isi `video/episode/meta.json` dengan `episode_format` bernilai `Crypto News` dan `target_duration_seconds` bernilai 60. Cantumkan metadata uji bila berlaku. A memakai `impact-first` dan B memakai `headline-first`. Cek isi pembuka aktual terhadap rencana.
+2. Susun `video/episode/motion.json` mengikuti struktur [contoh JPYSC](motion.example.json). Ganti seluruh data contoh berdasarkan sumber episode. Masukkan `keyword` di baris pertama caption Inggris dan `@drack.news` di caption. Isi tanggal, sumber, dan tiga pilihan penonton yang relevan dengan topik di `choices`.
+3. Setiap adegan memiliki `from` yang menunjuk ID baris pertama di `lines.json`, `type`, `label`, `title`, dan `detail`. Kelompokkan semua baris menjadi enam adegan berurutan mulai baris pertama, dengan sedikitnya tiga jenis visual. Akhiri dengan `poll`. Waktu dan takarir mengikuti `build/timeline.json`. Master produksi selalu memakai `public/audio/episode_mix.flac` episode yang sama.
+4. Cantumkan nama berkas logo resmi di `logos` sesuai urutan kemunculan. Letakkan PNG, WebP atau JPEG di `video/public/brand/episode/`. Catat URL resmi dan hak pakai di `facts.md`. `coin` memakai logo pertama, `flow` memakai dua logo dan dua label `endpoints`. Gunakan `brief` dengan tiga `notes`, `bars` dengan tiga pasangan label dan nilai USD di `comparison`, atau `candles` dan `trend` dengan data harian baru di `bars` serta indeks `start`, `end`, `focus` dan `field` (1 buka, 2 tinggi, 3 rendah, 4 tutup). Peta dan globe bawaan khusus `region` bernilai `hormuz`. Sesuaikan aset geografis sebelum meliput wilayah lain.
+5. Jalankan `preview` untuk validasi sebelum membuat suara, lalu `cached` atau `narration` sesuai ketersediaan audio. Mode `smoke` menguji 15 frame. Periksa berkas `motion-report.json`, video, cover, grid, sumber dan kesesuaian visual sebelum mengantrekan publikasi. Hanya gunakan data pengukuran nyata.
+
+Uji lokal dari akar repo dengan paket episode yang sudah memiliki audio dan timeline. Ganti nilai VIDEO sesuai lokasi paket.
+
+```sh
+VIDEO=nama-episode/video
+npm ci --ignore-scripts --prefix templates/drack-motion
+node templates/drack-motion/render.cjs --episode "$VIDEO" --preflight
+node templates/drack-motion/render.cjs --episode "$VIDEO"
+python3 social/render_policy.py "$VIDEO/episode/meta.json" --video "$VIDEO/out/reel.mp4"
+```

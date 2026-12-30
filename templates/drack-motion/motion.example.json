@@ -1,0 +1,15 @@
+{
+  "date": "28 DEC 2026",
+  "keyword": "JPYSC stablecoin",
+  "source": "SBI Group / TokenPost",
+  "notes": ["Check the network", "Verify the address", "Wait for confirmation"],
+  "choices": ["Network support", "Wallet access", "Transfer fees"],
+  "scenes": [
+    {"from":"L01","type":"coin","label":"JPYSC STABLECOIN","title":"Transfers planned","detail":"JAN 06  /  AFTER MAINTENANCE","logos":["jpysc.png"]},
+    {"from":"L02","type":"flow","label":"PROPOSED CHANGE","title":"Beyond the exchange","detail":"DEPOSITS AND WITHDRAWALS","logos":["jpysc.png","ethereum.png"],"endpoints":["JPYSC","Ethereum"]},
+    {"from":"L03","type":"coin","label":"INITIAL ROLLOUT","title":"Ethereum only","detail":"LAYER 2 AND SIDECHAINS EXCLUDED","logos":["ethereum.png"]},
+    {"from":"L04","type":"brief","label":"BEFORE SENDING","title":"Check the address","detail":"UNSUPPORTED TRANSFERS MAY BE LOST","logos":["ethereum.png"]},
+    {"from":"L05","type":"flow","label":"AFTER MAINTENANCE","title":"Wait for confirmation","detail":"CHECK BOTH TRANSFER DIRECTIONS","logos":["ethereum.png","jpysc.png"],"endpoints":["Ethereum","JPYSC"]},
+    {"from":"L06","type":"poll","label":"FOLLOW @DRACK.NEWS","title":"What matters most?","detail":"COMMENT A, B OR C","logos":["jpysc.png"]}
+  ]
+}

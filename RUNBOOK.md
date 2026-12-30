@@ -9,13 +9,13 @@ menonaktifkan pengambilan Insights tambahan dan perencanaan V3; publikasi tetap 
 
 ## Kontrak produksi existing
 
-Target aktif V2 adalah 10.000 followers selama 30 hari dengan anggaran tambahan Rp0. Video dan caption memakai bahasa Inggris. Laporan memakai bahasa Indonesia. Format 3D, Remotion, branding, dan suara Liam mengikuti episode yang sudah ada.
+Target aktif V2 adalah 10.000 followers selama 30 hari dengan anggaran tambahan Rp0. Video dan caption memakai bahasa Inggris. Laporan memakai bahasa Indonesia. Mulai 30 Desember 2026, standar visual untuk setiap Reel berita baru adalah [Drack News Studio](templates/drack-motion/README.md). Pertahankan identitas DRACK dan suara Liam.
 
 ## Jadwal WIB
 
 Mulai 18 Desember 2026 hingga akhir kampanye pada 8 Januari 2027 WIB:
 
-- **07.45** terbitkan satu Crypto News 60 detik. Produksi mulai 04.45 dengan riset 24 jam terakhir, verifikasi dari dua sumber independen, naskah, render Remotion, suara Liam, caption Inggris dan thumbnail.
+- **07.45** terbitkan satu Crypto News 60 detik. Produksi mulai 04.45 dengan riset 24 jam terakhir, verifikasi dari dua sumber independen, naskah, render Drack News Studio, suara Liam, caption Inggris dan thumbnail.
 - **08.00** laporkan kinerja Reel kemarin dalam bahasa Indonesia, pertumbuhan pengikut, dan satu evaluasi yang bisa diuji.
 - **07.38** otomatisasi Codex memicu GitHub Master Agent sesudah memeriksa manifest dan jurnal. Publisher mempersiapkan container Instagram, menyimpan klaim, lalu mengirim perintah tayang mulai 07.45 WIB. Antrean dan file final sebaiknya siap sebelum pemicu ini.
 - **08.10** GitHub mengecek pemulihan jika slot masih kosong. Pemicu GitHub 07.45 juga tersedia sebagai cadangan. Concurrency dan jurnal membatasi penerbitan menjadi satu Reel per tanggal WIB. Jendela pemulihan ditutup pukul 12.00 WIB. Jam tampil di Instagram mengikuti respons Meta dan waktu mulai runner.
@@ -38,6 +38,10 @@ Handoff publisher Claude dikonfirmasi oleh pemilik. Untuk menjeda kampanye, nona
 ## Produksi sebelum slot tayang
 
 Untuk setiap aset kripto, jaringan, perusahaan, platform, dan produk yang diberitakan, tampilkan logo asli saat pertama disebut. Bedakan logo token, jaringan dan perusahaan penerbit. Cocokkan nama serta ticker dengan situs, kit media atau repositori resmi pemilik atau proyek. Gunakan berkas asli pada animasi 3D, label dan cover saat entitas tersebut diwakili secara visual. Jangan menggambar ulang logo, menggantinya dengan simbol generik, atau memakai logo perusahaan lain. Pertahankan warna, proporsi dan ruang bebas. Catat URL aset, pemilik dan dasar penggunaan editorial di `facts.md`. Jika sumber atau izin belum jelas, cari alternatif resmi dan selesaikan verifikasi sebelum finalisasi. Saat QA, bandingkan logo pada frame perkenalan dan cover dengan aset sumber pada ukuran ponsel. Pastikan logo terbaca, tidak terpotong, dan tidak tertutup objek lain.
+
+Untuk Reel Drack News 60 detik, gunakan enam adegan Studio dengan gerak yang menjelaskan isi berita, logo resmi saat disebut, takarir Inggris sesuai penanda kata Liam, efek suara pendek dan pertanyaan penutup yang bisa dijawab di komentar. Gunakan format yang sama untuk varian A dan B. Pertahankan pembuka sesuai rencana. Tombol pilihan dan eksplorasi grafik hanya ada dalam pratinjau lokal. Jangan membawa data, suara atau logo contoh ke episode baru.
+
+Siapkan `video/episode/motion.json` sesuai [panduan produksi](templates/drack-motion/README.md). Periksa keyword pada baris pertama caption dan @drack.news. Pertahankan status persetujuan, jadwal, hak aset dan pemeriksaan sumber. Jangan mengganti paket lama yang sudah masuk antrean.
 
 Produser menyiapkan naskah, caption, thumbnail, dan sumber episode, lalu menjalankan workflow `DRACK Episode Render` dengan nama folder episode. Tambahkan `episode_format` di metadata. Crypto News memakai `target_duration_seconds: 60` dan Crypto FAQ memakai rentang 30–45 detik. Gunakan `narration` untuk narasi Liam baru setelah cek saldo paket, atau `cached` untuk take yang tersedia. `preview` memeriksa pemasangan, tipe dan perkiraan kredit. `smoke` juga mencoba render beberapa frame dari cache. Tinjau hasil melalui artifact, lalu siapkan hosting dan manifest untuk publisher.
 
@@ -170,7 +174,9 @@ Claude runs the account with these roles, using the persona files in msitarzewsk
 Claude decides and posts; the owner gets reports. Changes to the bio, name or anything needing the owner's login are
 proposed to the owner, never done behind their back. The hard rules above bind every agent.
 
-## Acuan visual pilihan pemilik mulai 23 Desember 2026
+## Arsip arahan visual 23–29 Desember 2026
+
+Arahan visual di bawah berlaku untuk arsip. Untuk berita baru ikuti Drack News Studio di bagian Produksi sebelum slot tayang. Ketentuan sumber, hak pakai, akurasi dan larangan kloning suara tetap berlaku.
 
 Untuk setiap Crypto News baru gunakan gaya Reel [Anthropic × Zcash 3D](https://kelvinc997z-tech.github.io/drack-news-media/drack-anthropic-zcash-3d-2026-12-23.mp4). Referensi ini menetapkan gaya. Gunakan data, judul, model dan gerak sesuai berita masing-masing.
 
@@ -179,7 +185,7 @@ Untuk setiap Crypto News baru gunakan gaya Reel [Anthropic × Zcash 3D](https://
 - Setiap perubahan gagasan punya aksi visual. Contoh dalam referensi meliputi dua menara harga, panel pelindung yang merakit diri, 12 modul yang menyala berurutan dan pemisah antara riset dan jaringan aktif. Cocokkan jumlah dan skala dengan data. Jangan mengulang satu properti sepanjang video.
 - Gunakan label pendek di bawah objek, indikator progres tipis, musik DRACK dan lima detik penutup dengan logo DRACK bulat, cincin bergerak, @drack.news dan CTA follow. Cek playback pada ukuran ponsel, transisi, sinkronisasi, area aman dan frame akhir. Pertahankan standar QA dan fakta di atas.
 
-### Standar DRACK-Dario-SFX untuk semua Crypto News baru
+### Acuan lama DRACK-Dario-SFX
 Acuan pilihan pemilik adalah DRACK-Dario-SFX.mp4, 1080 × 1920, 30 fps, tepat 60 detik. Standar ini menggantikan arahan pembuka dan efek suara sebelumnya.
 
 - Detik 0–4 (contoh 3,8 detik) tampilkan orang relevan berbicara dengan suara asli sinkron, potongan utuh sesuai konteks dan subtitle Inggris akurat. Tanpa dubbing, kloning suara atau Liam yang menimpa ucapan. Tampilkan logo horizontal resmi DRACK News, identitas, sumber dan tanggal. Bedakan judul redaksi dari kutipan. Tandai arsip ARCHIVE dan sebutkan konteks asli. Jangan menyiratkan komentar tentang peristiwa lain.

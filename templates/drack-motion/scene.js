@@ -142,6 +142,24 @@ function captions(s,t){
   c.restore();
  });
 }
+
+function transfer(s,t){
+ const a=smooth((t-.5)/Math.min(4,s.duration*.46));
+ const x=271+470*a,y=937-156*Math.sin(PI*a);
+ const track=Array.from({length:81},(_,j)=>[271+470*j/80,937-156*Math.sin(PI*j/80)]);
+ stroke(track,'#3A6568',6);
+ stroke(track.slice(0,1+Math.ceil(80*a)),mint,6);
+ for(let i=0;i<2;i++){
+  const cx=i?741:271,k=i?a:1-a;
+  glow(cx,937,175,'#47DF7D5F');
+  oval(cx,937,118,118,'#0D2324',k>.5?mint:'#436668',4);
+  oval(cx,937,136,136,null,amber,3,0,t+i*PI,t+i*PI+2.2);
+  photo(s.logos[i],cx-78,859,156,156);
+  text(s.endpoints[i],cx,1140,38,white,362,'center');
+ }
+ if(a>0&&a<1){glow(x,y,61,'#7BFA9CBB');oval(x,y,13,13,white,mint,3)}
+ if(a===1)pulse(844,852,t,mint,43);
+}
 function draw(canvas,p,time,interaction={}){
  c=canvas.getContext('2d',{alpha:false});c.save();c.scale(canvas.width/W,canvas.height/H);
  c.lineJoin='round';c.lineCap='round';
@@ -150,8 +168,9 @@ function draw(canvas,p,time,interaction={}){
  background(time*p.speed,hot);
  const main=s.title.match(/^([−$+]?)([\d,]+(?:\.\d+)?)(%?)$/);
  const ink=hot?amber:s.type==='trend'?red:mint;
- photo('brand',60,208,296,86);
- text(p.date,946,255,32,grey,484,'right',true,true);
+ photo('brand',64,219,285,82);
+ if(p.key==='episode')s.logos.forEach((logo,j)=>photo(logo,378+79*j,226,66,66));
+ text(p.date,946,255,32,grey,p.key==='episode'?314:484,'right',true,true);
  box(79,308,866,2,'#BCD8D035');
  c.save();c.globalAlpha=(i===0 ? .88 : .25)+a*(i===0 ? .12 : .75);c.translate(0,(1-a)*19);
  box(82,373,8,45,ink,3);text(s.label,112,399,41,white,819);
@@ -169,7 +188,8 @@ function draw(canvas,p,time,interaction={}){
  }else text(head,69,536,main?161:99,main?ink:white,873);
  c.restore();
  c.save();c.translate(0,(1-a)*50);c.globalAlpha=.90+.10*a;
- if(hot)coin(p,motion);
+ if(hot)coin(s.logos?.length?{logo:s.logos[0]}:p,motion);
+ if(s.type==='flow')transfer(s,motion);
  if(isChart)chart(p,s,motion,interaction.hover);
  if(s.type==='bars')comparison(p,motion);
  if(s.type==='globe')globe(motion);
@@ -184,13 +204,15 @@ function draw(canvas,p,time,interaction={}){
  text(p.source,p.badge?131:81,1512,26,grey,556,'left',false);
  text('@drack.news',941,1512,29,mint,267,'right');
  for(let j=0;j<6;j++){
-  box(80+145*j,1557,133,5,'#77918B60');
-  if(j<=i)box(80+145*j,1557,133*(j<i?1:clamp(t/s.duration)),5,mint);
+  box(80+145*j,1534,133,5,'#77918B60');
+  if(j<=i)box(80+145*j,1534,133*(j<i?1:clamp(t/s.duration)),5,mint);
  }
  // The slanted wipe straddles the cut, leaving the last CTA readable.
  const delta=t<.23&&i?t:s.duration-t<.23&&i<5?t-s.duration:1;
  if(delta<.24){
-  c.save();c.transform(1,0,-.29,1,0,0);
+  c.save();
+  if(p.key==='episode'){c.beginPath();c.rect(66,223,888,1316);c.clip()}
+  c.transform(1,0,-.29,1,0,0);
   const x=-350+smooth((delta+.23)/.46)*3780;
   box(x-1690,0,1690,H,'#15362D');box(x-1510,0,1445,H,'#49D65B');box(x-1445,0,1340,H,'#0B1916');
   c.restore();

@@ -2,6 +2,10 @@
 
 Video berita pendek untuk Instagram Reels.
 
+## Produksi Reel
+
+[Drack News Studio](templates/drack-motion/README.md) adalah standar untuk Crypto News 60 detik. Siapkan enam adegan di `video/episode/motion.json` dan ikuti [alur produksi](RUNBOOK.md#produksi-sebelum-slot-tayang).
+
 ## DRACK V3
 
 Sistem pertumbuhan V3 menambahkan pengukuran 24/72 jam, rencana eksperimen tujuh hari,

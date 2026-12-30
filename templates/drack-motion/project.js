@@ -1,21 +1,21 @@
 // The imported project contains only JSON and embedded local image/audio data.
-function validate(p){
+function validate(p,production=false){
  const assert=(test,msg='Format proyek tidak sesuai.')=>{if(!test)throw Error(msg)};
  const str=(s,max=280)=>typeof s==='string'&&s.length<=max;
  const three=v=>Array.isArray(v)&&v.length===3;
  const embedded=(s,re)=>typeof s==='string'&&re.test(s)&&s.length<25000000;
- assert(p&&['btc','hormuz'].includes(p.key)&&str(p.title,80)&&str(p.source,65)&&str(p.date,28));
- assert(['btc','hormuz','custom'].includes(p.audio)&&['bitcoin','mark','custom'].includes(p.logo));
+ assert(p&&(production?p.key==='episode':['btc','hormuz'].includes(p.key))&&str(p.title,80)&&str(p.source,65)&&str(p.date,28));
+ assert((production?p.audio==='episode':['btc','hormuz','custom'].includes(p.audio))&&['bitcoin','mark','custom'].includes(p.logo));
  assert(['','coinbase'].includes(p.badge)&&Number.isFinite(p.speed)&&p.speed>=.5&&p.speed<=2);
  if(p.logo==='custom'||p.customLogo)assert(embedded(p.customLogo,/^data:image\/(png|jpeg|webp);base64,/));
  if(p.audio==='custom'||p.customAudio)assert(embedded(p.customAudio,/^data:audio\/(mpeg|mp3|wav|x-wav|mp4|ogg);base64,/));
  for(let arr of [p.notes,p.choices])assert(three(arr)&&arr.every(v=>str(v,64)));
  assert(three(p.comparison)&&p.comparison.every(a=>Array.isArray(a)&&str(a[0],50)&&Number.isFinite(a[1])&&a[1]>=0));
  assert(Array.isArray(p.scenes)&&p.scenes.length===6);
- assert(p.scenes.reduce((n,s)=>n+s.duration,0)===60);
+ assert(Math.abs(p.scenes.reduce((n,s)=>n+s.duration,0)-60)<1e-6);
  if(p.bars)checkBars(p.bars);
  for(const s of p.scenes){
-  assert(Object.hasOwn(kinds,s.type)&&Number.isInteger(s.duration)&&s.duration>=2&&s.duration<=30);
+  assert((Object.hasOwn(kinds,s.type)||(production&&s.type==='flow'))&&(production?Number.isFinite(s.duration):Number.isInteger(s.duration))&&s.duration>=2&&s.duration<=30);
   assert(str(s.label,55)&&str(s.title,66)&&str(s.detail,82)&&str(s.caption,550));
   assert(Array.isArray(s.words)&&s.words.length<400&&s.words.every(w=>Array.isArray(w)&&Number.isFinite(w[0])&&Number.isFinite(w[1])&&str(w[2],550)));
   if(['candles','trend'].includes(s.type)){
