@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       episode:
-        description: 'Folder episode, misalnya crypto-faq-02-quantum'
+        description: 'Folder episode. Crypto News 60 detik menggunakan Drack News Studio.'
         type: string
         required: true
       mode:
@@ -53,6 +53,9 @@ jobs:
           caption = (folder / 'CAPTION.md').read_text().split('# English', 1)[1].split('# Indonesia', 1)[0].strip()
           if not caption or '@drack.news' not in caption or len(caption) > 700 or '—' in caption:
               raise SystemExit('Caption Inggris belum layak')
+          from social.motion_profile import renderer_for
+          with open(os.environ['GITHUB_ENV'], 'a') as output:
+              print(f'RENDERER={renderer_for(episode, meta)}', file=output)
           PY
       - name: Siapkan paket render
         run: |
@@ -61,8 +64,13 @@ jobs:
             sudo apt-get install -y ffmpeg
           fi
           python3 -m pip install numpy scipy soundfile pillow faster-whisper==1.2.1 av==16.1.0
-          npm ci --no-audit --no-fund --prefix "$EPISODE/video"
-          npm run typecheck --prefix "$EPISODE/video"
+          if [ "$RENDERER" = drack-motion ]; then
+            npm ci --ignore-scripts --no-audit --no-fund --prefix templates/drack-motion
+            node templates/drack-motion/render.cjs --episode "$EPISODE/video" --preflight
+          else
+            npm ci --no-audit --no-fund --prefix "$EPISODE/video"
+            npm run typecheck --prefix "$EPISODE/video"
+          fi
       - name: Perkirakan pemakaian narasi
         run: python3 "$EPISODE/video/tools/tts.py" --dry-run
       - name: Buat narasi Liam dengan batas paket
@@ -88,16 +96,25 @@ jobs:
           python3 tools/mix.py
           mkdir -p public/audio
           sh tools/master_audio.sh out/mix.wav public/audio/episode_mix.flac
-          export REMOTION_BROWSER="$(command -v google-chrome || command -v chromium || true)"
+          if [ "$RENDERER" = drack-motion ]; then
+            args=(--episode "$PWD")
+            if [ "$MODE" = smoke ]; then args+=(--smoke); fi
+            node "$GITHUB_WORKSPACE/templates/drack-motion/render.cjs" "${args[@]}"
+          else
+            export REMOTION_BROWSER="$(command -v google-chrome || command -v chromium || true)"
+            if [ "$MODE" = smoke ]; then
+              ./node_modules/.bin/remotion render DrackExplainer out/reel-smoke.mp4 --frames=0-14 --concurrency=2 --log=warn
+            else
+              ./node_modules/.bin/remotion render DrackExplainer out/reel.mp4 --concurrency=2 --log=warn
+              node tools/cover.js out/reel-cover.png
+              ffmpeg -v error -y -i out/reel-cover.png -q:v 2 out/reel-cover.jpg
+            fi
+          fi
           if [ "$MODE" = smoke ]; then
-            ./node_modules/.bin/remotion render DrackExplainer out/reel-smoke.mp4 --frames=0-14 --concurrency=2 --log=warn
             ffprobe -v error -show_entries stream=width,height,r_frame_rate -of compact out/reel-smoke.mp4
             exit 0
           fi
-          ./node_modules/.bin/remotion render DrackExplainer out/reel.mp4 --concurrency=2 --log=warn
-          node tools/cover.js out/reel-cover.png
-          ffmpeg -v error -y -i out/reel-cover.png -q:v 2 out/reel-cover.jpg
-          ffmpeg -v error -y -i out/reel-cover.png -vf crop=1080:1440:0:240 -q:v 2 out/reel-cover-grid.jpg
+          ffmpeg -v error -y -i out/reel-cover.jpg -vf crop=1080:1440:0:240 -q:v 2 out/reel-cover-grid.jpg
           python3 tools/checks.py all --video out/reel.mp4
           python3 "$GITHUB_WORKSPACE/social/render_policy.py" episode/meta.json --video out/reel.mp4
       - uses: actions/upload-artifact@v4
@@ -108,6 +125,7 @@ jobs:
             ${{ inputs.episode }}/video/out/reel.mp4
             ${{ inputs.episode }}/video/out/reel-cover.jpg
             ${{ inputs.episode }}/video/out/reel-cover-grid.jpg
+            ${{ inputs.episode }}/video/out/motion-report.json
             ${{ inputs.episode }}/video/out/sheet_*.jpg
             ${{ inputs.episode }}/video/out/*.srt
             ${{ inputs.episode }}/video/CAPTION.md
