@@ -1,0 +1,38 @@
+{
+  "story_id": "eu-crypto-tax-2027-01-01",
+  "format": "Crypto News",
+  "language": "en",
+  "hook_variant": "headline-first",
+  "experiment_id": "drack-hook-14d",
+  "experiment_variant": "B",
+  "duration_seconds": 60,
+  "target_duration_seconds": 60,
+  "keyword": "EU crypto tax deadline",
+  "caption": "EU crypto tax deadline: January 1 is the DAC8 cutoff for platforms to collect tax residence details from existing individual users.\n\nJoined before 2026? Your platform may still need a tax ID, even after identity checks. No automatic EU-wide freeze today. Check your deadline in the official app.\n\nWhat needs a closer look? Comment A for tax residence, B for deadlines or C for restrictions.\n\nFollow @drack.news for crypto news.\nSources: EU Directive 2023/2226, Bitvavo Help Center, TokenPost.\n\n#DAC8 #CryptoTax #CryptoNews #DrackNews",
+  "publish_after": "2027-01-01T07:45:00+07:00",
+  "video": "drack-eu-crypto-tax-2027-01-01.mp4",
+  "cover": "cover-eu-crypto-tax-2027-01-01.jpg",
+  "verified_at": "2026-12-31T09:07:19.604074+00:00",
+  "source_domains": [
+    "eur-lex.europa.eu",
+    "www.tokenpost.com",
+    "support.bitvavo.com"
+  ],
+  "source_urls": [
+    "https://eur-lex.europa.eu/eli/dir/2023/2226/",
+    "https://www.tokenpost.com/news/regulation/83964",
+    "https://support.bitvavo.com/hc/en-us/articles/39713559843985-How-do-I-provide-my-tax-information-on-Bitvavo"
+  ],
+  "distribution_mode": "regular",
+  "renderer": "drack-motion",
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  },
+  "video_sha256": "d235411478a6291a501dba2545bdbf8bd8235fd3723fb54234852da2629c555d",
+  "cover_sha256": "3b3ed73669d39abfbc247a354dca39a4a44be76bcdab50cc9bcb29e4c00551d9"
+}
