@@ -1,0 +1,52 @@
+{
+  "events": [
+    {
+      "at": [
+        "L01",
+        "deadline"
+      ],
+      "sound": "thump",
+      "gain": 0.038
+    },
+    {
+      "at": [
+        "L02",
+        "identity"
+      ],
+      "sound": "tick",
+      "gain": 0.038
+    },
+    {
+      "at": [
+        "L03",
+        "reminders"
+      ],
+      "sound": "clack",
+      "gain": 0.038
+    },
+    {
+      "at": [
+        "L04",
+        "sixty"
+      ],
+      "sound": "flip_tile",
+      "gain": 0.038
+    },
+    {
+      "at": [
+        "L05",
+        "withdrawals"
+      ],
+      "sound": "click",
+      "gain": 0.038
+    },
+    {
+      "at": [
+        "L06",
+        "pick"
+      ],
+      "sound": "chime",
+      "gain": 0.038
+    }
+  ]
+}

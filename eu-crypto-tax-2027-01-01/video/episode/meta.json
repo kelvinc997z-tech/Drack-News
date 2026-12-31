@@ -1,0 +1,55 @@
+{
+  "title": "EU crypto tax deadline: what changes on January 1?",
+  "series": "DRACK News Crypto News, English",
+  "language": "en",
+  "composition": "DrackExplainer",
+  "fps": 30,
+  "output": {
+    "video": "out/reel.mp4",
+    "srt": "out/eu-crypto-tax.srt",
+    "audio": "audio/episode_mix.flac",
+    "cover": "out/reel-cover.jpg"
+  },
+  "cta": "Comment A, B or C.",
+  "disclaimer": "Not financial advice.",
+  "timing": {
+    "lead": 0.1,
+    "tail": 0.2,
+    "endHold": 1.83333333
+  },
+  "keywordProperNames": [
+    "EU",
+    "Bitvavo",
+    "European",
+    "Union"
+  ],
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+    "voiceName": "Liam",
+    "model": "eleven_v4",
+    "settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "style": 0.1,
+      "use_speaker_boost": true
+    },
+    "seed": 20270101,
+    "cache": "episode/vo/cache"
+  },
+  "asr": {
+    "model": "small",
+    "prompt": "European Union. Crypto tax deadline. Bitvavo. Tax residence. Tax ID. A, B or C."
+  },
+  "cover": {
+    "headline": [
+      "EU crypto tax",
+      "What changes today?"
+    ]
+  },
+  "episode_format": "Crypto News",
+  "target_duration_seconds": 60,
+  "experiment_id": "drack-hook-14d",
+  "experiment_variant": "B",
+  "hook_variant": "headline-first"
+}

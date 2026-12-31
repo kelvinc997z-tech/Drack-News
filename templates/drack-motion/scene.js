@@ -190,6 +190,7 @@ function draw(canvas,p,time,interaction={}){
  c.save();c.translate(0,(1-a)*50);c.globalAlpha=.90+.10*a;
  if(hot)coin(s.logos?.length?{logo:s.logos[0]}:p,motion);
  if(s.type==='flow')transfer(s,motion);
+ if(['calendar','reminders','clock','unlock'].includes(s.type))taxScene(s,t);
  if(isChart)chart(p,s,motion,interaction.hover);
  if(s.type==='bars')comparison(p,motion);
  if(s.type==='globe')globe(motion);
@@ -218,4 +219,52 @@ function draw(canvas,p,time,interaction={}){
   c.restore();
  }
  c.restore();
+}
+function taxScene(s,t){
+ const dark='#0A2425', blue='#143D3D', x=514;
+ const cue=(word,f)=>s.words.find(w=>w[2].toLowerCase().includes(word))?.[0]??f;
+ c.save();c.translate(x,902+6*Math.sin(2*t));glow(0,0,356,'#22D7A451');
+ if(s.type==='calendar'){
+  c.scale(.91+.09*ease(t/1.2),.91+.09*ease(t/1.2));
+  box(-310,-201,620,419,dark,32,mint,4);
+  box(-308,-200,616,107,mint,27);
+  for(let j=-2;j<=2;j++)box(j*113-9,-223,18,57,grey,9,dark,4);
+  text('JANUARY    2027',0,-137,48,dark,545,'center');
+  photo(s.logos[0],-268,-43,239,160);
+  c.save();c.scale(1,.05+.95*ease(t/.75));text('01',140,50,199,white,280,'center');c.restore();
+  box(-260,153,520*ease(t/3),5,mint,2);
+ }else if(s.type==='reminders'){
+  const y=120;
+  stroke([[-286,y],[286,y]],blue,8);
+  for(let j=0;j<3;j++){
+   const a=ease((t-[0,cue('missing',3),cue('reminders',5)][j])/.62),u=286*(j-1);
+   c.save();c.translate(u,(1-a)*42);c.globalAlpha=.26+.74*a;
+   const color=j?mint:white;
+   box(-112,-108,224,151,dark,20,color,5);
+   stroke([[-105,-98],[0,-18],[105,-98]],color,6);
+   if(j){oval(92,-107,38,38,mint,dark,6);text(String(j),92,-105,42,dark,50,'center')}
+   oval(0,y-(1-a)*42,12,12,color);text(['REQUEST','REMINDER 1','REMINDER 2'][j],0,183,32,color,255,'center');
+   c.restore();
+  }
+ }else if(s.type==='clock'){
+  const a=ease(t/(cue('sixty',1)+1));
+  oval(0,0,215,215,dark,blue,9);oval(0,0,215,215,null,mint,10,0,-PI/2,TAU*a-PI/2);
+  for(let j=0;j<60;j++){
+   let k=j*TAU/60-PI/2,r=j%5?179:162;
+   stroke([[r*Math.cos(k),r*Math.sin(k)],[192*Math.cos(k),192*Math.sin(k)]],j/60<a?mint:grey,j%5?3:6)
+  }
+  text(String(Math.round(60*a)),0,-21,144,white,287,'center');text('DAYS',0,88,44,mint,250,'center');
+  pulse(215*Math.sin(t*.8),-215*Math.cos(t*.8),t,mint,30);
+ }else{
+  const a=smooth((t-cue('complete',5))/1.2),ink=a>.5?mint:amber;
+  photo(s.logos[0],-367,-108,218,218);
+  for(let i=0;i<3;i++){let k=-93+53*i;stroke([[k,-24],[k+21,0],[k,24]],i===Math.floor(t*3)%3?mint:grey,7)}
+  c.save();c.translate(235,-75*a);
+  oval(0,-48,77,78,null,ink,26,0,PI,TAU);
+  stroke([[-77,-49],[-77,92]],ink,26);stroke([[77,-49],[77,27]],ink,26);c.restore();
+  box(99,-14,272,190,ink,28);
+  if(a>.5)stroke([[181,73],[221,113],[291,45]],dark,16);
+  else{oval(235,60,28,28,dark);box(224,67,22,58,dark,6)}
+ }
+ c.restore()
 }

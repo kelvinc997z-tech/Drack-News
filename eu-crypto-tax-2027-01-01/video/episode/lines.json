@@ -1,0 +1,32 @@
+[
+  {
+    "id": "L01",
+    "text": "The European Union\u2019s crypto tax deadline is here. January first is the cutoff for platforms to collect tax details from existing users.",
+    "visualHold": 0
+  },
+  {
+    "id": "L02",
+    "text": "Joined before twenty twenty-six? Even if you verified your identity, you may need to confirm your tax residence and provide a tax ID.",
+    "visualHold": 0
+  },
+  {
+    "id": "L03",
+    "text": "Does that freeze your account today? No. If details are missing, the platform must send two reminders after its first request.",
+    "visualHold": 0
+  },
+  {
+    "id": "L04",
+    "text": "At least sixty days must pass from that first request before the platform blocks reportable transactions under this rule.",
+    "visualHold": 0
+  },
+  {
+    "id": "L05",
+    "text": "Take Bitvavo. Miss your individual deadline and withdrawals can be restricted. Complete your tax details to restore access.",
+    "visualHold": 0
+  },
+  {
+    "id": "L06",
+    "text": "What should we explain next? A, tax residence. B, deadlines. Or C, restrictions. Comment your pick below.",
+    "visualHold": 0
+  }
+]

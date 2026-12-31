@@ -1,0 +1,77 @@
+{
+  "keyword": "EU crypto tax deadline",
+  "source": "EU DAC8  /  Bitvavo  /  TokenPost",
+  "date": "01 JAN 2027",
+  "notes": [
+    "Joined before 2026",
+    "Confirm tax residence",
+    "Tax ID if applicable"
+  ],
+  "choices": [
+    "Tax residence",
+    "Deadlines",
+    "Restrictions"
+  ],
+  "scenes": [
+    {
+      "from": "L01",
+      "logos": [
+        "eu.jpg"
+      ],
+      "type": "calendar",
+      "label": "DAC8   /   EUROPEAN UNION",
+      "title": "EU crypto tax deadline",
+      "detail": "PLATFORMS MUST COLLECT TAX DETAILS"
+    },
+    {
+      "from": "L02",
+      "logos": [
+        "eu.jpg"
+      ],
+      "type": "brief",
+      "label": "EXISTING INDIVIDUAL USERS",
+      "title": "Already verified?",
+      "detail": "IDENTITY AND TAX RESIDENCE ARE SEPARATE"
+    },
+    {
+      "from": "L03",
+      "logos": [
+        "eu.jpg"
+      ],
+      "type": "reminders",
+      "label": "NO AUTOMATIC FREEZE",
+      "title": "Two reminders",
+      "detail": "AFTER THE INITIAL REQUEST"
+    },
+    {
+      "from": "L04",
+      "logos": [
+        "eu.jpg"
+      ],
+      "type": "clock",
+      "label": "THE WAITING PERIOD",
+      "title": "At least 60 days",
+      "detail": "COUNT FROM THE FIRST REQUEST"
+    },
+    {
+      "from": "L05",
+      "logos": [
+        "bitvavo.png"
+      ],
+      "type": "unlock",
+      "label": "BITVAVO   /   WITHDRAWALS",
+      "title": "Missed your deadline?",
+      "detail": "COMPLETE YOUR DETAILS TO RESTORE ACCESS"
+    },
+    {
+      "from": "L06",
+      "logos": [
+        "eu.jpg"
+      ],
+      "type": "poll",
+      "label": "COMMENT A, B OR C",
+      "title": "What needs a closer look?",
+      "detail": "PICK OUR NEXT EXPLAINER"
+    }
+  ]
+}
