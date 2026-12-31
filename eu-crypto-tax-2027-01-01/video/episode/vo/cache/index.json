@@ -1,0 +1,74 @@
+{
+ "L01": {
+  "key": "ed4d6a5a7b530891",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "The European Union’s crypto tax deadline is here. January first is the cutoff for platforms to collect tax details from existing users."
+ },
+ "L02": {
+  "key": "94e17e48a076aebb",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Joined before twenty twenty-six? Even if you verified your identity, you may need to confirm your tax residence and provide a tax ID."
+ },
+ "L03": {
+  "key": "d64583bf5946c3b3",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Does that freeze your account today? No. If details are missing, the platform must send two reminders after its first request."
+ },
+ "L04": {
+  "key": "375106b84439c33a",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "At least sixty days must pass from that first request before the platform blocks reportable transactions under this rule."
+ },
+ "L05": {
+  "key": "6cda62301d136a21",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "Take Bitvavo. Miss your individual deadline and withdrawals can be restricted. Complete your tax details to restore access."
+ },
+ "L06": {
+  "key": "2d1b5b93697dc41e",
+  "voice": "TX3LPaxmHKxFdv7VOQHJ",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.1,
+   "use_speaker_boost": true
+  },
+  "say": "What should we explain next? A, tax residence. B, deadlines. Or C, restrictions. Comment your pick below."
+ }
+}
