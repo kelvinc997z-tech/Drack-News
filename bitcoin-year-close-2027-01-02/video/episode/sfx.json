@@ -1,0 +1,52 @@
+{
+  "events": [
+    {
+      "at": [
+        "L01",
+        "lost"
+      ],
+      "sound": "thump",
+      "gain": 0.038
+    },
+    {
+      "at": [
+        "L02",
+        "opened"
+      ],
+      "sound": "tick",
+      "gain": 0.038
+    },
+    {
+      "at": [
+        "L03",
+        "crossed"
+      ],
+      "sound": "clack",
+      "gain": 0.038
+    },
+    {
+      "at": [
+        "L04",
+        "final"
+      ],
+      "sound": "flip_tile",
+      "gain": 0.038
+    },
+    {
+      "at": [
+        "L05",
+        "Kraken"
+      ],
+      "sound": "click",
+      "gain": 0.038
+    },
+    {
+      "at": [
+        "L06",
+        "comment"
+      ],
+      "sound": "chime",
+      "gain": 0.038
+    }
+  ]
+}
