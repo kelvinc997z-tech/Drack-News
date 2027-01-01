@@ -1,0 +1,38 @@
+{
+  "story_id": "bitcoin-year-close-2027-01-02",
+  "format": "Crypto News",
+  "language": "en",
+  "hook_variant": "impact-first",
+  "experiment_id": "drack-hook-14d",
+  "experiment_variant": "A",
+  "duration_seconds": 60,
+  "target_duration_seconds": 60,
+  "keyword": "Bitcoin year-end close",
+  "caption": "Bitcoin year-end close: BTC lost nearly 44% in 2026 on Coinbase, from the January 1 open to the December 31 close in UTC.\n\nBitcoin traded above $51,000 on the final day but closed at $49,315.76. Kraken closed at $49,331. Different order books, different last trades.\n\nWhich do you check first? Comment A for the high, B for the close or C for the yearly change.\n\nFollow @drack.news for crypto news.\nSources: Coinbase Exchange and Kraken, BTC/USD daily data.\n\n#Bitcoin #BTC #CryptoNews #DrackNews",
+  "publish_after": "2027-01-02T07:45:00+07:00",
+  "video": "drack-bitcoin-year-close-2027-01-02.mp4",
+  "cover": "cover-bitcoin-year-close-2027-01-02.jpg",
+  "verified_at": "2027-01-01T08:58:58.554503+00:00",
+  "source_domains": [
+    "api.exchange.coinbase.com",
+    "api.kraken.com"
+  ],
+  "source_urls": [
+    "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2026-12-01T00:00:00Z&end=2027-01-01T00:00:00Z",
+    "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440&since=1796083200",
+    "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2026-01-01T00:00:00Z&end=2026-01-02T00:00:00Z",
+    "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440&since=1767225600"
+  ],
+  "distribution_mode": "regular",
+  "renderer": "drack-motion",
+  "checks": {
+    "facts_checked": true,
+    "numbers": true,
+    "loudness": true,
+    "safe_area": true,
+    "contact_sheets": true,
+    "clip_rights": true
+  },
+  "video_sha256": "8b33df2e91d909d3962a3923a88fa5d7c9ec960d7a9f5b3c85f36d365abb3827",
+  "cover_sha256": "a09a90c35e530851b1354f9a10b3094105dd58e32d26cb575d25060b382236ec"
+}
